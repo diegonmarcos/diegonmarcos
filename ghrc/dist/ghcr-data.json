@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T15:56:02.702Z",
+  "fetched_at": "2026-12-07T20:09:04.679Z",
   "owner": "diegonmarcos",
   "total_packages": 644,
   "repos": {
@@ -111553,8 +111553,46 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api",
           "created_at": "2026-11-05T17:03:52Z",
-          "updated_at": "2026-12-06T14:05:05Z",
+          "updated_at": "2026-12-07T09:04:11Z",
           "versions": [
+            {
+              "id": 1713658676,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-07T09:04:07Z",
+              "updated_at": "2026-12-07T09:04:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1713658676"
+            },
+            {
+              "id": 1713658631,
+              "tags": [],
+              "created_at": "2026-12-07T09:04:07Z",
+              "updated_at": "2026-12-07T09:04:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1713658631"
+            },
+            {
+              "id": 1711458724,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:46Z",
+              "updated_at": "2026-12-06T23:05:46Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1711458724"
+            },
+            {
+              "id": 1711458224,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:37Z",
+              "updated_at": "2026-12-06T23:05:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1711458224"
+            },
+            {
+              "id": 1711458196,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:36Z",
+              "updated_at": "2026-12-06T23:05:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1711458196"
+            },
             {
               "id": 1709381520,
               "tags": [
@@ -111566,10 +111604,7 @@
             },
             {
               "id": 1709381510,
-              "tags": [
-                "24199791b515",
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-06T14:05:00Z",
               "updated_at": "2026-12-06T14:05:00Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1709381510"
@@ -112939,14 +112974,42 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api-binaries",
           "created_at": "2026-11-05T17:03:56Z",
-          "updated_at": "2026-12-06T14:05:06Z",
+          "updated_at": "2026-12-07T09:04:12Z",
           "versions": [
             {
-              "id": 1709381785,
+              "id": 1713658939,
               "tags": [
                 "24199791b515",
                 "latest"
               ],
+              "created_at": "2026-12-07T09:04:10Z",
+              "updated_at": "2026-12-07T09:04:10Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1713658939"
+            },
+            {
+              "id": 1713658889,
+              "tags": [],
+              "created_at": "2026-12-07T09:04:09Z",
+              "updated_at": "2026-12-07T09:04:09Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1713658889"
+            },
+            {
+              "id": 1711458658,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:45Z",
+              "updated_at": "2026-12-06T23:05:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1711458658"
+            },
+            {
+              "id": 1711458632,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:45Z",
+              "updated_at": "2026-12-06T23:05:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1711458632"
+            },
+            {
+              "id": 1709381785,
+              "tags": [],
               "created_at": "2026-12-06T14:05:04Z",
               "updated_at": "2026-12-06T14:05:04Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1709381785"
@@ -114015,13 +114078,27 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api-configs",
           "created_at": "2026-11-05T17:01:41Z",
-          "updated_at": "2026-12-06T14:04:59Z",
+          "updated_at": "2026-12-07T09:04:07Z",
           "versions": [
             {
-              "id": 1709381377,
+              "id": 1713658620,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-07T09:04:07Z",
+              "updated_at": "2026-12-07T09:04:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1713658620"
+            },
+            {
+              "id": 1711458178,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:36Z",
+              "updated_at": "2026-12-06T23:05:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1711458178"
+            },
+            {
+              "id": 1709381377,
+              "tags": [],
               "created_at": "2026-12-06T14:04:59Z",
               "updated_at": "2026-12-06T14:04:59Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1709381377"
@@ -114437,7 +114514,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1997025,
+              "size_bytes": 1997146,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -114446,7 +114523,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-06T14:04:53.353431336Z"
+              "created": "2026-12-07T09:04:01.037055002Z"
             }
           ]
         },
@@ -459296,13 +459373,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/grist",
           "created_at": "2026-03-28T01:48:37Z",
-          "updated_at": "2026-12-04T06:49:38Z",
+          "updated_at": "2026-12-06T23:05:52Z",
           "versions": [
+            {
+              "id": 1711458746,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-06T23:05:47Z",
+              "updated_at": "2026-12-06T23:05:47Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist/1711458746"
+            },
+            {
+              "id": 1711458721,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:46Z",
+              "updated_at": "2026-12-06T23:05:46Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist/1711458721"
+            },
+            {
+              "id": 1711458689,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:46Z",
+              "updated_at": "2026-12-06T23:05:46Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist/1711458689"
+            },
             {
               "id": 1695662856,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:49:31Z",
               "updated_at": "2026-12-04T06:49:31Z",
@@ -462107,7 +462207,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 322260662,
+              "size_bytes": 322261314,
               "entrypoint": [
                 "./sandbox/docker_entrypoint.sh"
               ],
@@ -462137,11 +462237,11 @@
               "labels": {
                 "cloud.diegonmarcos.from-image": "gristlabs/grist:latest",
                 "io.cloud.src-hash": "56c461958ee07208-arm64",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
               },
               "layers_count": 28,
-              "created": "2026-12-04T05:48:32.890027694Z"
+              "created": "2026-12-05T05:48:39.936943552Z"
             }
           ]
         },
@@ -462150,13 +462250,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/grist-binaries",
           "created_at": "2026-08-27T20:28:13Z",
-          "updated_at": "2026-12-04T06:49:39Z",
+          "updated_at": "2026-12-06T23:05:54Z",
           "versions": [
+            {
+              "id": 1711458941,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-06T23:05:51Z",
+              "updated_at": "2026-12-06T23:05:51Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist-binaries/1711458941"
+            },
+            {
+              "id": 1711458923,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:51Z",
+              "updated_at": "2026-12-06T23:05:51Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist-binaries/1711458923"
+            },
+            {
+              "id": 1711458899,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:50Z",
+              "updated_at": "2026-12-06T23:05:50Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist-binaries/1711458899"
+            },
             {
               "id": 1695663271,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:49:36Z",
               "updated_at": "2026-12-04T06:49:36Z",
@@ -464422,7 +464545,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 322260662,
+              "size_bytes": 322261314,
               "entrypoint": [
                 "./sandbox/docker_entrypoint.sh"
               ],
@@ -464452,11 +464575,11 @@
               "labels": {
                 "cloud.diegonmarcos.from-image": "gristlabs/grist:latest",
                 "io.cloud.src-hash": "56c461958ee07208-arm64",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
               },
               "layers_count": 28,
-              "created": "2026-12-04T05:48:32.890027694Z"
+              "created": "2026-12-05T05:48:39.936943552Z"
             }
           ]
         },
@@ -464465,13 +464588,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/grist-configs",
           "created_at": "2026-03-31T23:48:08Z",
-          "updated_at": "2026-12-04T06:49:07Z",
+          "updated_at": "2026-12-06T23:05:36Z",
           "versions": [
             {
-              "id": 1695660986,
+              "id": 1711458199,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-06T23:05:36Z",
+              "updated_at": "2026-12-06T23:05:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/grist-configs/1711458199"
+            },
+            {
+              "id": 1695660986,
+              "tags": [],
               "created_at": "2026-12-04T06:49:07Z",
               "updated_at": "2026-12-04T06:49:07Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/grist-configs/1695660986"
@@ -465951,7 +466081,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1997148,
+              "size_bytes": 1997135,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -465960,7 +466090,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-04T06:49:02.807615134Z"
+              "created": "2026-12-06T23:05:30.241932307Z"
             }
           ]
         },
@@ -465969,13 +466099,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/hedgedoc",
           "created_at": "2026-03-28T01:48:54Z",
-          "updated_at": "2026-12-04T06:49:44Z",
+          "updated_at": "2026-12-06T23:05:50Z",
           "versions": [
+            {
+              "id": 1711458667,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-06T23:05:45Z",
+              "updated_at": "2026-12-06T23:05:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc/1711458667"
+            },
+            {
+              "id": 1711458642,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:45Z",
+              "updated_at": "2026-12-06T23:05:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc/1711458642"
+            },
+            {
+              "id": 1711458612,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:44Z",
+              "updated_at": "2026-12-06T23:05:44Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc/1711458612"
+            },
             {
               "id": 1695663496,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:49:39Z",
               "updated_at": "2026-12-04T06:49:39Z",
@@ -468496,7 +468649,7 @@
                 "io.cloud.src-hash": "546baf8b9c18c8e8-arm64",
                 "org.opencontainers.image.documentation": "https://github.com/hedgedoc/container/blob/master/README.md",
                 "org.opencontainers.image.licenses": "AGPL-3.0",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra",
                 "org.opencontainers.image.title": "HedgeDoc production image(debian)",
                 "org.opencontainers.image.url": "https://hedgedoc.org"
@@ -468511,13 +468664,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-binaries",
           "created_at": "2026-08-27T20:28:01Z",
-          "updated_at": "2026-12-04T06:49:46Z",
+          "updated_at": "2026-12-06T23:05:51Z",
           "versions": [
+            {
+              "id": 1711458849,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-06T23:05:49Z",
+              "updated_at": "2026-12-06T23:05:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1711458849"
+            },
+            {
+              "id": 1711458823,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:49Z",
+              "updated_at": "2026-12-06T23:05:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1711458823"
+            },
+            {
+              "id": 1711458788,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:48Z",
+              "updated_at": "2026-12-06T23:05:48Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1711458788"
+            },
             {
               "id": 1695663808,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:49:43Z",
               "updated_at": "2026-12-04T06:49:43Z",
@@ -470541,7 +470717,7 @@
                 "io.cloud.src-hash": "546baf8b9c18c8e8-arm64",
                 "org.opencontainers.image.documentation": "https://github.com/hedgedoc/container/blob/master/README.md",
                 "org.opencontainers.image.licenses": "AGPL-3.0",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra",
                 "org.opencontainers.image.title": "HedgeDoc production image(debian)",
                 "org.opencontainers.image.url": "https://hedgedoc.org"
@@ -470556,13 +470732,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-configs",
           "created_at": "2026-03-31T23:47:59Z",
-          "updated_at": "2026-12-04T06:49:38Z",
+          "updated_at": "2026-12-06T23:05:36Z",
           "versions": [
             {
-              "id": 1695663434,
+              "id": 1711458192,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-06T23:05:36Z",
+              "updated_at": "2026-12-06T23:05:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc-configs/1711458192"
+            },
+            {
+              "id": 1695663434,
+              "tags": [],
               "created_at": "2026-12-04T06:49:38Z",
               "updated_at": "2026-12-04T06:49:38Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/hedgedoc-configs/1695663434"
@@ -472049,7 +472232,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1997445,
+              "size_bytes": 1997435,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -472058,7 +472241,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-04T06:49:33.942796006Z"
+              "created": "2026-12-06T23:05:30.240651058Z"
             }
           ]
         },
@@ -472597,8 +472780,31 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/hermes-agent",
           "created_at": "2026-07-25T18:11:22Z",
-          "updated_at": "2026-12-05T08:34:44Z",
+          "updated_at": "2026-12-07T14:19:37Z",
           "versions": [
+            {
+              "id": 1715738266,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-07T14:19:37Z",
+              "updated_at": "2026-12-07T14:19:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hermes-agent/1715738266"
+            },
+            {
+              "id": 1715738115,
+              "tags": [],
+              "created_at": "2026-12-07T14:19:36Z",
+              "updated_at": "2026-12-07T14:19:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hermes-agent/1715738115"
+            },
+            {
+              "id": 1715737879,
+              "tags": [],
+              "created_at": "2026-12-07T14:19:34Z",
+              "updated_at": "2026-12-07T14:19:34Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/hermes-agent/1715737879"
+            },
             {
               "id": 1703433948,
               "tags": [
@@ -472611,8 +472817,7 @@
             {
               "id": 1703433877,
               "tags": [
-                "74a686940e0f",
-                "latest"
+                "74a686940e0f"
               ],
               "created_at": "2026-12-05T08:34:39Z",
               "updated_at": "2026-12-05T08:34:39Z",
@@ -476159,8 +476364,8 @@
           "platforms": [
             {
               "os": "linux",
-              "architecture": "arm64",
-              "size_bytes": 1174682236,
+              "architecture": "amd64",
+              "size_bytes": 1155948496,
               "entrypoint": [
                 "/opt/hermes/docker/entrypoint-dispatch.sh"
               ],
@@ -476181,14 +476386,37 @@
                 "HERMES_WRITE_SAFE_ROOT=/opt/data",
                 "XDG_RUNTIME_DIR=/tmp/hermes-runtime"
               ],
-              "labels": {
-                "cloud.diegonmarcos.from-image": "ghcr.io/diegonmarcos/hermes-agent:latest",
-                "io.cloud.src-hash": "762690f631f0fbe5-arm64",
-                "org.opencontainers.image.revision": "b19258d1eb341505a6863542a66208deeb220a44",
-                "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
-              },
-              "layers_count": 43,
-              "created": "2026-12-05T08:34:33.211558215Z"
+              "labels": {},
+              "layers_count": 39,
+              "created": "2026-12-02T04:27:49.278638939Z"
+            },
+            {
+              "os": "linux",
+              "architecture": "arm64",
+              "size_bytes": 1115574031,
+              "entrypoint": [
+                "/opt/hermes/docker/entrypoint-dispatch.sh"
+              ],
+              "exposed_ports": [],
+              "working_dir": "/opt/hermes",
+              "env": [
+                "PATH=/opt/hermes/bin:/opt/hermes/.venv/bin:/opt/data/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PYTHONUNBUFFERED=1",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PLAYWRIGHT_BROWSERS_PATH=/opt/hermes/tools",
+                "HERMES_RUNTIME_DIR=/opt/hermes/tools",
+                "HERMES_PYTHON=/opt/hermes/.venv/bin/python",
+                "CC=gcc",
+                "CXX=g++",
+                "HERMES_WEB_DIST=/opt/hermes/hermes_cli/web_dist",
+                "HERMES_TUI_DIR=/opt/hermes/ui-tui",
+                "HERMES_HOME=/opt/data",
+                "HERMES_WRITE_SAFE_ROOT=/opt/data",
+                "XDG_RUNTIME_DIR=/tmp/hermes-runtime"
+              ],
+              "labels": {},
+              "layers_count": 39,
+              "created": "2026-12-02T04:29:09.216765386Z"
             }
           ]
         },
@@ -642911,13 +643139,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/revealmd",
           "created_at": "2026-03-28T01:52:39Z",
-          "updated_at": "2026-12-04T06:49:54Z",
+          "updated_at": "2026-12-06T23:06:00Z",
           "versions": [
+            {
+              "id": 1711459183,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-06T23:05:56Z",
+              "updated_at": "2026-12-06T23:05:56Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd/1711459183"
+            },
+            {
+              "id": 1711459151,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:56Z",
+              "updated_at": "2026-12-06T23:05:56Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd/1711459151"
+            },
+            {
+              "id": 1711459126,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:55Z",
+              "updated_at": "2026-12-06T23:05:55Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd/1711459126"
+            },
             {
               "id": 1695664247,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:49:48Z",
               "updated_at": "2026-12-04T06:49:48Z",
@@ -645360,7 +645611,7 @@
                 "org.opencontainers.image.created": "2024-11-27T04:41:16.632Z",
                 "org.opencontainers.image.description": "reveal.js on steroids! Get beautiful reveal.js presentations from any Markdown file",
                 "org.opencontainers.image.licenses": "MIT",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra",
                 "org.opencontainers.image.title": "reveal-md",
                 "org.opencontainers.image.url": "https://github.com/webpro/reveal-md",
@@ -645376,13 +645627,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/revealmd-binaries",
           "created_at": "2026-08-27T20:28:03Z",
-          "updated_at": "2026-12-04T06:49:55Z",
+          "updated_at": "2026-12-06T23:06:01Z",
           "versions": [
+            {
+              "id": 1711459371,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-06T23:05:59Z",
+              "updated_at": "2026-12-06T23:05:59Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1711459371"
+            },
+            {
+              "id": 1711459345,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:59Z",
+              "updated_at": "2026-12-06T23:05:59Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1711459345"
+            },
+            {
+              "id": 1711459319,
+              "tags": [],
+              "created_at": "2026-12-06T23:05:58Z",
+              "updated_at": "2026-12-06T23:05:58Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1711459319"
+            },
             {
               "id": 1695664570,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:49:52Z",
               "updated_at": "2026-12-04T06:49:52Z",
@@ -647370,7 +647644,7 @@
                 "org.opencontainers.image.created": "2024-11-27T04:41:16.632Z",
                 "org.opencontainers.image.description": "reveal.js on steroids! Get beautiful reveal.js presentations from any Markdown file",
                 "org.opencontainers.image.licenses": "MIT",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra",
                 "org.opencontainers.image.title": "reveal-md",
                 "org.opencontainers.image.url": "https://github.com/webpro/reveal-md",
@@ -647386,13 +647660,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/revealmd-configs",
           "created_at": "2026-03-31T23:48:50Z",
-          "updated_at": "2026-12-04T06:49:48Z",
+          "updated_at": "2026-12-06T23:05:57Z",
           "versions": [
             {
-              "id": 1695664235,
+              "id": 1711459207,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-06T23:05:57Z",
+              "updated_at": "2026-12-06T23:05:57Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd-configs/1711459207"
+            },
+            {
+              "id": 1695664235,
+              "tags": [],
               "created_at": "2026-12-04T06:49:48Z",
               "updated_at": "2026-12-04T06:49:48Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/revealmd-configs/1695664235"
@@ -648823,7 +649104,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1996786,
+              "size_bytes": 1996775,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -648832,7 +649113,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-04T06:49:43.558534726Z"
+              "created": "2026-12-06T23:05:51.976778844Z"
             }
           ]
         },
@@ -693567,13 +693848,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/vaultwarden",
           "created_at": "2026-03-27T22:27:56Z",
-          "updated_at": "2026-12-04T06:50:12Z",
+          "updated_at": "2026-12-07T09:04:12Z",
           "versions": [
+            {
+              "id": 1713658746,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-07T09:04:08Z",
+              "updated_at": "2026-12-07T09:04:08Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden/1713658746"
+            },
+            {
+              "id": 1713658696,
+              "tags": [],
+              "created_at": "2026-12-07T09:04:07Z",
+              "updated_at": "2026-12-07T09:04:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden/1713658696"
+            },
+            {
+              "id": 1713658648,
+              "tags": [],
+              "created_at": "2026-12-07T09:04:07Z",
+              "updated_at": "2026-12-07T09:04:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden/1713658648"
+            },
             {
               "id": 1695665741,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:50:07Z",
               "updated_at": "2026-12-04T06:50:07Z",
@@ -696580,7 +696884,7 @@
                 "org.opencontainers.image.description": "Unofficial Bitwarden compatible server written in Rust - 1.37.5",
                 "org.opencontainers.image.documentation": "https://github.com/dani-garcia/vaultwarden/wiki",
                 "org.opencontainers.image.licenses": "AGPL-3.0-only",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra",
                 "org.opencontainers.image.url": "https://github.com/dani-garcia/vaultwarden",
                 "org.opencontainers.image.version": "1.37.5"
@@ -696595,13 +696899,36 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/vaultwarden-binaries",
           "created_at": "2026-08-23T19:04:29Z",
-          "updated_at": "2026-12-04T06:50:14Z",
+          "updated_at": "2026-12-07T09:04:13Z",
           "versions": [
+            {
+              "id": 1713659063,
+              "tags": [
+                "24199791b515",
+                "latest"
+              ],
+              "created_at": "2026-12-07T09:04:12Z",
+              "updated_at": "2026-12-07T09:04:12Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1713659063"
+            },
+            {
+              "id": 1713659019,
+              "tags": [],
+              "created_at": "2026-12-07T09:04:11Z",
+              "updated_at": "2026-12-07T09:04:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1713659019"
+            },
+            {
+              "id": 1713658969,
+              "tags": [],
+              "created_at": "2026-12-07T09:04:10Z",
+              "updated_at": "2026-12-07T09:04:10Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1713658969"
+            },
             {
               "id": 1695666053,
               "tags": [
-                "98cb411404da",
-                "latest"
+                "98cb411404da"
               ],
               "created_at": "2026-12-04T06:50:11Z",
               "updated_at": "2026-12-04T06:50:11Z",
@@ -699291,7 +699618,7 @@
                 "org.opencontainers.image.description": "Unofficial Bitwarden compatible server written in Rust - 1.37.5",
                 "org.opencontainers.image.documentation": "https://github.com/dani-garcia/vaultwarden/wiki",
                 "org.opencontainers.image.licenses": "AGPL-3.0-only",
-                "org.opencontainers.image.revision": "3c118615b8ced92dcc2ce74769cfb24d5bc3eb6c",
+                "org.opencontainers.image.revision": "7cdfcc13de769aa6588ca65a4cb305a77646afd1",
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra",
                 "org.opencontainers.image.url": "https://github.com/dani-garcia/vaultwarden",
                 "org.opencontainers.image.version": "1.37.5"
@@ -699306,13 +699633,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/vaultwarden-configs",
           "created_at": "2026-03-31T23:47:03Z",
-          "updated_at": "2026-12-04T06:50:07Z",
+          "updated_at": "2026-12-07T09:04:07Z",
           "versions": [
             {
-              "id": 1695665664,
+              "id": 1713658637,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-07T09:04:07Z",
+              "updated_at": "2026-12-07T09:04:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden-configs/1713658637"
+            },
+            {
+              "id": 1695665664,
+              "tags": [],
               "created_at": "2026-12-04T06:50:06Z",
               "updated_at": "2026-12-04T06:50:06Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/vaultwarden-configs/1695665664"
@@ -700855,7 +701189,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 2017540,
+              "size_bytes": 2017528,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -700864,7 +701198,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-04T06:50:01.77436084Z"
+              "created": "2026-12-07T09:04:01.038644116Z"
             }
           ]
         },
@@ -1442514,13 +1442848,36 @@
           "visibility": "private",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/vault-db-backup",
           "created_at": "2026-09-10T12:04:57Z",
-          "updated_at": "2026-11-14T10:37:41Z",
+          "updated_at": "2026-12-07T13:44:58Z",
           "versions": [
+            {
+              "id": 1715481551,
+              "tags": [
+                "2026-12-07",
+                "latest"
+              ],
+              "created_at": "2026-12-07T13:44:56Z",
+              "updated_at": "2026-12-07T13:44:56Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1715481551"
+            },
+            {
+              "id": 1715481458,
+              "tags": [],
+              "created_at": "2026-12-07T13:44:56Z",
+              "updated_at": "2026-12-07T13:44:56Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1715481458"
+            },
+            {
+              "id": 1715481457,
+              "tags": [],
+              "created_at": "2026-12-07T13:44:56Z",
+              "updated_at": "2026-12-07T13:44:56Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1715481457"
+            },
             {
               "id": 1562870673,
               "tags": [
-                "2026-11-14",
-                "latest"
+                "2026-11-14"
               ],
               "created_at": "2026-11-14T10:37:39Z",
               "updated_at": "2026-11-14T10:37:39Z",
@@ -1442532,29 +1442889,6 @@
               "created_at": "2026-11-14T10:37:38Z",
               "updated_at": "2026-11-14T10:37:38Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1562870625"
-            },
-            {
-              "id": 1562870621,
-              "tags": [],
-              "created_at": "2026-11-14T10:37:38Z",
-              "updated_at": "2026-11-14T10:37:38Z",
-              "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1562870621"
-            },
-            {
-              "id": 1482191719,
-              "tags": [
-                "2026-11-01"
-              ],
-              "created_at": "2026-11-01T10:36:35Z",
-              "updated_at": "2026-11-01T10:36:35Z",
-              "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1482191719"
-            },
-            {
-              "id": 1482191697,
-              "tags": [],
-              "created_at": "2026-11-01T10:36:34Z",
-              "updated_at": "2026-11-01T10:36:34Z",
-              "html_url": "https://github.com/users/diegonmarcos/packages/container/vault-db-backup/1482191697"
             }
           ],
           "platforms": []
