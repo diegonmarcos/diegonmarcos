@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T20:09:04.679Z",
+  "fetched_at": "2026-12-08T18:50:20.984Z",
   "owner": "diegonmarcos",
   "total_packages": 644,
   "repos": {
@@ -111553,13 +111553,52 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api",
           "created_at": "2026-11-05T17:03:52Z",
-          "updated_at": "2026-12-07T09:04:11Z",
+          "updated_at": "2026-12-08T16:11:21Z",
           "versions": [
+            {
+              "id": 1724514733,
+              "tags": [
+                "467256e4a53f",
+                "latest"
+              ],
+              "created_at": "2026-12-08T16:11:16Z",
+              "updated_at": "2026-12-08T16:11:16Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1724514733"
+            },
+            {
+              "id": 1724514629,
+              "tags": [],
+              "created_at": "2026-12-08T16:11:15Z",
+              "updated_at": "2026-12-08T16:11:15Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1724514629"
+            },
+            {
+              "id": 1724514524,
+              "tags": [
+                "buildcache"
+              ],
+              "created_at": "2026-12-08T16:11:14Z",
+              "updated_at": "2026-12-08T16:11:14Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1724514524"
+            },
+            {
+              "id": 1719973657,
+              "tags": [],
+              "created_at": "2026-12-08T02:42:34Z",
+              "updated_at": "2026-12-08T02:42:34Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1719973657"
+            },
+            {
+              "id": 1719973587,
+              "tags": [],
+              "created_at": "2026-12-08T02:42:33Z",
+              "updated_at": "2026-12-08T02:42:33Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1719973587"
+            },
             {
               "id": 1713658676,
               "tags": [
-                "24199791b515",
-                "latest"
+                "24199791b515"
               ],
               "created_at": "2026-12-07T09:04:07Z",
               "updated_at": "2026-12-07T09:04:07Z",
@@ -111595,9 +111634,7 @@
             },
             {
               "id": 1709381520,
-              "tags": [
-                "buildcache"
-              ],
+              "tags": [],
               "created_at": "2026-12-06T14:05:00Z",
               "updated_at": "2026-12-06T14:05:00Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1709381520"
@@ -112974,13 +113011,43 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api-binaries",
           "created_at": "2026-11-05T17:03:56Z",
-          "updated_at": "2026-12-07T09:04:12Z",
+          "updated_at": "2026-12-08T16:11:22Z",
           "versions": [
+            {
+              "id": 1724515133,
+              "tags": [
+                "467256e4a53f",
+                "latest"
+              ],
+              "created_at": "2026-12-08T16:11:20Z",
+              "updated_at": "2026-12-08T16:11:20Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1724515133"
+            },
+            {
+              "id": 1724515030,
+              "tags": [],
+              "created_at": "2026-12-08T16:11:19Z",
+              "updated_at": "2026-12-08T16:11:19Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1724515030"
+            },
+            {
+              "id": 1719973839,
+              "tags": [],
+              "created_at": "2026-12-08T02:42:37Z",
+              "updated_at": "2026-12-08T02:42:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1719973839"
+            },
+            {
+              "id": 1719973788,
+              "tags": [],
+              "created_at": "2026-12-08T02:42:36Z",
+              "updated_at": "2026-12-08T02:42:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1719973788"
+            },
             {
               "id": 1713658939,
               "tags": [
-                "24199791b515",
-                "latest"
+                "24199791b515"
               ],
               "created_at": "2026-12-07T09:04:10Z",
               "updated_at": "2026-12-07T09:04:10Z",
@@ -114078,13 +114145,27 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api-configs",
           "created_at": "2026-11-05T17:01:41Z",
-          "updated_at": "2026-12-07T09:04:07Z",
+          "updated_at": "2026-12-08T16:11:15Z",
           "versions": [
             {
-              "id": 1713658620,
+              "id": 1724514565,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-08T16:11:14Z",
+              "updated_at": "2026-12-08T16:11:14Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1724514565"
+            },
+            {
+              "id": 1719973542,
+              "tags": [],
+              "created_at": "2026-12-08T02:42:32Z",
+              "updated_at": "2026-12-08T02:42:32Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1719973542"
+            },
+            {
+              "id": 1713658620,
+              "tags": [],
               "created_at": "2026-12-07T09:04:07Z",
               "updated_at": "2026-12-07T09:04:07Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1713658620"
@@ -114514,7 +114595,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1997146,
+              "size_bytes": 1997147,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -114523,7 +114604,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-07T09:04:01.037055002Z"
+              "created": "2026-12-08T16:11:08.468657982Z"
             }
           ]
         },
