@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T21:17:45.295Z",
+  "fetched_at": "2026-12-10T23:04:53.518Z",
   "owner": "diegonmarcos",
   "total_packages": 644,
   "repos": {
@@ -341067,23 +341067,51 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api",
           "created_at": "2026-11-05T15:55:49Z",
-          "updated_at": "2026-12-09T13:37:46Z",
+          "updated_at": "2026-12-10T09:09:56Z",
           "versions": [
             {
-              "id": 1731246122,
+              "id": 1737554839,
               "tags": [
                 "buildcache"
               ],
+              "created_at": "2026-12-10T09:09:56Z",
+              "updated_at": "2026-12-10T09:09:56Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1737554839"
+            },
+            {
+              "id": 1737554237,
+              "tags": [
+                "68332d2d92c2",
+                "latest"
+              ],
+              "created_at": "2026-12-10T09:09:51Z",
+              "updated_at": "2026-12-10T09:09:51Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1737554237"
+            },
+            {
+              "id": 1737554187,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:50Z",
+              "updated_at": "2026-12-10T09:09:50Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1737554187"
+            },
+            {
+              "id": 1737554105,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:49Z",
+              "updated_at": "2026-12-10T09:09:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1737554105"
+            },
+            {
+              "id": 1731246122,
+              "tags": [],
               "created_at": "2026-12-09T13:37:43Z",
               "updated_at": "2026-12-09T13:37:43Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1731246122"
             },
             {
               "id": 1731245558,
-              "tags": [
-                "68332d2d92c2",
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T13:37:39Z",
               "updated_at": "2026-12-09T13:37:39Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1731245558"
@@ -343607,13 +343635,13 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 250597888,
+              "size_bytes": 256390339,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "/app",
               "env": [
                 "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
-                "NODE_VERSION=22.23.5",
+                "NODE_VERSION=22.24.0",
                 "YARN_VERSION=1.22.22"
               ],
               "labels": {
@@ -343622,7 +343650,7 @@
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
               },
               "layers_count": 11,
-              "created": "2026-12-09T13:37:28.934655345Z"
+              "created": "2026-12-10T09:09:32.456153747Z"
             }
           ]
         },
@@ -343631,14 +343659,35 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries",
           "created_at": "2026-11-05T15:55:52Z",
-          "updated_at": "2026-12-09T13:37:48Z",
+          "updated_at": "2026-12-10T09:09:59Z",
           "versions": [
             {
-              "id": 1731246276,
+              "id": 1737554741,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:55Z",
+              "updated_at": "2026-12-10T09:09:55Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1737554741"
+            },
+            {
+              "id": 1737554691,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:55Z",
+              "updated_at": "2026-12-10T09:09:55Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1737554691"
+            },
+            {
+              "id": 1737554646,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:54Z",
+              "updated_at": "2026-12-10T09:09:54Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1737554646"
+            },
+            {
+              "id": 1731246276,
+              "tags": [],
               "created_at": "2026-12-09T13:37:45Z",
               "updated_at": "2026-12-09T13:37:45Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1731246276"
@@ -345532,13 +345581,13 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 250597888,
+              "size_bytes": 256390339,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "/app",
               "env": [
                 "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
-                "NODE_VERSION=22.23.5",
+                "NODE_VERSION=22.24.0",
                 "YARN_VERSION=1.22.22"
               ],
               "labels": {
@@ -345547,7 +345596,7 @@
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
               },
               "layers_count": 11,
-              "created": "2026-12-09T13:37:28.934655345Z"
+              "created": "2026-12-10T09:09:32.456153747Z"
             }
           ]
         },
@@ -345556,13 +345605,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-configs",
           "created_at": "2026-11-05T15:54:53Z",
-          "updated_at": "2026-12-09T13:37:02Z",
+          "updated_at": "2026-12-10T09:09:11Z",
           "versions": [
             {
-              "id": 1731241029,
+              "id": 1737550476,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:11Z",
+              "updated_at": "2026-12-10T09:09:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-configs/1737550476"
+            },
+            {
+              "id": 1731241029,
+              "tags": [],
               "created_at": "2026-12-09T13:37:02Z",
               "updated_at": "2026-12-09T13:37:02Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-configs/1731241029"
@@ -346195,7 +346251,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1998138,
+              "size_bytes": 1998383,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -346204,7 +346260,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-09T13:36:56.179168933Z"
+              "created": "2026-12-10T09:09:05.393586366Z"
             }
           ]
         },
@@ -427092,14 +427148,28 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/gitea",
           "created_at": "2026-03-28T02:15:07Z",
-          "updated_at": "2026-12-09T13:38:05Z",
+          "updated_at": "2026-12-10T09:09:16Z",
           "versions": [
             {
-              "id": 1731247786,
+              "id": 1737550525,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:11Z",
+              "updated_at": "2026-12-10T09:09:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea/1737550525"
+            },
+            {
+              "id": 1737550477,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:11Z",
+              "updated_at": "2026-12-10T09:09:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea/1737550477"
+            },
+            {
+              "id": 1731247786,
+              "tags": [],
               "created_at": "2026-12-09T13:37:58Z",
               "updated_at": "2026-12-09T13:37:58Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea/1731247786"
@@ -429546,14 +429616,28 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/gitea-binaries",
           "created_at": "2026-08-01T13:09:15Z",
-          "updated_at": "2026-12-09T13:38:06Z",
+          "updated_at": "2026-12-10T09:09:16Z",
           "versions": [
             {
-              "id": 1731248498,
+              "id": 1737550763,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:14Z",
+              "updated_at": "2026-12-10T09:09:14Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1737550763"
+            },
+            {
+              "id": 1737550716,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:14Z",
+              "updated_at": "2026-12-10T09:09:14Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1737550716"
+            },
+            {
+              "id": 1731248498,
+              "tags": [],
               "created_at": "2026-12-09T13:38:03Z",
               "updated_at": "2026-12-09T13:38:03Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1731248498"
@@ -431563,13 +431647,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/gitea-configs",
           "created_at": "2026-03-31T23:51:54Z",
-          "updated_at": "2026-12-09T13:37:59Z",
+          "updated_at": "2026-12-10T09:09:11Z",
           "versions": [
             {
-              "id": 1731247974,
+              "id": 1737550479,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:11Z",
+              "updated_at": "2026-12-10T09:09:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea-configs/1737550479"
+            },
+            {
+              "id": 1731247974,
+              "tags": [],
               "created_at": "2026-12-09T13:37:59Z",
               "updated_at": "2026-12-09T13:37:59Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/gitea-configs/1731247974"
@@ -433259,7 +433350,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 2005750,
+              "size_bytes": 2005742,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -433268,7 +433359,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-09T13:37:52.20657501Z"
+              "created": "2026-12-10T09:09:05.39575053Z"
             }
           ]
         },
@@ -433277,23 +433368,51 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp",
           "created_at": "2026-04-25T10:29:30Z",
-          "updated_at": "2026-12-09T13:37:44Z",
+          "updated_at": "2026-12-10T09:09:39Z",
           "versions": [
             {
-              "id": 1731245993,
+              "id": 1737552982,
               "tags": [
                 "buildcache"
               ],
+              "created_at": "2026-12-10T09:09:38Z",
+              "updated_at": "2026-12-10T09:09:38Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1737552982"
+            },
+            {
+              "id": 1737552655,
+              "tags": [
+                "68332d2d92c2",
+                "latest"
+              ],
+              "created_at": "2026-12-10T09:09:34Z",
+              "updated_at": "2026-12-10T09:09:34Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1737552655"
+            },
+            {
+              "id": 1737552568,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:33Z",
+              "updated_at": "2026-12-10T09:09:33Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1737552568"
+            },
+            {
+              "id": 1737552516,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:33Z",
+              "updated_at": "2026-12-10T09:09:33Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1737552516"
+            },
+            {
+              "id": 1731245993,
+              "tags": [],
               "created_at": "2026-12-09T13:37:42Z",
               "updated_at": "2026-12-09T13:37:42Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1731245993"
             },
             {
               "id": 1731245168,
-              "tags": [
-                "68332d2d92c2",
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T13:37:35Z",
               "updated_at": "2026-12-09T13:37:35Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1731245168"
@@ -441832,13 +441951,13 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 141720426,
+              "size_bytes": 141720770,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "/app",
               "env": [
                 "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
-                "NODE_VERSION=22.23.5",
+                "NODE_VERSION=22.24.0",
                 "YARN_VERSION=1.22.22",
                 "HOME=/home/appuser"
               ],
@@ -441848,7 +441967,7 @@
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
               },
               "layers_count": 12,
-              "created": "2026-12-09T13:37:27.912815499Z"
+              "created": "2026-12-10T09:09:26.052262369Z"
             }
           ]
         },
@@ -441857,14 +441976,35 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries",
           "created_at": "2026-07-12T00:33:44Z",
-          "updated_at": "2026-12-09T13:37:46Z",
+          "updated_at": "2026-12-10T09:09:40Z",
           "versions": [
             {
-              "id": 1731245969,
+              "id": 1737553003,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:38Z",
+              "updated_at": "2026-12-10T09:09:38Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1737553003"
+            },
+            {
+              "id": 1737552953,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:38Z",
+              "updated_at": "2026-12-10T09:09:38Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1737552953"
+            },
+            {
+              "id": 1737552902,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:37Z",
+              "updated_at": "2026-12-10T09:09:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1737552902"
+            },
+            {
+              "id": 1731245969,
+              "tags": [],
               "created_at": "2026-12-09T13:37:42Z",
               "updated_at": "2026-12-09T13:37:42Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1731245969"
@@ -448594,13 +448734,13 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 141720426,
+              "size_bytes": 141720770,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "/app",
               "env": [
                 "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
-                "NODE_VERSION=22.23.5",
+                "NODE_VERSION=22.24.0",
                 "YARN_VERSION=1.22.22",
                 "HOME=/home/appuser"
               ],
@@ -448610,7 +448750,7 @@
                 "org.opencontainers.image.source": "https://github.com/diegonmarcos/cloudy-t-infra"
               },
               "layers_count": 12,
-              "created": "2026-12-09T13:37:27.912815499Z"
+              "created": "2026-12-10T09:09:26.052262369Z"
             }
           ]
         },
@@ -448619,13 +448759,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-configs",
           "created_at": "2026-04-25T11:59:14Z",
-          "updated_at": "2026-12-09T13:37:05Z",
+          "updated_at": "2026-12-10T09:09:11Z",
           "versions": [
             {
-              "id": 1731241387,
+              "id": 1737550510,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:11Z",
+              "updated_at": "2026-12-10T09:09:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-configs/1737550510"
+            },
+            {
+              "id": 1731241387,
+              "tags": [],
               "created_at": "2026-12-09T13:37:05Z",
               "updated_at": "2026-12-09T13:37:05Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-configs/1731241387"
@@ -452660,7 +452807,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1997077,
+              "size_bytes": 1998004,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -452669,7 +452816,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-09T13:36:59.363410968Z"
+              "created": "2026-12-10T09:09:05.396558985Z"
             }
           ]
         },
@@ -642257,14 +642404,28 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/redis",
           "created_at": "2026-03-27T22:49:38Z",
-          "updated_at": "2026-12-09T13:38:07Z",
+          "updated_at": "2026-12-10T09:09:33Z",
           "versions": [
             {
-              "id": 1731248188,
+              "id": 1737551792,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:26Z",
+              "updated_at": "2026-12-10T09:09:26Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/redis/1737551792"
+            },
+            {
+              "id": 1737551745,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:25Z",
+              "updated_at": "2026-12-10T09:09:25Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/redis/1737551745"
+            },
+            {
+              "id": 1731248188,
+              "tags": [],
               "created_at": "2026-12-09T13:38:01Z",
               "updated_at": "2026-12-09T13:38:01Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/redis/1731248188"
@@ -645010,14 +645171,28 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/redis-binaries",
           "created_at": "2026-10-17T13:51:00Z",
-          "updated_at": "2026-12-09T13:38:08Z",
+          "updated_at": "2026-12-10T09:09:34Z",
           "versions": [
             {
-              "id": 1731248739,
+              "id": 1737552318,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:31Z",
+              "updated_at": "2026-12-10T09:09:31Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/redis-binaries/1737552318"
+            },
+            {
+              "id": 1737552164,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:30Z",
+              "updated_at": "2026-12-10T09:09:30Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/redis-binaries/1737552164"
+            },
+            {
+              "id": 1731248739,
+              "tags": [],
               "created_at": "2026-12-09T13:38:05Z",
               "updated_at": "2026-12-09T13:38:05Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/redis-binaries/1731248739"
@@ -647430,13 +647605,20 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/redis-configs",
           "created_at": "2026-03-31T23:47:41Z",
-          "updated_at": "2026-12-09T13:38:00Z",
+          "updated_at": "2026-12-10T09:09:27Z",
           "versions": [
             {
-              "id": 1731248153,
+              "id": 1737551918,
               "tags": [
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:27Z",
+              "updated_at": "2026-12-10T09:09:27Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/redis-configs/1737551918"
+            },
+            {
+              "id": 1731248153,
+              "tags": [],
               "created_at": "2026-12-09T13:38:00Z",
               "updated_at": "2026-12-09T13:38:00Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/redis-configs/1731248153"
@@ -650778,7 +650960,7 @@
             {
               "os": "linux",
               "architecture": "arm64",
-              "size_bytes": 1997037,
+              "size_bytes": 1997039,
               "entrypoint": null,
               "exposed_ports": [],
               "working_dir": "",
@@ -650787,7 +650969,7 @@
               ],
               "labels": {},
               "layers_count": 2,
-              "created": "2026-12-09T13:37:54.163951599Z"
+              "created": "2026-12-10T09:09:22.476215087Z"
             }
           ]
         },
@@ -710398,14 +710580,28 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh",
           "created_at": "2026-10-13T18:53:04Z",
-          "updated_at": "2026-12-09T13:38:08Z",
+          "updated_at": "2026-12-10T09:09:48Z",
           "versions": [
             {
-              "id": 1731248342,
+              "id": 1737553418,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:43Z",
+              "updated_at": "2026-12-10T09:09:43Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1737553418"
+            },
+            {
+              "id": 1737553365,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:42Z",
+              "updated_at": "2026-12-10T09:09:42Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1737553365"
+            },
+            {
+              "id": 1731248342,
+              "tags": [],
               "created_at": "2026-12-09T13:38:02Z",
               "updated_at": "2026-12-09T13:38:02Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1731248342"
@@ -713128,14 +713324,28 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh-binaries",
           "created_at": "2026-10-13T18:53:07Z",
-          "updated_at": "2026-12-09T13:38:10Z",
+          "updated_at": "2026-12-10T09:09:50Z",
           "versions": [
             {
-              "id": 1731248781,
+              "id": 1737553829,
               "tags": [
                 "68332d2d92c2",
                 "latest"
               ],
+              "created_at": "2026-12-10T09:09:47Z",
+              "updated_at": "2026-12-10T09:09:47Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1737553829"
+            },
+            {
+              "id": 1737553777,
+              "tags": [],
+              "created_at": "2026-12-10T09:09:46Z",
+              "updated_at": "2026-12-10T09:09:46Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1737553777"
+            },
+            {
+              "id": 1731248781,
+              "tags": [],
               "created_at": "2026-12-09T13:38:06Z",
               "updated_at": "2026-12-09T13:38:06Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1731248781"
@@ -867667,13 +867877,111 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-account",
           "created_at": "2026-10-05T23:28:45Z",
-          "updated_at": "2026-12-05T05:50:38Z",
+          "updated_at": "2026-12-10T06:03:45Z",
           "versions": [
             {
-              "id": 1702983769,
+              "id": 1736647295,
               "tags": [
                 "v0.1.0-dev"
               ],
+              "created_at": "2026-12-10T06:03:45Z",
+              "updated_at": "2026-12-10T06:03:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736647295"
+            },
+            {
+              "id": 1736647224,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:03:44Z",
+              "updated_at": "2026-12-10T06:03:44Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736647224"
+            },
+            {
+              "id": 1736647167,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:03:43Z",
+              "updated_at": "2026-12-10T06:03:43Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736647167"
+            },
+            {
+              "id": 1736632084,
+              "tags": [
+                "v0.1.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T05:59:37Z",
+              "updated_at": "2026-12-10T05:59:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736632084"
+            },
+            {
+              "id": 1736632038,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T05:59:36Z",
+              "updated_at": "2026-12-10T05:59:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736632038"
+            },
+            {
+              "id": 1736631983,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T05:59:35Z",
+              "updated_at": "2026-12-10T05:59:35Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736631983"
+            },
+            {
+              "id": 1736486309,
+              "tags": [],
+              "created_at": "2026-12-10T05:16:37Z",
+              "updated_at": "2026-12-10T05:16:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736486309"
+            },
+            {
+              "id": 1736486264,
+              "tags": [
+                "sha-dedaa160-x86_64"
+              ],
+              "created_at": "2026-12-10T05:16:36Z",
+              "updated_at": "2026-12-10T05:16:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736486264"
+            },
+            {
+              "id": 1736486212,
+              "tags": [],
+              "created_at": "2026-12-10T05:16:35Z",
+              "updated_at": "2026-12-10T05:16:35Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736486212"
+            },
+            {
+              "id": 1736480076,
+              "tags": [],
+              "created_at": "2026-12-10T05:14:45Z",
+              "updated_at": "2026-12-10T05:14:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736480076"
+            },
+            {
+              "id": 1736480017,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:44Z",
+              "updated_at": "2026-12-10T05:14:44Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736480017"
+            },
+            {
+              "id": 1736479950,
+              "tags": [],
+              "created_at": "2026-12-10T05:14:44Z",
+              "updated_at": "2026-12-10T05:14:44Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1736479950"
+            },
+            {
+              "id": 1702983769,
+              "tags": [],
               "created_at": "2026-12-05T05:50:38Z",
               "updated_at": "2026-12-05T05:50:38Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1702983769"
@@ -867689,18 +867997,14 @@
             },
             {
               "id": 1702983683,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-05T05:50:37Z",
               "updated_at": "2026-12-05T05:50:37Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1702983683"
             },
             {
               "id": 1702982374,
-              "tags": [
-                "v0.1.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-05T05:50:09Z",
               "updated_at": "2026-12-05T05:50:09Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1702982374"
@@ -867716,9 +868020,7 @@
             },
             {
               "id": 1702982316,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-05T05:50:07Z",
               "updated_at": "2026-12-05T05:50:07Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-account/1702982316"
@@ -916933,13 +917235,59 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-c3",
           "created_at": "2026-09-30T08:00:49Z",
-          "updated_at": "2026-12-09T09:18:37Z",
+          "updated_at": "2026-12-10T06:06:49Z",
           "versions": [
             {
-              "id": 1729480946,
+              "id": 1736658540,
               "tags": [
                 "v0.3.0-dev"
               ],
+              "created_at": "2026-12-10T06:06:49Z",
+              "updated_at": "2026-12-10T06:06:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1736658540"
+            },
+            {
+              "id": 1736658490,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:06:48Z",
+              "updated_at": "2026-12-10T06:06:48Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1736658490"
+            },
+            {
+              "id": 1736658410,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:06:47Z",
+              "updated_at": "2026-12-10T06:06:47Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1736658410"
+            },
+            {
+              "id": 1736647123,
+              "tags": [],
+              "created_at": "2026-12-10T06:03:42Z",
+              "updated_at": "2026-12-10T06:03:42Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1736647123"
+            },
+            {
+              "id": 1736647083,
+              "tags": [],
+              "created_at": "2026-12-10T06:03:42Z",
+              "updated_at": "2026-12-10T06:03:42Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1736647083"
+            },
+            {
+              "id": 1736647023,
+              "tags": [],
+              "created_at": "2026-12-10T06:03:41Z",
+              "updated_at": "2026-12-10T06:03:41Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1736647023"
+            },
+            {
+              "id": 1729480946,
+              "tags": [],
               "created_at": "2026-12-09T09:18:37Z",
               "updated_at": "2026-12-09T09:18:37Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1729480946"
@@ -916955,9 +917303,7 @@
             },
             {
               "id": 1729480731,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:18:35Z",
               "updated_at": "2026-12-09T09:18:35Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-c3/1729480731"
@@ -949261,13 +949607,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-calc",
           "created_at": "2026-10-02T11:11:08Z",
-          "updated_at": "2026-12-09T09:28:50Z",
+          "updated_at": "2026-12-10T06:25:23Z",
           "versions": [
             {
-              "id": 1729546115,
+              "id": 1736732896,
+              "tags": [
+                "v0.1.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T06:25:23Z",
+              "updated_at": "2026-12-10T06:25:23Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1736732896"
+            },
+            {
+              "id": 1736732831,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:25:22Z",
+              "updated_at": "2026-12-10T06:25:22Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1736732831"
+            },
+            {
+              "id": 1736732766,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:25:22Z",
+              "updated_at": "2026-12-10T06:25:22Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1736732766"
+            },
+            {
+              "id": 1736691135,
               "tags": [
                 "v0.1.0-dev"
               ],
+              "created_at": "2026-12-10T06:15:17Z",
+              "updated_at": "2026-12-10T06:15:17Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1736691135"
+            },
+            {
+              "id": 1736691090,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:15:16Z",
+              "updated_at": "2026-12-10T06:15:16Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1736691090"
+            },
+            {
+              "id": 1736691015,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:15:15Z",
+              "updated_at": "2026-12-10T06:15:15Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1736691015"
+            },
+            {
+              "id": 1729546115,
+              "tags": [],
               "created_at": "2026-12-09T09:28:50Z",
               "updated_at": "2026-12-09T09:28:50Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1729546115"
@@ -949283,18 +949681,14 @@
             },
             {
               "id": 1729545536,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:28:45Z",
               "updated_at": "2026-12-09T09:28:45Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1729545536"
             },
             {
               "id": 1729540263,
-              "tags": [
-                "v0.1.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:27:55Z",
               "updated_at": "2026-12-09T09:27:55Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1729540263"
@@ -949310,9 +949704,7 @@
             },
             {
               "id": 1729539907,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:27:52Z",
               "updated_at": "2026-12-09T09:27:52Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-calc/1729539907"
@@ -985844,8 +986236,58 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-mail",
           "created_at": "2026-11-28T06:11:21Z",
-          "updated_at": "2026-12-09T12:12:42Z",
+          "updated_at": "2026-12-10T13:34:16Z",
           "versions": [
+            {
+              "id": 1739299813,
+              "tags": [
+                "sha-f336e560"
+              ],
+              "created_at": "2026-12-10T13:34:16Z",
+              "updated_at": "2026-12-10T13:34:16Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1739299813"
+            },
+            {
+              "id": 1739299710,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T13:34:16Z",
+              "updated_at": "2026-12-10T13:34:16Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1739299710"
+            },
+            {
+              "id": 1737077438,
+              "tags": [
+                "sha-f0b61b00"
+              ],
+              "created_at": "2026-12-10T07:44:09Z",
+              "updated_at": "2026-12-10T07:44:09Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1737077438"
+            },
+            {
+              "id": 1737077367,
+              "tags": [],
+              "created_at": "2026-12-10T07:44:08Z",
+              "updated_at": "2026-12-10T07:44:08Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1737077367"
+            },
+            {
+              "id": 1736661937,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:07:41Z",
+              "updated_at": "2026-12-10T06:07:41Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1736661937"
+            },
+            {
+              "id": 1736661894,
+              "tags": [],
+              "created_at": "2026-12-10T06:07:40Z",
+              "updated_at": "2026-12-10T06:07:40Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1736661894"
+            },
             {
               "id": 1730638270,
               "tags": [
@@ -985857,9 +986299,7 @@
             },
             {
               "id": 1730638130,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T12:12:40Z",
               "updated_at": "2026-12-09T12:12:40Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1730638130"
@@ -1017549,13 +1017989,57 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-drive",
           "created_at": "2026-09-13T13:27:32Z",
-          "updated_at": "2026-12-09T09:21:47Z",
+          "updated_at": "2026-12-10T06:14:20Z",
           "versions": [
             {
-              "id": 1729501141,
+              "id": 1736687550,
               "tags": [
+                "v0.6.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T06:14:20Z",
+              "updated_at": "2026-12-10T06:14:20Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1736687550"
+            },
+            {
+              "id": 1736687488,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:14:19Z",
+              "updated_at": "2026-12-10T06:14:19Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1736687488"
+            },
+            {
+              "id": 1736687401,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:14:18Z",
+              "updated_at": "2026-12-10T06:14:18Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1736687401"
+            },
+            {
+              "id": 1736683117,
+              "tags": [
+                "sha-834051c8",
                 "v0.6.0-dev"
               ],
+              "created_at": "2026-12-10T06:13:12Z",
+              "updated_at": "2026-12-10T06:13:12Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1736683117"
+            },
+            {
+              "id": 1736683081,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:13:12Z",
+              "updated_at": "2026-12-10T06:13:12Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1736683081"
+            },
+            {
+              "id": 1729501141,
+              "tags": [],
               "created_at": "2026-12-09T09:21:47Z",
               "updated_at": "2026-12-09T09:21:47Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1729501141"
@@ -1017571,18 +1018055,14 @@
             },
             {
               "id": 1729500878,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:21:44Z",
               "updated_at": "2026-12-09T09:21:44Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1729500878"
             },
             {
               "id": 1729476936,
-              "tags": [
-                "v0.6.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:17:58Z",
               "updated_at": "2026-12-09T09:17:58Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1729476936"
@@ -1017598,9 +1018078,7 @@
             },
             {
               "id": 1729476788,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:17:56Z",
               "updated_at": "2026-12-09T09:17:56Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-drive/1729476788"
@@ -1058461,13 +1058939,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-kg-store",
           "created_at": "2026-10-27T23:08:22Z",
-          "updated_at": "2026-12-09T09:14:19Z",
+          "updated_at": "2026-12-10T05:59:24Z",
           "versions": [
             {
-              "id": 1729454697,
+              "id": 1736631358,
               "tags": [
                 "v0.1.0-dev"
               ],
+              "created_at": "2026-12-10T05:59:24Z",
+              "updated_at": "2026-12-10T05:59:24Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1736631358"
+            },
+            {
+              "id": 1736631308,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T05:59:23Z",
+              "updated_at": "2026-12-10T05:59:23Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1736631308"
+            },
+            {
+              "id": 1736631254,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:59:22Z",
+              "updated_at": "2026-12-10T05:59:22Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1736631254"
+            },
+            {
+              "id": 1736629023,
+              "tags": [
+                "v0.1.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T05:58:39Z",
+              "updated_at": "2026-12-10T05:58:39Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1736629023"
+            },
+            {
+              "id": 1736628995,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T05:58:38Z",
+              "updated_at": "2026-12-10T05:58:38Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1736628995"
+            },
+            {
+              "id": 1736628968,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T05:58:37Z",
+              "updated_at": "2026-12-10T05:58:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1736628968"
+            },
+            {
+              "id": 1729454697,
+              "tags": [],
               "created_at": "2026-12-09T09:14:19Z",
               "updated_at": "2026-12-09T09:14:19Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1729454697"
@@ -1058483,18 +1059013,14 @@
             },
             {
               "id": 1729454487,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:14:17Z",
               "updated_at": "2026-12-09T09:14:17Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1729454487"
             },
             {
               "id": 1729427636,
-              "tags": [
-                "v0.1.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:10:04Z",
               "updated_at": "2026-12-09T09:10:04Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1729427636"
@@ -1058510,9 +1059036,7 @@
             },
             {
               "id": 1729427260,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:10:01Z",
               "updated_at": "2026-12-09T09:10:01Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1729427260"
@@ -1074552,8 +1075076,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-analytics-sink",
           "created_at": "2026-10-06T13:26:12Z",
-          "updated_at": "2026-12-09T08:30:44Z",
+          "updated_at": "2026-12-10T05:14:28Z",
           "versions": [
+            {
+              "id": 1736479109,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:28Z",
+              "updated_at": "2026-12-10T05:14:28Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1736479109"
+            },
+            {
+              "id": 1736479046,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:28Z",
+              "updated_at": "2026-12-10T05:14:28Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1736479046"
+            },
             {
               "id": 1729193268,
               "tags": [
@@ -1074565,9 +1075107,7 @@
             },
             {
               "id": 1729193168,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:30:43Z",
               "updated_at": "2026-12-09T08:30:43Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1729193168"
@@ -1079722,8 +1080262,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-cal",
           "created_at": "2026-10-17T19:59:24Z",
-          "updated_at": "2026-12-09T08:30:49Z",
+          "updated_at": "2026-12-10T05:14:33Z",
           "versions": [
+            {
+              "id": 1736479361,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:32Z",
+              "updated_at": "2026-12-10T05:14:32Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1736479361"
+            },
+            {
+              "id": 1736479319,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:32Z",
+              "updated_at": "2026-12-10T05:14:32Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1736479319"
+            },
             {
               "id": 1729193634,
               "tags": [
@@ -1079735,9 +1080293,7 @@
             },
             {
               "id": 1729193546,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:30:48Z",
               "updated_at": "2026-12-09T08:30:48Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1729193546"
@@ -1082818,8 +1083374,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-calc",
           "created_at": "2026-10-02T11:13:09Z",
-          "updated_at": "2026-12-09T08:30:54Z",
+          "updated_at": "2026-12-10T05:14:37Z",
           "versions": [
+            {
+              "id": 1736479598,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:37Z",
+              "updated_at": "2026-12-10T05:14:37Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1736479598"
+            },
+            {
+              "id": 1736479555,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:36Z",
+              "updated_at": "2026-12-10T05:14:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1736479555"
+            },
             {
               "id": 1729194062,
               "tags": [
@@ -1082831,9 +1083405,7 @@
             },
             {
               "id": 1729193957,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:30:52Z",
               "updated_at": "2026-12-09T08:30:52Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1729193957"
@@ -1086634,8 +1087206,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-decisions-engine",
           "created_at": "2026-10-06T23:34:10Z",
-          "updated_at": "2026-12-09T08:30:58Z",
+          "updated_at": "2026-12-10T05:14:41Z",
           "versions": [
+            {
+              "id": 1736479782,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:41Z",
+              "updated_at": "2026-12-10T05:14:41Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1736479782"
+            },
+            {
+              "id": 1736479751,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:40Z",
+              "updated_at": "2026-12-10T05:14:40Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1736479751"
+            },
             {
               "id": 1729194524,
               "tags": [
@@ -1086647,9 +1087237,7 @@
             },
             {
               "id": 1729194411,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:30:57Z",
               "updated_at": "2026-12-09T08:30:57Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1729194411"
@@ -1090194,8 +1090782,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-feed",
           "created_at": "2026-10-17T20:12:35Z",
-          "updated_at": "2026-12-09T08:31:03Z",
+          "updated_at": "2026-12-10T05:14:46Z",
           "versions": [
+            {
+              "id": 1736480101,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:46Z",
+              "updated_at": "2026-12-10T05:14:46Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1736480101"
+            },
+            {
+              "id": 1736480038,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:45Z",
+              "updated_at": "2026-12-10T05:14:45Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1736480038"
+            },
             {
               "id": 1729195008,
               "tags": [
@@ -1090207,9 +1090813,7 @@
             },
             {
               "id": 1729194902,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:02Z",
               "updated_at": "2026-12-09T08:31:02Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1729194902"
@@ -1093869,8 +1094473,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-fleetconfig",
           "created_at": "2026-10-03T21:12:58Z",
-          "updated_at": "2026-12-09T08:31:07Z",
+          "updated_at": "2026-12-10T05:14:49Z",
           "versions": [
+            {
+              "id": 1736480342,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:49Z",
+              "updated_at": "2026-12-10T05:14:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1736480342"
+            },
+            {
+              "id": 1736480286,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:49Z",
+              "updated_at": "2026-12-10T05:14:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1736480286"
+            },
             {
               "id": 1729195472,
               "tags": [
@@ -1093882,9 +1094504,7 @@
             },
             {
               "id": 1729195388,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:06Z",
               "updated_at": "2026-12-09T08:31:06Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1729195388"
@@ -1097567,8 +1098187,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-gh",
           "created_at": "2026-09-29T17:56:07Z",
-          "updated_at": "2026-12-09T08:31:13Z",
+          "updated_at": "2026-12-10T05:14:54Z",
           "versions": [
+            {
+              "id": 1736480577,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:54Z",
+              "updated_at": "2026-12-10T05:14:54Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1736480577"
+            },
+            {
+              "id": 1736480538,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:53Z",
+              "updated_at": "2026-12-10T05:14:53Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1736480538"
+            },
             {
               "id": 1729195988,
               "tags": [
@@ -1097580,9 +1098218,7 @@
             },
             {
               "id": 1729195908,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:12Z",
               "updated_at": "2026-12-09T08:31:12Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1729195908"
@@ -1104206,8 +1104842,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ml-l-image-mlkit",
           "created_at": "2026-09-17T13:07:05Z",
-          "updated_at": "2026-12-09T08:31:19Z",
+          "updated_at": "2026-12-10T05:14:59Z",
           "versions": [
+            {
+              "id": 1736480889,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:14:59Z",
+              "updated_at": "2026-12-10T05:14:59Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1736480889"
+            },
+            {
+              "id": 1736480838,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:14:58Z",
+              "updated_at": "2026-12-10T05:14:58Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1736480838"
+            },
             {
               "id": 1729196657,
               "tags": [
@@ -1104219,9 +1104873,7 @@
             },
             {
               "id": 1729196543,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:18Z",
               "updated_at": "2026-12-09T08:31:18Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1729196543"
@@ -1108534,8 +1109186,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ml-l-sound-yamnet",
           "created_at": "2026-10-03T12:59:00Z",
-          "updated_at": "2026-12-09T08:31:24Z",
+          "updated_at": "2026-12-10T05:15:04Z",
           "versions": [
+            {
+              "id": 1736481123,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:15:04Z",
+              "updated_at": "2026-12-10T05:15:04Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1736481123"
+            },
+            {
+              "id": 1736481060,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:15:02Z",
+              "updated_at": "2026-12-10T05:15:02Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1736481060"
+            },
             {
               "id": 1729197131,
               "tags": [
@@ -1108547,9 +1109217,7 @@
             },
             {
               "id": 1729197054,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:23Z",
               "updated_at": "2026-12-09T08:31:23Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1729197054"
@@ -1114217,8 +1114885,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-mounts-engine",
           "created_at": "2026-10-20T21:50:20Z",
-          "updated_at": "2026-12-09T08:31:29Z",
+          "updated_at": "2026-12-10T05:15:08Z",
           "versions": [
+            {
+              "id": 1736481352,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:15:08Z",
+              "updated_at": "2026-12-10T05:15:08Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1736481352"
+            },
+            {
+              "id": 1736481300,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:15:07Z",
+              "updated_at": "2026-12-10T05:15:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1736481300"
+            },
             {
               "id": 1729197515,
               "tags": [
@@ -1114230,9 +1114916,7 @@
             },
             {
               "id": 1729197434,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:28Z",
               "updated_at": "2026-12-09T08:31:28Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1729197434"
@@ -1117109,8 +1117793,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-net-wg",
           "created_at": "2026-10-17T20:37:54Z",
-          "updated_at": "2026-12-09T08:31:34Z",
+          "updated_at": "2026-12-10T05:15:13Z",
           "versions": [
+            {
+              "id": 1736481601,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:15:13Z",
+              "updated_at": "2026-12-10T05:15:13Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1736481601"
+            },
+            {
+              "id": 1736481577,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:15:12Z",
+              "updated_at": "2026-12-10T05:15:12Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1736481577"
+            },
             {
               "id": 1729197990,
               "tags": [
@@ -1117122,9 +1117824,7 @@
             },
             {
               "id": 1729197901,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:33Z",
               "updated_at": "2026-12-09T08:31:33Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1729197901"
@@ -1120143,8 +1120843,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-news",
           "created_at": "2026-10-17T20:44:25Z",
-          "updated_at": "2026-12-09T08:31:38Z",
+          "updated_at": "2026-12-10T05:15:17Z",
           "versions": [
+            {
+              "id": 1736481832,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:15:17Z",
+              "updated_at": "2026-12-10T05:15:17Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1736481832"
+            },
+            {
+              "id": 1736481779,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:15:16Z",
+              "updated_at": "2026-12-10T05:15:16Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1736481779"
+            },
             {
               "id": 1729198443,
               "tags": [
@@ -1120156,9 +1120874,7 @@
             },
             {
               "id": 1729198338,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:37Z",
               "updated_at": "2026-12-09T08:31:37Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1729198338"
@@ -1123191,8 +1123907,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ops-engine",
           "created_at": "2026-10-06T16:24:56Z",
-          "updated_at": "2026-12-09T08:31:43Z",
+          "updated_at": "2026-12-10T05:15:21Z",
           "versions": [
+            {
+              "id": 1736482065,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:15:21Z",
+              "updated_at": "2026-12-10T05:15:21Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1736482065"
+            },
+            {
+              "id": 1736482031,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:15:20Z",
+              "updated_at": "2026-12-10T05:15:20Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1736482031"
+            },
             {
               "id": 1729198925,
               "tags": [
@@ -1123204,9 +1123938,7 @@
             },
             {
               "id": 1729198815,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:42Z",
               "updated_at": "2026-12-09T08:31:42Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1729198815"
@@ -1127355,8 +1128087,26 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-rclone-engine",
           "created_at": "2026-10-20T19:43:41Z",
-          "updated_at": "2026-12-09T08:31:49Z",
+          "updated_at": "2026-12-10T05:15:26Z",
           "versions": [
+            {
+              "id": 1736482330,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:15:26Z",
+              "updated_at": "2026-12-10T05:15:26Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1736482330"
+            },
+            {
+              "id": 1736482291,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:15:25Z",
+              "updated_at": "2026-12-10T05:15:25Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1736482291"
+            },
             {
               "id": 1729199529,
               "tags": [
@@ -1127368,9 +1128118,7 @@
             },
             {
               "id": 1729199375,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:31:48Z",
               "updated_at": "2026-12-09T08:31:48Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1729199375"
@@ -1136315,13 +1137063,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-me",
           "created_at": "2026-11-27T19:47:22Z",
-          "updated_at": "2026-12-09T09:18:09Z",
+          "updated_at": "2026-12-10T06:39:44Z",
           "versions": [
             {
-              "id": 1729477971,
+              "id": 1736790127,
               "tags": [
                 "v0.1.0-dev"
               ],
+              "created_at": "2026-12-10T06:39:44Z",
+              "updated_at": "2026-12-10T06:39:44Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1736790127"
+            },
+            {
+              "id": 1736790067,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:39:43Z",
+              "updated_at": "2026-12-10T06:39:43Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1736790067"
+            },
+            {
+              "id": 1736790012,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:39:42Z",
+              "updated_at": "2026-12-10T06:39:42Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1736790012"
+            },
+            {
+              "id": 1736637140,
+              "tags": [
+                "v0.1.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T06:01:05Z",
+              "updated_at": "2026-12-10T06:01:05Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1736637140"
+            },
+            {
+              "id": 1736637095,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:01:04Z",
+              "updated_at": "2026-12-10T06:01:04Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1736637095"
+            },
+            {
+              "id": 1736637036,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:01:03Z",
+              "updated_at": "2026-12-10T06:01:03Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1736637036"
+            },
+            {
+              "id": 1729477971,
+              "tags": [],
               "created_at": "2026-12-09T09:18:09Z",
               "updated_at": "2026-12-09T09:18:09Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1729477971"
@@ -1136337,18 +1137137,14 @@
             },
             {
               "id": 1729477813,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:18:07Z",
               "updated_at": "2026-12-09T09:18:07Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1729477813"
             },
             {
               "id": 1729476136,
-              "tags": [
-                "v0.1.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:17:50Z",
               "updated_at": "2026-12-09T09:17:50Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1729476136"
@@ -1136364,9 +1137160,7 @@
             },
             {
               "id": 1729475857,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:17:47Z",
               "updated_at": "2026-12-09T09:17:47Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-me/1729475857"
@@ -1265481,13 +1266275,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-store",
           "created_at": "2026-10-05T21:22:32Z",
-          "updated_at": "2026-12-09T09:15:20Z",
+          "updated_at": "2026-12-10T05:20:07Z",
           "versions": [
             {
-              "id": 1729461140,
+              "id": 1736498467,
+              "tags": [
+                "v0.1.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T05:20:07Z",
+              "updated_at": "2026-12-10T05:20:07Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1736498467"
+            },
+            {
+              "id": 1736498423,
+              "tags": [
+                "sha-dedaa160-x86_64"
+              ],
+              "created_at": "2026-12-10T05:20:06Z",
+              "updated_at": "2026-12-10T05:20:06Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1736498423"
+            },
+            {
+              "id": 1736498385,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T05:20:06Z",
+              "updated_at": "2026-12-10T05:20:06Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1736498385"
+            },
+            {
+              "id": 1736485257,
               "tags": [
                 "v0.1.0-dev"
               ],
+              "created_at": "2026-12-10T05:16:19Z",
+              "updated_at": "2026-12-10T05:16:19Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1736485257"
+            },
+            {
+              "id": 1736485207,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:16:18Z",
+              "updated_at": "2026-12-10T05:16:18Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1736485207"
+            },
+            {
+              "id": 1736485103,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T05:16:16Z",
+              "updated_at": "2026-12-10T05:16:16Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1736485103"
+            },
+            {
+              "id": 1729461140,
+              "tags": [],
               "created_at": "2026-12-09T09:15:19Z",
               "updated_at": "2026-12-09T09:15:19Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1729461140"
@@ -1265503,18 +1266349,14 @@
             },
             {
               "id": 1729460958,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:15:18Z",
               "updated_at": "2026-12-09T09:15:18Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1729460958"
             },
             {
               "id": 1729453841,
-              "tags": [
-                "v0.1.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:14:10Z",
               "updated_at": "2026-12-09T09:14:10Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1729453841"
@@ -1265530,9 +1266372,7 @@
             },
             {
               "id": 1729453620,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:14:08Z",
               "updated_at": "2026-12-09T09:14:08Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-store/1729453620"
@@ -1287255,13 +1288095,111 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp",
           "created_at": "2026-08-28T09:34:41Z",
-          "updated_at": "2026-12-09T08:36:53Z",
+          "updated_at": "2026-12-10T06:12:59Z",
           "versions": [
             {
-              "id": 1729228245,
+              "id": 1736682171,
               "tags": [
                 "v0.1.1-dev"
               ],
+              "created_at": "2026-12-10T06:12:59Z",
+              "updated_at": "2026-12-10T06:12:59Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736682171"
+            },
+            {
+              "id": 1736682104,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:12:58Z",
+              "updated_at": "2026-12-10T06:12:58Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736682104"
+            },
+            {
+              "id": 1736682010,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:12:57Z",
+              "updated_at": "2026-12-10T06:12:57Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736682010"
+            },
+            {
+              "id": 1736675010,
+              "tags": [
+                "v0.1.1-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T06:11:08Z",
+              "updated_at": "2026-12-10T06:11:08Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736675010"
+            },
+            {
+              "id": 1736674923,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:11:06Z",
+              "updated_at": "2026-12-10T06:11:06Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736674923"
+            },
+            {
+              "id": 1736674850,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:11:05Z",
+              "updated_at": "2026-12-10T06:11:05Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736674850"
+            },
+            {
+              "id": 1736523000,
+              "tags": [],
+              "created_at": "2026-12-10T05:27:11Z",
+              "updated_at": "2026-12-10T05:27:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736523000"
+            },
+            {
+              "id": 1736522951,
+              "tags": [
+                "sha-dedaa160"
+              ],
+              "created_at": "2026-12-10T05:27:10Z",
+              "updated_at": "2026-12-10T05:27:10Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736522951"
+            },
+            {
+              "id": 1736522906,
+              "tags": [],
+              "created_at": "2026-12-10T05:27:09Z",
+              "updated_at": "2026-12-10T05:27:09Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736522906"
+            },
+            {
+              "id": 1736514549,
+              "tags": [],
+              "created_at": "2026-12-10T05:24:51Z",
+              "updated_at": "2026-12-10T05:24:51Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736514549"
+            },
+            {
+              "id": 1736514497,
+              "tags": [
+                "sha-dedaa160-x86_64"
+              ],
+              "created_at": "2026-12-10T05:24:50Z",
+              "updated_at": "2026-12-10T05:24:50Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736514497"
+            },
+            {
+              "id": 1736514446,
+              "tags": [],
+              "created_at": "2026-12-10T05:24:49Z",
+              "updated_at": "2026-12-10T05:24:49Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1736514446"
+            },
+            {
+              "id": 1729228245,
+              "tags": [],
               "created_at": "2026-12-09T08:36:53Z",
               "updated_at": "2026-12-09T08:36:53Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1729228245"
@@ -1287277,18 +1288215,14 @@
             },
             {
               "id": 1729228114,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:36:51Z",
               "updated_at": "2026-12-09T08:36:51Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1729228114"
             },
             {
               "id": 1729219546,
-              "tags": [
-                "v0.1.1-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:35:16Z",
               "updated_at": "2026-12-09T08:35:16Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1729219546"
@@ -1287304,9 +1288238,7 @@
             },
             {
               "id": 1729219371,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T08:35:14Z",
               "updated_at": "2026-12-09T08:35:14Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1729219371"
@@ -1327239,13 +1328171,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-superintel",
           "created_at": "2026-10-24T19:31:09Z",
-          "updated_at": "2026-12-09T09:13:35Z",
+          "updated_at": "2026-12-10T06:05:13Z",
           "versions": [
             {
-              "id": 1729450105,
+              "id": 1736652612,
+              "tags": [
+                "v0.1.0-dev"
+              ],
+              "created_at": "2026-12-10T06:05:13Z",
+              "updated_at": "2026-12-10T06:05:13Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1736652612"
+            },
+            {
+              "id": 1736652545,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:05:12Z",
+              "updated_at": "2026-12-10T06:05:12Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1736652545"
+            },
+            {
+              "id": 1736652474,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:05:11Z",
+              "updated_at": "2026-12-10T06:05:11Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1736652474"
+            },
+            {
+              "id": 1736650133,
               "tags": [
                 "v0.1.0-dev-x86_64"
               ],
+              "created_at": "2026-12-10T06:04:32Z",
+              "updated_at": "2026-12-10T06:04:32Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1736650133"
+            },
+            {
+              "id": 1736650063,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:04:31Z",
+              "updated_at": "2026-12-10T06:04:31Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1736650063"
+            },
+            {
+              "id": 1736649990,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:04:30Z",
+              "updated_at": "2026-12-10T06:04:30Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1736649990"
+            },
+            {
+              "id": 1729450105,
+              "tags": [],
               "created_at": "2026-12-09T09:13:35Z",
               "updated_at": "2026-12-09T09:13:35Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1729450105"
@@ -1327261,18 +1328245,14 @@
             },
             {
               "id": 1729449968,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:13:33Z",
               "updated_at": "2026-12-09T09:13:33Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1729449968"
             },
             {
               "id": 1729432816,
-              "tags": [
-                "v0.1.0-dev"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:10:52Z",
               "updated_at": "2026-12-09T09:10:52Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1729432816"
@@ -1327288,9 +1328268,7 @@
             },
             {
               "id": 1729432571,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:10:50Z",
               "updated_at": "2026-12-09T09:10:50Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1729432571"
@@ -1339201,13 +1340179,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-tasks",
           "created_at": "2026-10-14T08:19:19Z",
-          "updated_at": "2026-12-09T09:13:05Z",
+          "updated_at": "2026-12-10T06:02:53Z",
           "versions": [
             {
-              "id": 1729447163,
+              "id": 1736644155,
               "tags": [
                 "v0.3.0-dev"
               ],
+              "created_at": "2026-12-10T06:02:53Z",
+              "updated_at": "2026-12-10T06:02:53Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1736644155"
+            },
+            {
+              "id": 1736644107,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:02:53Z",
+              "updated_at": "2026-12-10T06:02:53Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1736644107"
+            },
+            {
+              "id": 1736644055,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:02:52Z",
+              "updated_at": "2026-12-10T06:02:52Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1736644055"
+            },
+            {
+              "id": 1736639073,
+              "tags": [
+                "v0.3.0-dev-x86_64"
+              ],
+              "created_at": "2026-12-10T06:01:36Z",
+              "updated_at": "2026-12-10T06:01:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1736639073"
+            },
+            {
+              "id": 1736639035,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:01:36Z",
+              "updated_at": "2026-12-10T06:01:36Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1736639035"
+            },
+            {
+              "id": 1736638988,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:01:35Z",
+              "updated_at": "2026-12-10T06:01:35Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1736638988"
+            },
+            {
+              "id": 1729447163,
+              "tags": [],
               "created_at": "2026-12-09T09:13:05Z",
               "updated_at": "2026-12-09T09:13:05Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1729447163"
@@ -1339223,18 +1340253,14 @@
             },
             {
               "id": 1729446890,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:13:02Z",
               "updated_at": "2026-12-09T09:13:02Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1729446890"
             },
             {
               "id": 1729432935,
-              "tags": [
-                "v0.3.0-dev-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:10:53Z",
               "updated_at": "2026-12-09T09:10:53Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1729432935"
@@ -1339250,9 +1340276,7 @@
             },
             {
               "id": 1729432762,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-09T09:10:51Z",
               "updated_at": "2026-12-09T09:10:51Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1729432762"
@@ -1373657,13 +1374681,65 @@
           "visibility": "public",
           "html_url": "https://github.com/users/diegonmarcos/packages/container/package/cloud-vault",
           "created_at": "2026-08-28T09:34:22Z",
-          "updated_at": "2026-12-05T05:58:47Z",
+          "updated_at": "2026-12-10T06:08:30Z",
           "versions": [
             {
-              "id": 1703005335,
+              "id": 1736665185,
               "tags": [
                 "v0.1.0-dev-x86_64"
               ],
+              "created_at": "2026-12-10T06:08:30Z",
+              "updated_at": "2026-12-10T06:08:30Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1736665185"
+            },
+            {
+              "id": 1736665090,
+              "tags": [
+                "sha-834051c8-x86_64"
+              ],
+              "created_at": "2026-12-10T06:08:29Z",
+              "updated_at": "2026-12-10T06:08:29Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1736665090"
+            },
+            {
+              "id": 1736665024,
+              "tags": [
+                "latest-x86_64"
+              ],
+              "created_at": "2026-12-10T06:08:28Z",
+              "updated_at": "2026-12-10T06:08:28Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1736665024"
+            },
+            {
+              "id": 1736664937,
+              "tags": [
+                "v0.1.0-dev"
+              ],
+              "created_at": "2026-12-10T06:08:27Z",
+              "updated_at": "2026-12-10T06:08:27Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1736664937"
+            },
+            {
+              "id": 1736664892,
+              "tags": [
+                "sha-834051c8"
+              ],
+              "created_at": "2026-12-10T06:08:26Z",
+              "updated_at": "2026-12-10T06:08:26Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1736664892"
+            },
+            {
+              "id": 1736664844,
+              "tags": [
+                "latest"
+              ],
+              "created_at": "2026-12-10T06:08:25Z",
+              "updated_at": "2026-12-10T06:08:25Z",
+              "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1736664844"
+            },
+            {
+              "id": 1703005335,
+              "tags": [],
               "created_at": "2026-12-05T05:58:47Z",
               "updated_at": "2026-12-05T05:58:47Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1703005335"
@@ -1373679,18 +1374755,14 @@
             },
             {
               "id": 1703005244,
-              "tags": [
-                "latest-x86_64"
-              ],
+              "tags": [],
               "created_at": "2026-12-05T05:58:45Z",
               "updated_at": "2026-12-05T05:58:45Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1703005244"
             },
             {
               "id": 1703005178,
-              "tags": [
-                "v0.1.0-dev"
-              ],
+              "tags": [],
               "created_at": "2026-12-05T05:58:43Z",
               "updated_at": "2026-12-05T05:58:43Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1703005178"
@@ -1373706,9 +1374778,7 @@
             },
             {
               "id": 1703005066,
-              "tags": [
-                "latest"
-              ],
+              "tags": [],
               "created_at": "2026-12-05T05:58:41Z",
               "updated_at": "2026-12-05T05:58:41Z",
               "html_url": "https://github.com/users/diegonmarcos/packages/container/cloud-vault/1703005066"
