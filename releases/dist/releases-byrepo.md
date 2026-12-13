@@ -3,7 +3,7 @@
   <img src="https://img.shields.io/badge/%F0%9F%93%81%20By%20Repo-2f81f7?style=for-the-badge" alt="By Repo" height="28">
 </p>
 
-<p align="center"><sub><b>1642</b> releases · <b>31,727</b> downloads</sub></p>
+<p align="center"><sub><b>1642</b> releases · <b>39,443</b> downloads</sub></p>
 
 # 🚀 Releases — By Repository
 
@@ -21,461 +21,461 @@
 
 | Release | Tag | State | Assets | Downloads | Published |
 |:---|:---|:---|:---|:---|:---|
-| [vm-pilotd-139afffd406f](https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-139afffd406f) | `vm-pilotd-139afffd406f` | latest | 4 | 4 | today |
-| [vm-pilotd-2d70aa3333ce](https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-2d70aa3333ce) | `vm-pilotd-2d70aa3333ce` | latest | 4 | 10 | 18 days ago |
+| [vm-pilotd-139afffd406f](https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-139afffd406f) | `vm-pilotd-139afffd406f` | latest | 4 | 4 | yesterday |
+| [vm-pilotd-2d70aa3333ce](https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-2d70aa3333ce) | `vm-pilotd-2d70aa3333ce` | latest | 4 | 10 | 19 days ago |
 
 ---
 
-### 📁 [cloudy-u-android](https://github.com/diegonmarcos/cloudy-u-android/releases) <sup>1609 · 28,328 downloads</sup>
+### 📁 [cloudy-u-android](https://github.com/diegonmarcos/cloudy-u-android/releases) <sup>1609 · 36,038 downloads</sup>
 
 | Release | Tag | State | Assets | Downloads | Published |
 |:---|:---|:---|:---|:---|:---|
-| [Cloud Matrix · 20261212.195931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195931) | `cloud-comms-matrix-20261212.195931` | latest | 1 | 3 | today |
-| [Cloud Matrix · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195207) | `cloud-comms-matrix-20261212.195207` | latest | 1 | 1 | today |
-| [Cloud Matrix · 20261212.182116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.182116) | `cloud-comms-matrix-20261212.182116` | latest | 1 | 1 | today |
-| [Cloud Matrix · 20261212.163050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.163050) | `cloud-comms-matrix-20261212.163050` | latest | 1 | 1 | today |
-| [Cloud Matrix · 20261212.090914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.090914) | `cloud-comms-matrix-20261212.090914` | latest | 1 | 3 | today |
-| [Cloud Matrix · 20261212.085653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.085653) | `cloud-comms-matrix-20261212.085653` | latest | 1 | 1 | today |
-| [Cloud Matrix · 20261212.081746](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.081746) | `cloud-comms-matrix-20261212.081746` | latest | 1 | 1 | today |
-| [Cloud Matrix · 20261212.063845](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.063845) | `cloud-comms-matrix-20261212.063845` | latest | 1 | 2 | today |
-| [Cloud Matrix · 20261212.055026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.055026) | `cloud-comms-matrix-20261212.055026` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.195828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195828) | `cloud-comms-mail-20261212.195828` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195207) | `cloud-comms-mail-20261212.195207` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.185829](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.185829) | `cloud-comms-mail-20261212.185829` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.163050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.163050) | `cloud-comms-mail-20261212.163050` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.104327](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.104327) | `cloud-comms-mail-20261212.104327` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.090914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.090914) | `cloud-comms-mail-20261212.090914` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.072047](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.072047) | `cloud-comms-mail-20261212.072047` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.071412](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.071412) | `cloud-comms-mail-20261212.071412` | latest | 1 | 1 | today |
-| [Cloud Mail · 20261212.041324](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.041324) | `cloud-comms-mail-20261212.041324` | latest | 1 | 3 | today |
-| [Cloud Dialer · 20261212.195725](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195725) | `cloud-comms-dialer-20261212.195725` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195207) | `cloud-comms-dialer-20261212.195207` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.182116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.182116) | `cloud-comms-dialer-20261212.182116` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.181036](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.181036) | `cloud-comms-dialer-20261212.181036` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.173737](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.173737) | `cloud-comms-dialer-20261212.173737` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.102139](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.102139) | `cloud-comms-dialer-20261212.102139` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.085653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.085653) | `cloud-comms-dialer-20261212.085653` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.081746](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.081746) | `cloud-comms-dialer-20261212.081746` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.072347](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.072347) | `cloud-comms-dialer-20261212.072347` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.063845](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.063845) | `cloud-comms-dialer-20261212.063845` | latest | 1 | 1 | today |
-| [Cloud Dialer · 20261212.055026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.055026) | `cloud-comms-dialer-20261212.055026` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.195725](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195725) | `cloud-comms-chat-20261212.195725` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195207) | `cloud-comms-chat-20261212.195207` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.182116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.182116) | `cloud-comms-chat-20261212.182116` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.165450](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.165450) | `cloud-comms-chat-20261212.165450` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.163050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.163050) | `cloud-comms-chat-20261212.163050` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.090914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.090914) | `cloud-comms-chat-20261212.090914` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.085653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.085653) | `cloud-comms-chat-20261212.085653` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.081746](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.081746) | `cloud-comms-chat-20261212.081746` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.063845](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.063845) | `cloud-comms-chat-20261212.063845` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.055026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.055026) | `cloud-comms-chat-20261212.055026` | latest | 1 | 1 | today |
-| [Cloud Chat · 20261212.053040](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.053040) | `cloud-comms-chat-20261212.053040` | latest | 1 | 1 | today |
-| [Cloud Matrix · 20261211.145223](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.145223) | `cloud-comms-matrix-20261211.145223` | latest | 1 | 3 | yesterday |
-| [Cloud Matrix · 20261211.133115](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.133115) | `cloud-comms-matrix-20261211.133115` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.181308](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.181308) | `cloud-comms-mail-20261211.181308` | latest | 1 | 2 | yesterday |
-| [Cloud Mail · 20261211.155618](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.155618) | `cloud-comms-mail-20261211.155618` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.145223](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.145223) | `cloud-comms-mail-20261211.145223` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.143325](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.143325) | `cloud-comms-mail-20261211.143325` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.135747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.135747) | `cloud-comms-mail-20261211.135747` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.074118](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.074118) | `cloud-comms-mail-20261211.074118` | latest | 1 | 15 | yesterday |
-| [Cloud Mail · 20261211.051306](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051306) | `cloud-comms-mail-20261211.051306` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.051021](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051021) | `cloud-comms-mail-20261211.051021` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261211.043849](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.043849) | `cloud-comms-mail-20261211.043849` | latest | 1 | 2 | yesterday |
-| [Cloud Dialer · 20261211.145223](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.145223) | `cloud-comms-dialer-20261211.145223` | latest | 1 | 1 | yesterday |
-| [Cloud Dialer · 20261211.125529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.125529) | `cloud-comms-dialer-20261211.125529` | latest | 1 | 1 | yesterday |
-| [Cloud Dialer · 20261211.054927](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.054927) | `cloud-comms-dialer-20261211.054927` | latest | 1 | 1 | yesterday |
-| [Cloud Chat · 20261211.151821](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.151821) | `cloud-comms-chat-20261211.151821` | latest | 1 | 1 | yesterday |
-| [Cloud Chat · 20261211.125954](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125954) | `cloud-comms-chat-20261211.125954` | latest | 1 | 1 | yesterday |
-| [Cloud Chat · 20261211.125529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125529) | `cloud-comms-chat-20261211.125529` | latest | 1 | 1 | yesterday |
-| [Cloud Chat · 20261211.070118](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.070118) | `cloud-comms-chat-20261211.070118` | latest | 1 | 1 | yesterday |
-| [Cloud Chat · 20261211.064211](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.064211) | `cloud-comms-chat-20261211.064211` | latest | 1 | 1 | yesterday |
-| [Cloud Mail · 20261210.131631](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.131631) | `cloud-comms-mail-20261210.131631` | latest | 1 | 2 | 2 days ago |
-| [Cloud Mail · 20261210.071802](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.071802) | `cloud-comms-mail-20261210.071802` | latest | 1 | 6 | 2 days ago |
-| [Cloud Mail · 20261210.055221](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.055221) | `cloud-comms-mail-20261210.055221` | latest | 1 | 1 | 2 days ago |
-| [Cloud Mail · 20261209.115612](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.115612) | `cloud-comms-mail-20261209.115612` | latest | 1 | 17 | 3 days ago |
-| [Cloud Mail · 20261209.112523](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.112523) | `cloud-comms-mail-20261209.112523` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.110046](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.110046) | `cloud-comms-mail-20261209.110046` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.102419](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.102419) | `cloud-comms-mail-20261209.102419` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.091945](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.091945) | `cloud-comms-mail-20261209.091945` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.081249](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.081249) | `cloud-comms-mail-20261209.081249` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.075201](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.075201) | `cloud-comms-mail-20261209.075201` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.072513](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.072513) | `cloud-comms-mail-20261209.072513` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.070725](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.070725) | `cloud-comms-mail-20261209.070725` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.064531](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.064531) | `cloud-comms-mail-20261209.064531` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.051548](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.051548) | `cloud-comms-mail-20261209.051548` | latest | 1 | 1 | 3 days ago |
-| [Cloud Mail · 20261209.035704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.035704) | `cloud-comms-mail-20261209.035704` | latest | 1 | 1 | 3 days ago |
-| [Cloud Matrix · 20261205.032805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.032805) | `cloud-comms-matrix-20261205.032805` | latest | 1 | 7 | 7 days ago |
-| [Cloud Matrix · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.005056) | `cloud-comms-matrix-20261205.005056` | latest | 1 | 2 | 7 days ago |
-| [Cloud Mail · 20261205.053733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.053733) | `cloud-comms-mail-20261205.053733` | latest | 1 | 51 | 7 days ago |
-| [Cloud Mail · 20261205.043534](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.043534) | `cloud-comms-mail-20261205.043534` | latest | 1 | 2 | 7 days ago |
-| [Cloud Mail · 20261205.030849](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.030849) | `cloud-comms-mail-20261205.030849` | latest | 1 | 2 | 7 days ago |
-| [Cloud Mail · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.005056) | `cloud-comms-mail-20261205.005056` | latest | 1 | 2 | 7 days ago |
-| [Cloud Dialer · 20261205.032805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.032805) | `cloud-comms-dialer-20261205.032805` | latest | 1 | 2 | 7 days ago |
-| [Cloud Dialer · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.005056) | `cloud-comms-dialer-20261205.005056` | latest | 1 | 2 | 7 days ago |
-| [Cloud Chat · 20261205.032805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.032805) | `cloud-comms-chat-20261205.032805` | latest | 1 | 2 | 7 days ago |
-| [Cloud Chat · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.005056) | `cloud-comms-chat-20261205.005056` | latest | 1 | 2 | 7 days ago |
-| [Cloud Matrix · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.221723) | `cloud-comms-matrix-20261204.221723` | latest | 1 | 2 | 7 days ago |
-| [Cloud Matrix · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.211422) | `cloud-comms-matrix-20261204.211422` | latest | 1 | 2 | 8 days ago |
-| [Cloud Matrix · 20261204.205521](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.205521) | `cloud-comms-matrix-20261204.205521` | latest | 1 | 2 | 8 days ago |
-| [Cloud Matrix · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.182843) | `cloud-comms-matrix-20261204.182843` | latest | 1 | 6 | 8 days ago |
-| [Cloud Matrix · 20261204.115448](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.115448) | `cloud-comms-matrix-20261204.115448` | latest | 1 | 2 | 8 days ago |
-| [Cloud Matrix · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.104529) | `cloud-comms-matrix-20261204.104529` | latest | 1 | 3 | 8 days ago |
-| [Cloud Matrix · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.083101) | `cloud-comms-matrix-20261204.083101` | latest | 1 | 6 | 8 days ago |
-| [Cloud Matrix · 20261204.065916](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.065916) | `cloud-comms-matrix-20261204.065916` | latest | 1 | 2 | 8 days ago |
-| [Cloud Matrix · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.055116) | `cloud-comms-matrix-20261204.055116` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.221723) | `cloud-comms-mail-20261204.221723` | latest | 1 | 2 | 7 days ago |
-| [Cloud Mail · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.211422) | `cloud-comms-mail-20261204.211422` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.182843) | `cloud-comms-mail-20261204.182843` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.115051](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.115051) | `cloud-comms-mail-20261204.115051` | latest | 1 | 10 | 8 days ago |
-| [Cloud Mail · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.104529) | `cloud-comms-mail-20261204.104529` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.100311](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.100311) | `cloud-comms-mail-20261204.100311` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.083101) | `cloud-comms-mail-20261204.083101` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.075909](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.075909) | `cloud-comms-mail-20261204.075909` | latest | 1 | 2 | 8 days ago |
-| [Cloud Mail · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.055116) | `cloud-comms-mail-20261204.055116` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221723) | `cloud-comms-dialer-20261204.221723` | latest | 1 | 2 | 7 days ago |
+| [Cloud Matrix · 20261212.195931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195931) | `cloud-comms-matrix-20261212.195931` | latest | 1 | 5 | yesterday |
+| [Cloud Matrix · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195207) | `cloud-comms-matrix-20261212.195207` | latest | 1 | 1 | yesterday |
+| [Cloud Matrix · 20261212.182116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.182116) | `cloud-comms-matrix-20261212.182116` | latest | 1 | 1 | yesterday |
+| [Cloud Matrix · 20261212.163050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.163050) | `cloud-comms-matrix-20261212.163050` | latest | 1 | 1 | yesterday |
+| [Cloud Matrix · 20261212.090914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.090914) | `cloud-comms-matrix-20261212.090914` | latest | 1 | 3 | yesterday |
+| [Cloud Matrix · 20261212.085653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.085653) | `cloud-comms-matrix-20261212.085653` | latest | 1 | 1 | yesterday |
+| [Cloud Matrix · 20261212.081746](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.081746) | `cloud-comms-matrix-20261212.081746` | latest | 1 | 1 | yesterday |
+| [Cloud Matrix · 20261212.063845](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.063845) | `cloud-comms-matrix-20261212.063845` | latest | 1 | 2 | yesterday |
+| [Cloud Matrix · 20261212.055026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.055026) | `cloud-comms-matrix-20261212.055026` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.195828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195828) | `cloud-comms-mail-20261212.195828` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195207) | `cloud-comms-mail-20261212.195207` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.185829](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.185829) | `cloud-comms-mail-20261212.185829` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.163050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.163050) | `cloud-comms-mail-20261212.163050` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.104327](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.104327) | `cloud-comms-mail-20261212.104327` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.090914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.090914) | `cloud-comms-mail-20261212.090914` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.072047](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.072047) | `cloud-comms-mail-20261212.072047` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.071412](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.071412) | `cloud-comms-mail-20261212.071412` | latest | 1 | 1 | yesterday |
+| [Cloud Mail · 20261212.041324](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.041324) | `cloud-comms-mail-20261212.041324` | latest | 1 | 3 | yesterday |
+| [Cloud Dialer · 20261212.195725](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195725) | `cloud-comms-dialer-20261212.195725` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195207) | `cloud-comms-dialer-20261212.195207` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.182116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.182116) | `cloud-comms-dialer-20261212.182116` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.181036](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.181036) | `cloud-comms-dialer-20261212.181036` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.173737](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.173737) | `cloud-comms-dialer-20261212.173737` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.102139](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.102139) | `cloud-comms-dialer-20261212.102139` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.085653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.085653) | `cloud-comms-dialer-20261212.085653` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.081746](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.081746) | `cloud-comms-dialer-20261212.081746` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.072347](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.072347) | `cloud-comms-dialer-20261212.072347` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.063845](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.063845) | `cloud-comms-dialer-20261212.063845` | latest | 1 | 1 | yesterday |
+| [Cloud Dialer · 20261212.055026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.055026) | `cloud-comms-dialer-20261212.055026` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.195725](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195725) | `cloud-comms-chat-20261212.195725` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.195207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195207) | `cloud-comms-chat-20261212.195207` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.182116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.182116) | `cloud-comms-chat-20261212.182116` | latest | 1 | 2 | yesterday |
+| [Cloud Chat · 20261212.165450](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.165450) | `cloud-comms-chat-20261212.165450` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.163050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.163050) | `cloud-comms-chat-20261212.163050` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.090914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.090914) | `cloud-comms-chat-20261212.090914` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.085653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.085653) | `cloud-comms-chat-20261212.085653` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.081746](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.081746) | `cloud-comms-chat-20261212.081746` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.063845](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.063845) | `cloud-comms-chat-20261212.063845` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.055026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.055026) | `cloud-comms-chat-20261212.055026` | latest | 1 | 1 | yesterday |
+| [Cloud Chat · 20261212.053040](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.053040) | `cloud-comms-chat-20261212.053040` | latest | 1 | 1 | yesterday |
+| [Cloud Matrix · 20261211.145223](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.145223) | `cloud-comms-matrix-20261211.145223` | latest | 1 | 3 | 2 days ago |
+| [Cloud Matrix · 20261211.133115](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.133115) | `cloud-comms-matrix-20261211.133115` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.181308](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.181308) | `cloud-comms-mail-20261211.181308` | latest | 1 | 2 | 2 days ago |
+| [Cloud Mail · 20261211.155618](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.155618) | `cloud-comms-mail-20261211.155618` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.145223](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.145223) | `cloud-comms-mail-20261211.145223` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.143325](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.143325) | `cloud-comms-mail-20261211.143325` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.135747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.135747) | `cloud-comms-mail-20261211.135747` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.074118](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.074118) | `cloud-comms-mail-20261211.074118` | latest | 1 | 15 | 2 days ago |
+| [Cloud Mail · 20261211.051306](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051306) | `cloud-comms-mail-20261211.051306` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.051021](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051021) | `cloud-comms-mail-20261211.051021` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261211.043849](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.043849) | `cloud-comms-mail-20261211.043849` | latest | 1 | 2 | 2 days ago |
+| [Cloud Dialer · 20261211.145223](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.145223) | `cloud-comms-dialer-20261211.145223` | latest | 1 | 1 | 2 days ago |
+| [Cloud Dialer · 20261211.125529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.125529) | `cloud-comms-dialer-20261211.125529` | latest | 1 | 1 | 2 days ago |
+| [Cloud Dialer · 20261211.054927](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.054927) | `cloud-comms-dialer-20261211.054927` | latest | 1 | 1 | 2 days ago |
+| [Cloud Chat · 20261211.151821](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.151821) | `cloud-comms-chat-20261211.151821` | latest | 1 | 1 | 2 days ago |
+| [Cloud Chat · 20261211.125954](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125954) | `cloud-comms-chat-20261211.125954` | latest | 1 | 1 | 2 days ago |
+| [Cloud Chat · 20261211.125529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125529) | `cloud-comms-chat-20261211.125529` | latest | 1 | 1 | 2 days ago |
+| [Cloud Chat · 20261211.070118](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.070118) | `cloud-comms-chat-20261211.070118` | latest | 1 | 1 | 2 days ago |
+| [Cloud Chat · 20261211.064211](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.064211) | `cloud-comms-chat-20261211.064211` | latest | 1 | 1 | 2 days ago |
+| [Cloud Mail · 20261210.131631](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.131631) | `cloud-comms-mail-20261210.131631` | latest | 1 | 2 | 3 days ago |
+| [Cloud Mail · 20261210.071802](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.071802) | `cloud-comms-mail-20261210.071802` | latest | 1 | 6 | 3 days ago |
+| [Cloud Mail · 20261210.055221](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.055221) | `cloud-comms-mail-20261210.055221` | latest | 1 | 1 | 3 days ago |
+| [Cloud Mail · 20261209.115612](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.115612) | `cloud-comms-mail-20261209.115612` | latest | 1 | 17 | 4 days ago |
+| [Cloud Mail · 20261209.112523](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.112523) | `cloud-comms-mail-20261209.112523` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.110046](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.110046) | `cloud-comms-mail-20261209.110046` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.102419](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.102419) | `cloud-comms-mail-20261209.102419` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.091945](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.091945) | `cloud-comms-mail-20261209.091945` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.081249](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.081249) | `cloud-comms-mail-20261209.081249` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.075201](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.075201) | `cloud-comms-mail-20261209.075201` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.072513](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.072513) | `cloud-comms-mail-20261209.072513` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.070725](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.070725) | `cloud-comms-mail-20261209.070725` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.064531](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.064531) | `cloud-comms-mail-20261209.064531` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.051548](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.051548) | `cloud-comms-mail-20261209.051548` | latest | 1 | 1 | 4 days ago |
+| [Cloud Mail · 20261209.035704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.035704) | `cloud-comms-mail-20261209.035704` | latest | 1 | 1 | 4 days ago |
+| [Cloud Matrix · 20261205.032805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.032805) | `cloud-comms-matrix-20261205.032805` | latest | 1 | 7 | 8 days ago |
+| [Cloud Matrix · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.005056) | `cloud-comms-matrix-20261205.005056` | latest | 1 | 2 | 8 days ago |
+| [Cloud Mail · 20261205.053733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.053733) | `cloud-comms-mail-20261205.053733` | latest | 1 | 51 | 8 days ago |
+| [Cloud Mail · 20261205.043534](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.043534) | `cloud-comms-mail-20261205.043534` | latest | 1 | 2 | 8 days ago |
+| [Cloud Mail · 20261205.030849](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.030849) | `cloud-comms-mail-20261205.030849` | latest | 1 | 2 | 8 days ago |
+| [Cloud Mail · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.005056) | `cloud-comms-mail-20261205.005056` | latest | 1 | 2 | 8 days ago |
+| [Cloud Dialer · 20261205.032805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.032805) | `cloud-comms-dialer-20261205.032805` | latest | 1 | 2 | 8 days ago |
+| [Cloud Dialer · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.005056) | `cloud-comms-dialer-20261205.005056` | latest | 1 | 2 | 8 days ago |
+| [Cloud Chat · 20261205.032805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.032805) | `cloud-comms-chat-20261205.032805` | latest | 1 | 2 | 8 days ago |
+| [Cloud Chat · 20261205.005056](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.005056) | `cloud-comms-chat-20261205.005056` | latest | 1 | 2 | 8 days ago |
+| [Cloud Matrix · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.221723) | `cloud-comms-matrix-20261204.221723` | latest | 1 | 2 | 8 days ago |
+| [Cloud Matrix · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.211422) | `cloud-comms-matrix-20261204.211422` | latest | 1 | 2 | 9 days ago |
+| [Cloud Matrix · 20261204.205521](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.205521) | `cloud-comms-matrix-20261204.205521` | latest | 1 | 2 | 9 days ago |
+| [Cloud Matrix · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.182843) | `cloud-comms-matrix-20261204.182843` | latest | 1 | 6 | 9 days ago |
+| [Cloud Matrix · 20261204.115448](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.115448) | `cloud-comms-matrix-20261204.115448` | latest | 1 | 2 | 9 days ago |
+| [Cloud Matrix · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.104529) | `cloud-comms-matrix-20261204.104529` | latest | 1 | 3 | 9 days ago |
+| [Cloud Matrix · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.083101) | `cloud-comms-matrix-20261204.083101` | latest | 1 | 6 | 9 days ago |
+| [Cloud Matrix · 20261204.065916](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.065916) | `cloud-comms-matrix-20261204.065916` | latest | 1 | 2 | 9 days ago |
+| [Cloud Matrix · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.055116) | `cloud-comms-matrix-20261204.055116` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.221723) | `cloud-comms-mail-20261204.221723` | latest | 1 | 2 | 8 days ago |
+| [Cloud Mail · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.211422) | `cloud-comms-mail-20261204.211422` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.182843) | `cloud-comms-mail-20261204.182843` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.115051](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.115051) | `cloud-comms-mail-20261204.115051` | latest | 1 | 10 | 9 days ago |
+| [Cloud Mail · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.104529) | `cloud-comms-mail-20261204.104529` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.100311](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.100311) | `cloud-comms-mail-20261204.100311` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.083101) | `cloud-comms-mail-20261204.083101` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.075909](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.075909) | `cloud-comms-mail-20261204.075909` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.055116) | `cloud-comms-mail-20261204.055116` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221723) | `cloud-comms-dialer-20261204.221723` | latest | 1 | 2 | 8 days ago |
 | [Cloud Dialer · 20261204.221239](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221239) | `cloud-comms-dialer-20261204.221239` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.211422) | `cloud-comms-dialer-20261204.211422` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.182843) | `cloud-comms-dialer-20261204.182843` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.104529) | `cloud-comms-dialer-20261204.104529` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.100311](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.100311) | `cloud-comms-dialer-20261204.100311` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.083101) | `cloud-comms-dialer-20261204.083101` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.065916](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.065916) | `cloud-comms-dialer-20261204.065916` | latest | 1 | 2 | 8 days ago |
-| [Cloud Dialer · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.055116) | `cloud-comms-dialer-20261204.055116` | latest | 1 | 2 | 8 days ago |
-| [Cloud Chat · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.221723) | `cloud-comms-chat-20261204.221723` | latest | 1 | 2 | 7 days ago |
-| [Cloud Chat · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.211422) | `cloud-comms-chat-20261204.211422` | latest | 1 | 2 | 8 days ago |
-| [Cloud Chat · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.182843) | `cloud-comms-chat-20261204.182843` | latest | 1 | 2 | 8 days ago |
-| [Cloud Chat · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.104529) | `cloud-comms-chat-20261204.104529` | latest | 1 | 2 | 8 days ago |
-| [Cloud Chat · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.083101) | `cloud-comms-chat-20261204.083101` | latest | 1 | 2 | 8 days ago |
-| [Cloud Chat · 20261204.065916](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.065916) | `cloud-comms-chat-20261204.065916` | latest | 1 | 2 | 8 days ago |
-| [Cloud Chat · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.055116) | `cloud-comms-chat-20261204.055116` | latest | 1 | 2 | 8 days ago |
-| [Cloud Matrix · 20261203.021120](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261203.021120) | `cloud-comms-matrix-20261203.021120` | latest | 1 | 7 | 9 days ago |
-| [Cloud Mail · 20261203.000214](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261203.000214) | `cloud-comms-mail-20261203.000214` | latest | 1 | 2 | 9 days ago |
-| [Cloud Dialer · 20261203.005627](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.005627) | `cloud-comms-dialer-20261203.005627` | latest | 1 | 2 | 9 days ago |
-| [Cloud Dialer · 20261203.002944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.002944) | `cloud-comms-dialer-20261203.002944` | latest | 1 | 2 | 9 days ago |
-| [Cloud Chat · 20261203.020949](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261203.020949) | `cloud-comms-chat-20261203.020949` | latest | 1 | 2 | 9 days ago |
-| [Cloud Matrix · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.231553) | `cloud-comms-matrix-20261202.231553` | latest | 1 | 2 | 9 days ago |
-| [Cloud Matrix · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.223742) | `cloud-comms-matrix-20261202.223742` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.211422) | `cloud-comms-dialer-20261204.211422` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.182843) | `cloud-comms-dialer-20261204.182843` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.104529) | `cloud-comms-dialer-20261204.104529` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.100311](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.100311) | `cloud-comms-dialer-20261204.100311` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.083101) | `cloud-comms-dialer-20261204.083101` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.065916](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.065916) | `cloud-comms-dialer-20261204.065916` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.055116) | `cloud-comms-dialer-20261204.055116` | latest | 1 | 2 | 9 days ago |
+| [Cloud Chat · 20261204.221723](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.221723) | `cloud-comms-chat-20261204.221723` | latest | 1 | 2 | 8 days ago |
+| [Cloud Chat · 20261204.211422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.211422) | `cloud-comms-chat-20261204.211422` | latest | 1 | 2 | 9 days ago |
+| [Cloud Chat · 20261204.182843](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.182843) | `cloud-comms-chat-20261204.182843` | latest | 1 | 2 | 9 days ago |
+| [Cloud Chat · 20261204.104529](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.104529) | `cloud-comms-chat-20261204.104529` | latest | 1 | 2 | 9 days ago |
+| [Cloud Chat · 20261204.083101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.083101) | `cloud-comms-chat-20261204.083101` | latest | 1 | 2 | 9 days ago |
+| [Cloud Chat · 20261204.065916](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.065916) | `cloud-comms-chat-20261204.065916` | latest | 1 | 2 | 9 days ago |
+| [Cloud Chat · 20261204.055116](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.055116) | `cloud-comms-chat-20261204.055116` | latest | 1 | 2 | 9 days ago |
+| [Cloud Matrix · 20261203.021120](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261203.021120) | `cloud-comms-matrix-20261203.021120` | latest | 1 | 7 | 10 days ago |
+| [Cloud Mail · 20261203.000214](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261203.000214) | `cloud-comms-mail-20261203.000214` | latest | 1 | 2 | 10 days ago |
+| [Cloud Dialer · 20261203.005627](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.005627) | `cloud-comms-dialer-20261203.005627` | latest | 1 | 2 | 10 days ago |
+| [Cloud Dialer · 20261203.002944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.002944) | `cloud-comms-dialer-20261203.002944` | latest | 1 | 2 | 10 days ago |
+| [Cloud Chat · 20261203.020949](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261203.020949) | `cloud-comms-chat-20261203.020949` | latest | 1 | 2 | 10 days ago |
+| [Cloud Matrix · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.231553) | `cloud-comms-matrix-20261202.231553` | latest | 1 | 2 | 10 days ago |
+| [Cloud Matrix · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.223742) | `cloud-comms-matrix-20261202.223742` | latest | 1 | 2 | 10 days ago |
 | [Cloud Matrix · 20261202.214400](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.214400) | `cloud-comms-matrix-20261202.214400` | latest | 1 | 2 | 10 days ago |
-| [Cloud Matrix · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.194828) | `cloud-comms-matrix-20261202.194828` | latest | 1 | 2 | 10 days ago |
-| [Cloud Matrix · 20261202.183817](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.183817) | `cloud-comms-matrix-20261202.183817` | latest | 1 | 2 | 10 days ago |
-| [Cloud Matrix · 20261202.173224](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.173224) | `cloud-comms-matrix-20261202.173224` | latest | 1 | 2 | 10 days ago |
-| [Cloud Mail · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.231553) | `cloud-comms-mail-20261202.231553` | latest | 1 | 2 | 9 days ago |
-| [Cloud Mail · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.223742) | `cloud-comms-mail-20261202.223742` | latest | 1 | 2 | 9 days ago |
+| [Cloud Matrix · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.194828) | `cloud-comms-matrix-20261202.194828` | latest | 1 | 2 | 11 days ago |
+| [Cloud Matrix · 20261202.183817](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.183817) | `cloud-comms-matrix-20261202.183817` | latest | 1 | 2 | 11 days ago |
+| [Cloud Matrix · 20261202.173224](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.173224) | `cloud-comms-matrix-20261202.173224` | latest | 1 | 2 | 11 days ago |
+| [Cloud Mail · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.231553) | `cloud-comms-mail-20261202.231553` | latest | 1 | 2 | 10 days ago |
+| [Cloud Mail · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.223742) | `cloud-comms-mail-20261202.223742` | latest | 1 | 2 | 10 days ago |
 | [Cloud Mail · 20261202.214400](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.214400) | `cloud-comms-mail-20261202.214400` | latest | 1 | 2 | 10 days ago |
-| [Cloud Mail · 20261202.205534](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.205534) | `cloud-comms-mail-20261202.205534` | latest | 1 | 2 | 10 days ago |
-| [Cloud Mail · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.194828) | `cloud-comms-mail-20261202.194828` | latest | 1 | 2 | 10 days ago |
-| [Cloud Mail · 20261202.185716](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185716) | `cloud-comms-mail-20261202.185716` | latest | 1 | 2 | 10 days ago |
-| [Cloud Mail · 20261202.185113](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185113) | `cloud-comms-mail-20261202.185113` | latest | 1 | 2 | 10 days ago |
-| [Cloud Dialer · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.231553) | `cloud-comms-dialer-20261202.231553` | latest | 1 | 2 | 9 days ago |
-| [Cloud Dialer · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.223742) | `cloud-comms-dialer-20261202.223742` | latest | 1 | 2 | 9 days ago |
+| [Cloud Mail · 20261202.205534](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.205534) | `cloud-comms-mail-20261202.205534` | latest | 1 | 2 | 11 days ago |
+| [Cloud Mail · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.194828) | `cloud-comms-mail-20261202.194828` | latest | 1 | 2 | 11 days ago |
+| [Cloud Mail · 20261202.185716](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185716) | `cloud-comms-mail-20261202.185716` | latest | 1 | 2 | 11 days ago |
+| [Cloud Mail · 20261202.185113](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185113) | `cloud-comms-mail-20261202.185113` | latest | 1 | 2 | 11 days ago |
+| [Cloud Dialer · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.231553) | `cloud-comms-dialer-20261202.231553` | latest | 1 | 2 | 10 days ago |
+| [Cloud Dialer · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.223742) | `cloud-comms-dialer-20261202.223742` | latest | 1 | 2 | 10 days ago |
 | [Cloud Dialer · 20261202.214626](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.214626) | `cloud-comms-dialer-20261202.214626` | latest | 1 | 3 | 10 days ago |
 | [Cloud Dialer · 20261202.214400](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.214400) | `cloud-comms-dialer-20261202.214400` | latest | 1 | 2 | 10 days ago |
-| [Cloud Dialer · 20261202.210457](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.210457) | `cloud-comms-dialer-20261202.210457` | latest | 1 | 2 | 10 days ago |
-| [Cloud Dialer · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.194828) | `cloud-comms-dialer-20261202.194828` | latest | 1 | 2 | 10 days ago |
-| [Cloud Dialer · 20261202.183817](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.183817) | `cloud-comms-dialer-20261202.183817` | latest | 1 | 2 | 10 days ago |
-| [Cloud Dialer · 20261202.173224](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.173224) | `cloud-comms-dialer-20261202.173224` | latest | 1 | 2 | 10 days ago |
-| [Cloud Chat · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.231553) | `cloud-comms-chat-20261202.231553` | latest | 1 | 2 | 9 days ago |
-| [Cloud Chat · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.223742) | `cloud-comms-chat-20261202.223742` | latest | 1 | 2 | 9 days ago |
+| [Cloud Dialer · 20261202.210457](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.210457) | `cloud-comms-dialer-20261202.210457` | latest | 1 | 2 | 11 days ago |
+| [Cloud Dialer · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.194828) | `cloud-comms-dialer-20261202.194828` | latest | 1 | 2 | 11 days ago |
+| [Cloud Dialer · 20261202.183817](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.183817) | `cloud-comms-dialer-20261202.183817` | latest | 1 | 2 | 11 days ago |
+| [Cloud Dialer · 20261202.173224](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.173224) | `cloud-comms-dialer-20261202.173224` | latest | 1 | 2 | 11 days ago |
+| [Cloud Chat · 20261202.231553](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.231553) | `cloud-comms-chat-20261202.231553` | latest | 1 | 2 | 10 days ago |
+| [Cloud Chat · 20261202.223742](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.223742) | `cloud-comms-chat-20261202.223742` | latest | 1 | 2 | 10 days ago |
 | [Cloud Chat · 20261202.214400](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.214400) | `cloud-comms-chat-20261202.214400` | latest | 1 | 2 | 10 days ago |
-| [Cloud Chat · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.194828) | `cloud-comms-chat-20261202.194828` | latest | 1 | 2 | 10 days ago |
-| [Cloud Chat · 20261202.183817](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.183817) | `cloud-comms-chat-20261202.183817` | latest | 1 | 2 | 10 days ago |
-| [Cloud Chat · 20261202.173224](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.173224) | `cloud-comms-chat-20261202.173224` | latest | 1 | 2 | 10 days ago |
-| [Cloud Dialer · 20261201.071302](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261201.071302) | `cloud-comms-dialer-20261201.071302` | latest | 1 | 7 | 11 days ago |
-| [Cloud Chat · 20261201.071302](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261201.071302) | `cloud-comms-chat-20261201.071302` | latest | 1 | 21 | 11 days ago |
-| [Cloud Mail · 20261128.140030](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.140030) | `cloud-comms-mail-20261128.140030` | latest | 1 | 23 | 14 days ago |
-| [Cloud Mail · 20261128.130715](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130715) | `cloud-comms-mail-20261128.130715` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.130653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130653) | `cloud-comms-mail-20261128.130653` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.122827](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.122827) | `cloud-comms-mail-20261128.122827` | latest | 1 | 7 | 14 days ago |
-| [Cloud Mail · 20261128.114921](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114921) | `cloud-comms-mail-20261128.114921` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.114820](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114820) | `cloud-comms-mail-20261128.114820` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.110012](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.110012) | `cloud-comms-mail-20261128.110012` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.082344](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082344) | `cloud-comms-mail-20261128.082344` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.082301](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082301) | `cloud-comms-mail-20261128.082301` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.055435](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.055435) | `cloud-comms-mail-20261128.055435` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.035418](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.035418) | `cloud-comms-mail-20261128.035418` | latest | 1 | 2 | 14 days ago |
-| [Cloud Mail · 20261128.031825](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031825) | `cloud-comms-mail-20261128.031825` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.031302](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031302) | `cloud-comms-mail-20261128.031302` | latest | 1 | 1 | 14 days ago |
-| [Cloud Mail · 20261128.000708](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.000708) | `cloud-comms-mail-20261128.000708` | latest | 1 | 5 | 14 days ago |
+| [Cloud Chat · 20261202.194828](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.194828) | `cloud-comms-chat-20261202.194828` | latest | 1 | 2 | 11 days ago |
+| [Cloud Chat · 20261202.183817](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.183817) | `cloud-comms-chat-20261202.183817` | latest | 1 | 2 | 11 days ago |
+| [Cloud Chat · 20261202.173224](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.173224) | `cloud-comms-chat-20261202.173224` | latest | 1 | 2 | 11 days ago |
+| [Cloud Dialer · 20261201.071302](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261201.071302) | `cloud-comms-dialer-20261201.071302` | latest | 1 | 7 | 12 days ago |
+| [Cloud Chat · 20261201.071302](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261201.071302) | `cloud-comms-chat-20261201.071302` | latest | 1 | 21 | 12 days ago |
+| [Cloud Mail · 20261128.140030](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.140030) | `cloud-comms-mail-20261128.140030` | latest | 1 | 23 | 15 days ago |
+| [Cloud Mail · 20261128.130715](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130715) | `cloud-comms-mail-20261128.130715` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.130653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130653) | `cloud-comms-mail-20261128.130653` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.122827](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.122827) | `cloud-comms-mail-20261128.122827` | latest | 1 | 7 | 15 days ago |
+| [Cloud Mail · 20261128.114921](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114921) | `cloud-comms-mail-20261128.114921` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.114820](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114820) | `cloud-comms-mail-20261128.114820` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.110012](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.110012) | `cloud-comms-mail-20261128.110012` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.082344](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082344) | `cloud-comms-mail-20261128.082344` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.082301](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082301) | `cloud-comms-mail-20261128.082301` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.055435](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.055435) | `cloud-comms-mail-20261128.055435` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.035418](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.035418) | `cloud-comms-mail-20261128.035418` | latest | 1 | 2 | 15 days ago |
+| [Cloud Mail · 20261128.031825](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031825) | `cloud-comms-mail-20261128.031825` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.031302](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031302) | `cloud-comms-mail-20261128.031302` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261128.000708](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.000708) | `cloud-comms-mail-20261128.000708` | latest | 1 | 5 | 15 days ago |
 | [Cloud Matrix · 20261127.214906](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.214906) | `cloud-comms-matrix-20261127.214906` | latest | 1 | 1 | 15 days ago |
-| [Cloud Matrix · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.180915) | `cloud-comms-matrix-20261127.180915` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.232247](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.232247) | `cloud-comms-mail-20261127.232247` | latest | 1 | 1 | 14 days ago |
+| [Cloud Matrix · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.180915) | `cloud-comms-matrix-20261127.180915` | latest | 1 | 1 | 16 days ago |
+| [Cloud Mail · 20261127.232247](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.232247) | `cloud-comms-mail-20261127.232247` | latest | 1 | 1 | 15 days ago |
 | [Cloud Mail · 20261127.213609](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.213609) | `cloud-comms-mail-20261127.213609` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.205025](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.205025) | `cloud-comms-mail-20261127.205025` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.203907](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.203907) | `cloud-comms-mail-20261127.203907` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.194744](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.194744) | `cloud-comms-mail-20261127.194744` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.192350](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.192350) | `cloud-comms-mail-20261127.192350` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.180915) | `cloud-comms-mail-20261127.180915` | latest | 1 | 1 | 15 days ago |
-| [Cloud Mail · 20261127.152244](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.152244) | `cloud-comms-mail-20261127.152244` | latest | 1 | 4 | 15 days ago |
-| [Cloud Mail · 20261127.133508](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.133508) | `cloud-comms-mail-20261127.133508` | latest | 1 | 2 | 15 days ago |
-| [Cloud Mail · 20261127.131018](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.131018) | `cloud-comms-mail-20261127.131018` | latest | 1 | 1 | 15 days ago |
+| [Cloud Mail · 20261127.205025](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.205025) | `cloud-comms-mail-20261127.205025` | latest | 1 | 1 | 16 days ago |
+| [Cloud Mail · 20261127.203907](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.203907) | `cloud-comms-mail-20261127.203907` | latest | 1 | 1 | 16 days ago |
+| [Cloud Mail · 20261127.194744](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.194744) | `cloud-comms-mail-20261127.194744` | latest | 1 | 1 | 16 days ago |
+| [Cloud Mail · 20261127.192350](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.192350) | `cloud-comms-mail-20261127.192350` | latest | 1 | 1 | 16 days ago |
+| [Cloud Mail · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.180915) | `cloud-comms-mail-20261127.180915` | latest | 1 | 1 | 16 days ago |
+| [Cloud Mail · 20261127.152244](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.152244) | `cloud-comms-mail-20261127.152244` | latest | 1 | 4 | 16 days ago |
+| [Cloud Mail · 20261127.133508](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.133508) | `cloud-comms-mail-20261127.133508` | latest | 1 | 2 | 16 days ago |
+| [Cloud Mail · 20261127.131018](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.131018) | `cloud-comms-mail-20261127.131018` | latest | 1 | 1 | 16 days ago |
 | [Cloud Dialer · 20261127.214906](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.214906) | `cloud-comms-dialer-20261127.214906` | latest | 1 | 1 | 15 days ago |
-| [Cloud Dialer · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.180915) | `cloud-comms-dialer-20261127.180915` | latest | 1 | 1 | 15 days ago |
+| [Cloud Dialer · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.180915) | `cloud-comms-dialer-20261127.180915` | latest | 1 | 1 | 16 days ago |
 | [Cloud Chat · 20261127.214906](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.214906) | `cloud-comms-chat-20261127.214906` | latest | 1 | 1 | 15 days ago |
-| [Cloud Chat · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.180915) | `cloud-comms-chat-20261127.180915` | latest | 1 | 1 | 15 days ago |
-| [Cloud Matrix · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261126.142706) | `cloud-comms-matrix-20261126.142706` | latest | 1 | 5 | 16 days ago |
-| [Cloud Mail · 20261126.202348](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261126.202348) | `cloud-comms-mail-20261126.202348` | latest | 1 | 2 | 16 days ago |
-| [Cloud Mail · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261126.142706) | `cloud-comms-mail-20261126.142706` | latest | 1 | 1 | 16 days ago |
-| [Cloud Dialer · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261126.142706) | `cloud-comms-dialer-20261126.142706` | latest | 1 | 1 | 16 days ago |
-| [Cloud Chat · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261126.142706) | `cloud-comms-chat-20261126.142706` | latest | 1 | 1 | 16 days ago |
-| [Cloud-Lib-Calc native engine lib-calc-native-20261125.162621](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261125.162621) | `lib-calc-native-20261125.162621` | latest | 2 | 0 | 17 days ago |
-| [firestack netstack aar firestack-aar-20261125.162210](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261125.162210) | `firestack-aar-20261125.162210` | latest | 2 | 2 | 17 days ago |
-| [Cloud Matrix · 20261125.185547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.185547) | `cloud-comms-matrix-20261125.185547` | latest | 1 | 1 | 17 days ago |
-| [Cloud Matrix · 20261125.184310](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.184310) | `cloud-comms-matrix-20261125.184310` | latest | 1 | 1 | 17 days ago |
-| [Cloud Matrix · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.162944) | `cloud-comms-matrix-20261125.162944` | latest | 1 | 1 | 17 days ago |
-| [Cloud Matrix · 20261125.110415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.110415) | `cloud-comms-matrix-20261125.110415` | latest | 1 | 2 | 17 days ago |
-| [Cloud Mail · 20261125.205139](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261125.205139) | `cloud-comms-mail-20261125.205139` | latest | 1 | 2 | 17 days ago |
-| [Cloud Mail · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261125.162944) | `cloud-comms-mail-20261125.162944` | latest | 1 | 1 | 17 days ago |
-| [Cloud Mail · 20261125.121337](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261125.121337) | `cloud-comms-mail-20261125.121337` | latest | 1 | 2 | 17 days ago |
-| [Cloud Dialer · 20261125.185547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.185547) | `cloud-comms-dialer-20261125.185547` | latest | 1 | 1 | 17 days ago |
-| [Cloud Dialer · 20261125.184310](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.184310) | `cloud-comms-dialer-20261125.184310` | latest | 1 | 1 | 17 days ago |
-| [Cloud Dialer · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.162944) | `cloud-comms-dialer-20261125.162944` | latest | 1 | 1 | 17 days ago |
-| [Cloud Dialer · 20261125.110415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.110415) | `cloud-comms-dialer-20261125.110415` | latest | 1 | 1 | 17 days ago |
-| [Cloud Chat · 20261125.185547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.185547) | `cloud-comms-chat-20261125.185547` | latest | 1 | 2 | 17 days ago |
-| [Cloud Chat · 20261125.184310](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.184310) | `cloud-comms-chat-20261125.184310` | latest | 1 | 1 | 17 days ago |
-| [Cloud Chat · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.162944) | `cloud-comms-chat-20261125.162944` | latest | 1 | 1 | 17 days ago |
-| [Cloud Chat · 20261125.110415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.110415) | `cloud-comms-chat-20261125.110415` | latest | 1 | 2 | 17 days ago |
+| [Cloud Chat · 20261127.180915](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.180915) | `cloud-comms-chat-20261127.180915` | latest | 1 | 1 | 16 days ago |
+| [Cloud Matrix · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261126.142706) | `cloud-comms-matrix-20261126.142706` | latest | 1 | 5 | 17 days ago |
+| [Cloud Mail · 20261126.202348](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261126.202348) | `cloud-comms-mail-20261126.202348` | latest | 1 | 2 | 17 days ago |
+| [Cloud Mail · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261126.142706) | `cloud-comms-mail-20261126.142706` | latest | 1 | 1 | 17 days ago |
+| [Cloud Dialer · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261126.142706) | `cloud-comms-dialer-20261126.142706` | latest | 1 | 1 | 17 days ago |
+| [Cloud Chat · 20261126.142706](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261126.142706) | `cloud-comms-chat-20261126.142706` | latest | 1 | 1 | 17 days ago |
+| [Cloud-Lib-Calc native engine lib-calc-native-20261125.162621](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261125.162621) | `lib-calc-native-20261125.162621` | latest | 2 | 0 | 18 days ago |
+| [firestack netstack aar firestack-aar-20261125.162210](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261125.162210) | `firestack-aar-20261125.162210` | latest | 2 | 2 | 18 days ago |
+| [Cloud Matrix · 20261125.185547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.185547) | `cloud-comms-matrix-20261125.185547` | latest | 1 | 1 | 18 days ago |
+| [Cloud Matrix · 20261125.184310](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.184310) | `cloud-comms-matrix-20261125.184310` | latest | 1 | 1 | 18 days ago |
+| [Cloud Matrix · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.162944) | `cloud-comms-matrix-20261125.162944` | latest | 1 | 1 | 18 days ago |
+| [Cloud Matrix · 20261125.110415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261125.110415) | `cloud-comms-matrix-20261125.110415` | latest | 1 | 2 | 18 days ago |
+| [Cloud Mail · 20261125.205139](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261125.205139) | `cloud-comms-mail-20261125.205139` | latest | 1 | 2 | 18 days ago |
+| [Cloud Mail · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261125.162944) | `cloud-comms-mail-20261125.162944` | latest | 1 | 1 | 18 days ago |
+| [Cloud Mail · 20261125.121337](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261125.121337) | `cloud-comms-mail-20261125.121337` | latest | 1 | 2 | 18 days ago |
+| [Cloud Dialer · 20261125.185547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.185547) | `cloud-comms-dialer-20261125.185547` | latest | 1 | 1 | 18 days ago |
+| [Cloud Dialer · 20261125.184310](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.184310) | `cloud-comms-dialer-20261125.184310` | latest | 1 | 1 | 18 days ago |
+| [Cloud Dialer · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.162944) | `cloud-comms-dialer-20261125.162944` | latest | 1 | 1 | 18 days ago |
+| [Cloud Dialer · 20261125.110415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261125.110415) | `cloud-comms-dialer-20261125.110415` | latest | 1 | 1 | 18 days ago |
+| [Cloud Chat · 20261125.185547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.185547) | `cloud-comms-chat-20261125.185547` | latest | 1 | 2 | 18 days ago |
+| [Cloud Chat · 20261125.184310](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.184310) | `cloud-comms-chat-20261125.184310` | latest | 1 | 1 | 18 days ago |
+| [Cloud Chat · 20261125.162944](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.162944) | `cloud-comms-chat-20261125.162944` | latest | 1 | 1 | 18 days ago |
+| [Cloud Chat · 20261125.110415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261125.110415) | `cloud-comms-chat-20261125.110415` | latest | 1 | 2 | 18 days ago |
 | [firestack netstack aar firestack-aar-20261124.222140](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261124.222140) | `firestack-aar-20261124.222140` | latest | 2 | 2 | 18 days ago |
-| [firestack netstack aar firestack-aar-20261124.220901](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261124.220901) | `firestack-aar-20261124.220901` | latest | 2 | 1,949 | 18 days ago |
-| [Engines 16 KB (r1)](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/engines-16k-r1) | `engines-16k-r1` | latest | 3 | 621 | 18 days ago |
-| [Cloud Matrix · 20261124.121122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261124.121122) | `cloud-comms-matrix-20261124.121122` | latest | 1 | 6 | 18 days ago |
-| [Cloud Matrix · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261124.111747) | `cloud-comms-matrix-20261124.111747` | latest | 1 | 1 | 18 days ago |
-| [Cloud Matrix · 20261124.095933](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261124.095933) | `cloud-comms-matrix-20261124.095933` | latest | 1 | 1 | 18 days ago |
-| [Cloud Mail · 20261124.233033](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.233033) | `cloud-comms-mail-20261124.233033` | latest | 1 | 1 | 17 days ago |
-| [Cloud Mail · 20261124.222321](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.222321) | `cloud-comms-mail-20261124.222321` | latest | 1 | 1 | 17 days ago |
+| [firestack netstack aar firestack-aar-20261124.220901](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261124.220901) | `firestack-aar-20261124.220901` | latest | 2 | 1,997 | 18 days ago |
+| [Engines 16 KB (r1)](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/engines-16k-r1) | `engines-16k-r1` | latest | 3 | 627 | 19 days ago |
+| [Cloud Matrix · 20261124.121122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261124.121122) | `cloud-comms-matrix-20261124.121122` | latest | 1 | 6 | 19 days ago |
+| [Cloud Matrix · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261124.111747) | `cloud-comms-matrix-20261124.111747` | latest | 1 | 1 | 19 days ago |
+| [Cloud Matrix · 20261124.095933](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261124.095933) | `cloud-comms-matrix-20261124.095933` | latest | 1 | 1 | 19 days ago |
+| [Cloud Mail · 20261124.233033](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.233033) | `cloud-comms-mail-20261124.233033` | latest | 1 | 1 | 18 days ago |
+| [Cloud Mail · 20261124.222321](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.222321) | `cloud-comms-mail-20261124.222321` | latest | 1 | 1 | 18 days ago |
 | [Cloud Mail · 20261124.213615](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.213615) | `cloud-comms-mail-20261124.213615` | latest | 1 | 1 | 18 days ago |
-| [Cloud Mail · 20261124.121122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.121122) | `cloud-comms-mail-20261124.121122` | latest | 1 | 1 | 18 days ago |
-| [Cloud Mail · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.111747) | `cloud-comms-mail-20261124.111747` | latest | 1 | 1 | 18 days ago |
-| [Cloud Mail · 20261124.095933](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.095933) | `cloud-comms-mail-20261124.095933` | latest | 1 | 1 | 18 days ago |
-| [Cloud Dialer · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261124.111747) | `cloud-comms-dialer-20261124.111747` | latest | 1 | 1 | 18 days ago |
-| [Cloud Dialer · 20261124.104001](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261124.104001) | `cloud-comms-dialer-20261124.104001` | latest | 1 | 1 | 18 days ago |
-| [Cloud Chat · 20261124.121122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261124.121122) | `cloud-comms-chat-20261124.121122` | latest | 1 | 2 | 18 days ago |
-| [Cloud Chat · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261124.111747) | `cloud-comms-chat-20261124.111747` | latest | 1 | 2 | 18 days ago |
-| [Cloud Chat · 20261124.095933](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261124.095933) | `cloud-comms-chat-20261124.095933` | latest | 1 | 2 | 18 days ago |
-| [Cloud Mail · 20261123.200438](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.200438) | `cloud-comms-mail-20261123.200438` | latest | 1 | 5 | 19 days ago |
-| [Cloud Mail · 20261123.193610](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.193610) | `cloud-comms-mail-20261123.193610` | latest | 1 | 1 | 19 days ago |
-| [Cloud Mail · 20261123.190418](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.190418) | `cloud-comms-mail-20261123.190418` | latest | 1 | 1 | 19 days ago |
-| [Cloud Mail · 20261123.181211](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.181211) | `cloud-comms-mail-20261123.181211` | latest | 1 | 1 | 19 days ago |
-| [Cloud Mail · 20261123.173517](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.173517) | `cloud-comms-mail-20261123.173517` | latest | 1 | 1 | 19 days ago |
-| [Cloud Mail · 20261123.171518](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.171518) | `cloud-comms-mail-20261123.171518` | latest | 1 | 1 | 19 days ago |
-| [Cloud Mail · 20261123.165211](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.165211) | `cloud-comms-mail-20261123.165211` | latest | 1 | 1 | 19 days ago |
-| [Cloud Mail · 20261123.162456](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.162456) | `cloud-comms-mail-20261123.162456` | latest | 1 | 4 | 19 days ago |
-| [Cloud Mail · 20261123.154941](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.154941) | `cloud-comms-mail-20261123.154941` | latest | 1 | 2 | 19 days ago |
-| [Cloud Mail · 20261123.151043](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.151043) | `cloud-comms-mail-20261123.151043` | latest | 1 | 1 | 19 days ago |
-| [Cloud Matrix · 20261122.225931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261122.225931) | `cloud-comms-matrix-20261122.225931` | latest | 1 | 5 | 19 days ago |
-| [Cloud Matrix · 20261122.114712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261122.114712) | `cloud-comms-matrix-20261122.114712` | latest | 1 | 5 | 20 days ago |
-| [Cloud Matrix · 20261122.082235](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261122.082235) | `cloud-comms-matrix-20261122.082235` | latest | 1 | 6 | 20 days ago |
-| [Cloud Mail · 20261122.230821](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.230821) | `cloud-comms-mail-20261122.230821` | latest | 1 | 2 | 19 days ago |
-| [Cloud Mail · 20261122.212500](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.212500) | `cloud-comms-mail-20261122.212500` | latest | 1 | 1 | 20 days ago |
-| [Cloud Mail · 20261122.163251](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.163251) | `cloud-comms-mail-20261122.163251` | latest | 1 | 1 | 20 days ago |
-| [Cloud Mail · 20261122.091433](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.091433) | `cloud-comms-mail-20261122.091433` | latest | 1 | 2 | 20 days ago |
-| [Cloud Dialer · 20261122.225931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.225931) | `cloud-comms-dialer-20261122.225931` | latest | 1 | 1 | 19 days ago |
-| [Cloud Dialer · 20261122.203957](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.203957) | `cloud-comms-dialer-20261122.203957` | latest | 1 | 1 | 20 days ago |
-| [Cloud Dialer · 20261122.114712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.114712) | `cloud-comms-dialer-20261122.114712` | latest | 1 | 2 | 20 days ago |
-| [Cloud Dialer · 20261122.082235](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.082235) | `cloud-comms-dialer-20261122.082235` | latest | 1 | 2 | 20 days ago |
-| [Cloud Chat · 20261122.225931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.225931) | `cloud-comms-chat-20261122.225931` | latest | 1 | 1 | 19 days ago |
-| [Cloud Chat · 20261122.203956](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.203956) | `cloud-comms-chat-20261122.203956` | latest | 1 | 1 | 20 days ago |
-| [Cloud Chat · 20261122.114712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.114712) | `cloud-comms-chat-20261122.114712` | latest | 1 | 11 | 20 days ago |
-| [Cloud Chat · 20261122.082235](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.082235) | `cloud-comms-chat-20261122.082235` | latest | 1 | 2 | 20 days ago |
+| [Cloud Mail · 20261124.121122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.121122) | `cloud-comms-mail-20261124.121122` | latest | 1 | 1 | 19 days ago |
+| [Cloud Mail · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.111747) | `cloud-comms-mail-20261124.111747` | latest | 1 | 1 | 19 days ago |
+| [Cloud Mail · 20261124.095933](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261124.095933) | `cloud-comms-mail-20261124.095933` | latest | 1 | 1 | 19 days ago |
+| [Cloud Dialer · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261124.111747) | `cloud-comms-dialer-20261124.111747` | latest | 1 | 1 | 19 days ago |
+| [Cloud Dialer · 20261124.104001](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261124.104001) | `cloud-comms-dialer-20261124.104001` | latest | 1 | 1 | 19 days ago |
+| [Cloud Chat · 20261124.121122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261124.121122) | `cloud-comms-chat-20261124.121122` | latest | 1 | 2 | 19 days ago |
+| [Cloud Chat · 20261124.111747](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261124.111747) | `cloud-comms-chat-20261124.111747` | latest | 1 | 2 | 19 days ago |
+| [Cloud Chat · 20261124.095933](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261124.095933) | `cloud-comms-chat-20261124.095933` | latest | 1 | 2 | 19 days ago |
+| [Cloud Mail · 20261123.200438](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.200438) | `cloud-comms-mail-20261123.200438` | latest | 1 | 5 | 20 days ago |
+| [Cloud Mail · 20261123.193610](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.193610) | `cloud-comms-mail-20261123.193610` | latest | 1 | 1 | 20 days ago |
+| [Cloud Mail · 20261123.190418](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.190418) | `cloud-comms-mail-20261123.190418` | latest | 1 | 1 | 20 days ago |
+| [Cloud Mail · 20261123.181211](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.181211) | `cloud-comms-mail-20261123.181211` | latest | 1 | 1 | 20 days ago |
+| [Cloud Mail · 20261123.173517](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.173517) | `cloud-comms-mail-20261123.173517` | latest | 1 | 1 | 20 days ago |
+| [Cloud Mail · 20261123.171518](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.171518) | `cloud-comms-mail-20261123.171518` | latest | 1 | 1 | 20 days ago |
+| [Cloud Mail · 20261123.165211](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.165211) | `cloud-comms-mail-20261123.165211` | latest | 1 | 1 | 20 days ago |
+| [Cloud Mail · 20261123.162456](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.162456) | `cloud-comms-mail-20261123.162456` | latest | 1 | 4 | 20 days ago |
+| [Cloud Mail · 20261123.154941](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.154941) | `cloud-comms-mail-20261123.154941` | latest | 1 | 2 | 20 days ago |
+| [Cloud Mail · 20261123.151043](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261123.151043) | `cloud-comms-mail-20261123.151043` | latest | 1 | 1 | 20 days ago |
+| [Cloud Matrix · 20261122.225931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261122.225931) | `cloud-comms-matrix-20261122.225931` | latest | 1 | 5 | 20 days ago |
+| [Cloud Matrix · 20261122.114712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261122.114712) | `cloud-comms-matrix-20261122.114712` | latest | 1 | 5 | 21 days ago |
+| [Cloud Matrix · 20261122.082235](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261122.082235) | `cloud-comms-matrix-20261122.082235` | latest | 1 | 6 | 21 days ago |
+| [Cloud Mail · 20261122.230821](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.230821) | `cloud-comms-mail-20261122.230821` | latest | 1 | 2 | 20 days ago |
+| [Cloud Mail · 20261122.212500](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.212500) | `cloud-comms-mail-20261122.212500` | latest | 1 | 1 | 21 days ago |
+| [Cloud Mail · 20261122.163251](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.163251) | `cloud-comms-mail-20261122.163251` | latest | 1 | 1 | 21 days ago |
+| [Cloud Mail · 20261122.091433](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261122.091433) | `cloud-comms-mail-20261122.091433` | latest | 1 | 2 | 21 days ago |
+| [Cloud Dialer · 20261122.225931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.225931) | `cloud-comms-dialer-20261122.225931` | latest | 1 | 1 | 20 days ago |
+| [Cloud Dialer · 20261122.203957](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.203957) | `cloud-comms-dialer-20261122.203957` | latest | 1 | 1 | 21 days ago |
+| [Cloud Dialer · 20261122.114712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.114712) | `cloud-comms-dialer-20261122.114712` | latest | 1 | 2 | 21 days ago |
+| [Cloud Dialer · 20261122.082235](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261122.082235) | `cloud-comms-dialer-20261122.082235` | latest | 1 | 2 | 21 days ago |
+| [Cloud Chat · 20261122.225931](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.225931) | `cloud-comms-chat-20261122.225931` | latest | 1 | 1 | 20 days ago |
+| [Cloud Chat · 20261122.203956](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.203956) | `cloud-comms-chat-20261122.203956` | latest | 1 | 1 | 21 days ago |
+| [Cloud Chat · 20261122.114712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.114712) | `cloud-comms-chat-20261122.114712` | latest | 1 | 11 | 21 days ago |
+| [Cloud Chat · 20261122.082235](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261122.082235) | `cloud-comms-chat-20261122.082235` | latest | 1 | 2 | 21 days ago |
 | [Cloud Matrix · 20261121.214659](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.214659) | `cloud-comms-matrix-20261121.214659` | latest | 1 | 6 | 21 days ago |
-| [Cloud Matrix · 20261121.210413](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.210413) | `cloud-comms-matrix-20261121.210413` | latest | 1 | 2 | 21 days ago |
-| [Cloud Matrix · 20261121.181231](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.181231) | `cloud-comms-matrix-20261121.181231` | latest | 1 | 2 | 21 days ago |
-| [Cloud Matrix · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.135719) | `cloud-comms-matrix-20261121.135719` | latest | 1 | 2 | 21 days ago |
-| [Cloud Matrix · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.125704) | `cloud-comms-matrix-20261121.125704` | latest | 1 | 8 | 21 days ago |
-| [Cloud Matrix · 20261121.124121](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.124121) | `cloud-comms-matrix-20261121.124121` | latest | 1 | 2 | 21 days ago |
-| [Cloud Matrix · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.092840) | `cloud-comms-matrix-20261121.092840` | latest | 1 | 2 | 21 days ago |
+| [Cloud Matrix · 20261121.210413](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.210413) | `cloud-comms-matrix-20261121.210413` | latest | 1 | 2 | 22 days ago |
+| [Cloud Matrix · 20261121.181231](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.181231) | `cloud-comms-matrix-20261121.181231` | latest | 1 | 2 | 22 days ago |
+| [Cloud Matrix · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.135719) | `cloud-comms-matrix-20261121.135719` | latest | 1 | 2 | 22 days ago |
+| [Cloud Matrix · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.125704) | `cloud-comms-matrix-20261121.125704` | latest | 1 | 8 | 22 days ago |
+| [Cloud Matrix · 20261121.124121](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.124121) | `cloud-comms-matrix-20261121.124121` | latest | 1 | 2 | 22 days ago |
+| [Cloud Matrix · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261121.092840) | `cloud-comms-matrix-20261121.092840` | latest | 1 | 2 | 22 days ago |
 | [Cloud Mail · 20261121.214659](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.214659) | `cloud-comms-mail-20261121.214659` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.135719) | `cloud-comms-mail-20261121.135719` | latest | 1 | 2 | 21 days ago |
-| [Cloud Mail · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.125704) | `cloud-comms-mail-20261121.125704` | latest | 1 | 3 | 21 days ago |
-| [Cloud Mail · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.092840) | `cloud-comms-mail-20261121.092840` | latest | 1 | 2 | 21 days ago |
-| [Cloud Mail · 20261121.080312](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.080312) | `cloud-comms-mail-20261121.080312` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.071335](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.071335) | `cloud-comms-mail-20261121.071335` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.065902](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.065902) | `cloud-comms-mail-20261121.065902` | latest | 1 | 4 | 21 days ago |
-| [Cloud Mail · 20261121.064506](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.064506) | `cloud-comms-mail-20261121.064506` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.063010](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.063010) | `cloud-comms-mail-20261121.063010` | latest | 1 | 3 | 21 days ago |
-| [Cloud Mail · 20261121.061453](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.061453) | `cloud-comms-mail-20261121.061453` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.054818](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.054818) | `cloud-comms-mail-20261121.054818` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.054105](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.054105) | `cloud-comms-mail-20261121.054105` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.044724](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.044724) | `cloud-comms-mail-20261121.044724` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261121.025041](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.025041) | `cloud-comms-mail-20261121.025041` | latest | 1 | 6 | 21 days ago |
-| [Cloud Mail · 20261121.023039](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.023039) | `cloud-comms-mail-20261121.023039` | latest | 1 | 1 | 21 days ago |
-| [Cloud Dialer · 20261121.214659](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.214659) | `cloud-comms-dialer-20261121.214659` | latest | 1 | 2 | 21 days ago |
-| [Cloud Dialer · 20261121.210413](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.210413) | `cloud-comms-dialer-20261121.210413` | latest | 1 | 2 | 21 days ago |
-| [Cloud Dialer · 20261121.181231](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.181231) | `cloud-comms-dialer-20261121.181231` | latest | 1 | 2 | 21 days ago |
-| [Cloud Dialer · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.135719) | `cloud-comms-dialer-20261121.135719` | latest | 1 | 2 | 21 days ago |
-| [Cloud Dialer · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.125704) | `cloud-comms-dialer-20261121.125704` | latest | 1 | 3 | 21 days ago |
-| [Cloud Dialer · 20261121.124121](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.124121) | `cloud-comms-dialer-20261121.124121` | latest | 1 | 7 | 21 days ago |
-| [Cloud Dialer · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.092840) | `cloud-comms-dialer-20261121.092840` | latest | 1 | 2 | 21 days ago |
+| [Cloud Mail · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.135719) | `cloud-comms-mail-20261121.135719` | latest | 1 | 2 | 22 days ago |
+| [Cloud Mail · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.125704) | `cloud-comms-mail-20261121.125704` | latest | 1 | 3 | 22 days ago |
+| [Cloud Mail · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.092840) | `cloud-comms-mail-20261121.092840` | latest | 1 | 2 | 22 days ago |
+| [Cloud Mail · 20261121.080312](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.080312) | `cloud-comms-mail-20261121.080312` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.071335](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.071335) | `cloud-comms-mail-20261121.071335` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.065902](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.065902) | `cloud-comms-mail-20261121.065902` | latest | 1 | 4 | 22 days ago |
+| [Cloud Mail · 20261121.064506](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.064506) | `cloud-comms-mail-20261121.064506` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.063010](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.063010) | `cloud-comms-mail-20261121.063010` | latest | 1 | 3 | 22 days ago |
+| [Cloud Mail · 20261121.061453](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.061453) | `cloud-comms-mail-20261121.061453` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.054818](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.054818) | `cloud-comms-mail-20261121.054818` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.054105](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.054105) | `cloud-comms-mail-20261121.054105` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.044724](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.044724) | `cloud-comms-mail-20261121.044724` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261121.025041](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.025041) | `cloud-comms-mail-20261121.025041` | latest | 1 | 6 | 22 days ago |
+| [Cloud Mail · 20261121.023039](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261121.023039) | `cloud-comms-mail-20261121.023039` | latest | 1 | 1 | 22 days ago |
+| [Cloud Dialer · 20261121.214659](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.214659) | `cloud-comms-dialer-20261121.214659` | latest | 1 | 2 | 22 days ago |
+| [Cloud Dialer · 20261121.210413](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.210413) | `cloud-comms-dialer-20261121.210413` | latest | 1 | 2 | 22 days ago |
+| [Cloud Dialer · 20261121.181231](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.181231) | `cloud-comms-dialer-20261121.181231` | latest | 1 | 2 | 22 days ago |
+| [Cloud Dialer · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.135719) | `cloud-comms-dialer-20261121.135719` | latest | 1 | 2 | 22 days ago |
+| [Cloud Dialer · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.125704) | `cloud-comms-dialer-20261121.125704` | latest | 1 | 3 | 22 days ago |
+| [Cloud Dialer · 20261121.124121](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.124121) | `cloud-comms-dialer-20261121.124121` | latest | 1 | 7 | 22 days ago |
+| [Cloud Dialer · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261121.092840) | `cloud-comms-dialer-20261121.092840` | latest | 1 | 2 | 22 days ago |
 | [Cloud Chat · 20261121.214659](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.214659) | `cloud-comms-chat-20261121.214659` | latest | 1 | 2 | 21 days ago |
-| [Cloud Chat · 20261121.210413](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.210413) | `cloud-comms-chat-20261121.210413` | latest | 1 | 2 | 21 days ago |
-| [Cloud Chat · 20261121.181231](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.181231) | `cloud-comms-chat-20261121.181231` | latest | 1 | 3 | 21 days ago |
-| [Cloud Chat · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.135719) | `cloud-comms-chat-20261121.135719` | latest | 1 | 2 | 21 days ago |
-| [Cloud Chat · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.125704) | `cloud-comms-chat-20261121.125704` | latest | 1 | 3 | 21 days ago |
-| [Cloud Chat · 20261121.124121](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.124121) | `cloud-comms-chat-20261121.124121` | latest | 1 | 3 | 21 days ago |
-| [Cloud Chat · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.092840) | `cloud-comms-chat-20261121.092840` | latest | 1 | 3 | 21 days ago |
-| [Cloud Mail · 20261120.235423](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.235423) | `cloud-comms-mail-20261120.235423` | latest | 1 | 1 | 21 days ago |
-| [Cloud Mail · 20261120.115734](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.115734) | `cloud-comms-mail-20261120.115734` | latest | 1 | 7 | 22 days ago |
-| [Cloud Mail · 20261120.091653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.091653) | `cloud-comms-mail-20261120.091653` | latest | 1 | 1 | 22 days ago |
-| [Cloud Mail · 20261120.084657](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.084657) | `cloud-comms-mail-20261120.084657` | latest | 1 | 1 | 22 days ago |
-| [Cloud Dialer · 20261120.091653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261120.091653) | `cloud-comms-dialer-20261120.091653` | latest | 1 | 1 | 22 days ago |
-| [Cloud Dialer · 20261120.081901](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261120.081901) | `cloud-comms-dialer-20261120.081901` | latest | 1 | 1 | 22 days ago |
-| [Cloud Chat · 20261120.091653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261120.091653) | `cloud-comms-chat-20261120.091653` | latest | 1 | 2 | 22 days ago |
-| [Cloud Chat · 20261120.081901](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261120.081901) | `cloud-comms-chat-20261120.081901` | latest | 1 | 2 | 22 days ago |
-| [Cloud Matrix · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261119.200516) | `cloud-comms-matrix-20261119.200516` | latest | 1 | 5 | 23 days ago |
-| [Cloud Mail · 20261119.203525](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.203525) | `cloud-comms-mail-20261119.203525` | latest | 1 | 1 | 23 days ago |
-| [Cloud Mail · 20261119.201632](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.201632) | `cloud-comms-mail-20261119.201632` | latest | 1 | 1 | 23 days ago |
-| [Cloud Mail · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.200516) | `cloud-comms-mail-20261119.200516` | latest | 1 | 1 | 23 days ago |
-| [Cloud Mail · 20261119.121035](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.121035) | `cloud-comms-mail-20261119.121035` | latest | 1 | 5 | 23 days ago |
-| [Cloud Mail · 20261119.102251](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.102251) | `cloud-comms-mail-20261119.102251` | latest | 1 | 1 | 23 days ago |
-| [Cloud Dialer · 20261119.203525](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261119.203525) | `cloud-comms-dialer-20261119.203525` | latest | 1 | 1 | 23 days ago |
-| [Cloud Dialer · 20261119.201632](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261119.201632) | `cloud-comms-dialer-20261119.201632` | latest | 1 | 1 | 23 days ago |
-| [Cloud Dialer · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261119.200516) | `cloud-comms-dialer-20261119.200516` | latest | 1 | 1 | 23 days ago |
-| [Cloud Chat · 20261119.203525](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261119.203525) | `cloud-comms-chat-20261119.203525` | latest | 1 | 2 | 23 days ago |
-| [Cloud Chat · 20261119.201632](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261119.201632) | `cloud-comms-chat-20261119.201632` | latest | 1 | 1 | 23 days ago |
-| [Cloud Chat · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261119.200516) | `cloud-comms-chat-20261119.200516` | latest | 1 | 2 | 23 days ago |
-| [Cloud Matrix · 20261118.092841](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261118.092841) | `cloud-comms-matrix-20261118.092841` | latest | 1 | 5 | 24 days ago |
-| [Cloud Mail · 20261118.152050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.152050) | `cloud-comms-mail-20261118.152050` | latest | 1 | 1 | 24 days ago |
-| [Cloud Mail · 20261118.131108](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.131108) | `cloud-comms-mail-20261118.131108` | latest | 1 | 1 | 24 days ago |
-| [Cloud Mail · 20261118.111417](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.111417) | `cloud-comms-mail-20261118.111417` | latest | 1 | 1 | 24 days ago |
-| [Cloud Mail · 20261118.102305](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.102305) | `cloud-comms-mail-20261118.102305` | latest | 1 | 1 | 24 days ago |
-| [Cloud Mail · 20261118.083138](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.083138) | `cloud-comms-mail-20261118.083138` | latest | 1 | 1 | 24 days ago |
-| [Cloud Mail · 20261118.073411](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.073411) | `cloud-comms-mail-20261118.073411` | latest | 1 | 1 | 24 days ago |
-| [Cloud Dialer · 20261118.152050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261118.152050) | `cloud-comms-dialer-20261118.152050` | latest | 1 | 1 | 24 days ago |
-| [Cloud Dialer · 20261118.092841](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261118.092841) | `cloud-comms-dialer-20261118.092841` | latest | 1 | 1 | 24 days ago |
-| [Cloud Dialer · 20261118.073411](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261118.073411) | `cloud-comms-dialer-20261118.073411` | latest | 1 | 1 | 24 days ago |
-| [Cloud Chat · 20261118.152050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.152050) | `cloud-comms-chat-20261118.152050` | latest | 1 | 2 | 24 days ago |
-| [Cloud Chat · 20261118.134927](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.134927) | `cloud-comms-chat-20261118.134927` | latest | 1 | 2 | 24 days ago |
-| [Cloud Chat · 20261118.132919](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.132919) | `cloud-comms-chat-20261118.132919` | latest | 1 | 2 | 24 days ago |
-| [Cloud Chat · 20261118.131501](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.131501) | `cloud-comms-chat-20261118.131501` | latest | 1 | 2 | 24 days ago |
-| [Cloud Chat · 20261118.123516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.123516) | `cloud-comms-chat-20261118.123516` | latest | 1 | 1 | 24 days ago |
-| [Cloud Chat · 20261118.120101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.120101) | `cloud-comms-chat-20261118.120101` | latest | 1 | 1 | 24 days ago |
-| [Cloud Chat · 20261118.111733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.111733) | `cloud-comms-chat-20261118.111733` | latest | 1 | 11 | 24 days ago |
-| [Cloud Chat · 20261118.111323](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.111323) | `cloud-comms-chat-20261118.111323` | latest | 1 | 2 | 24 days ago |
-| [Cloud Chat · 20261118.073411](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.073411) | `cloud-comms-chat-20261118.073411` | latest | 1 | 2 | 24 days ago |
-| [Cloud Matrix · 20261117.230351](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.230351) | `cloud-comms-matrix-20261117.230351` | latest | 1 | 5 | 24 days ago |
-| [Cloud Matrix · 20261117.224410](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.224410) | `cloud-comms-matrix-20261117.224410` | latest | 1 | 1 | 24 days ago |
-| [Cloud Matrix · 20261117.203021](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.203021) | `cloud-comms-matrix-20261117.203021` | latest | 1 | 1 | 25 days ago |
-| [Cloud Matrix · 20261117.193122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.193122) | `cloud-comms-matrix-20261117.193122` | latest | 1 | 1 | 25 days ago |
-| [Cloud Matrix · 20261117.083910](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.083910) | `cloud-comms-matrix-20261117.083910` | latest | 1 | 5 | 25 days ago |
-| [Cloud Mail · 20261117.230752](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.230752) | `cloud-comms-mail-20261117.230752` | latest | 1 | 1 | 24 days ago |
-| [Cloud Mail · 20261117.224141](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.224141) | `cloud-comms-mail-20261117.224141` | latest | 1 | 1 | 24 days ago |
+| [Cloud Chat · 20261121.210413](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.210413) | `cloud-comms-chat-20261121.210413` | latest | 1 | 2 | 22 days ago |
+| [Cloud Chat · 20261121.181231](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.181231) | `cloud-comms-chat-20261121.181231` | latest | 1 | 3 | 22 days ago |
+| [Cloud Chat · 20261121.135719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.135719) | `cloud-comms-chat-20261121.135719` | latest | 1 | 2 | 22 days ago |
+| [Cloud Chat · 20261121.125704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.125704) | `cloud-comms-chat-20261121.125704` | latest | 1 | 3 | 22 days ago |
+| [Cloud Chat · 20261121.124121](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.124121) | `cloud-comms-chat-20261121.124121` | latest | 1 | 3 | 22 days ago |
+| [Cloud Chat · 20261121.092840](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261121.092840) | `cloud-comms-chat-20261121.092840` | latest | 1 | 3 | 22 days ago |
+| [Cloud Mail · 20261120.235423](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.235423) | `cloud-comms-mail-20261120.235423` | latest | 1 | 1 | 22 days ago |
+| [Cloud Mail · 20261120.115734](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.115734) | `cloud-comms-mail-20261120.115734` | latest | 1 | 7 | 23 days ago |
+| [Cloud Mail · 20261120.091653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.091653) | `cloud-comms-mail-20261120.091653` | latest | 1 | 1 | 23 days ago |
+| [Cloud Mail · 20261120.084657](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261120.084657) | `cloud-comms-mail-20261120.084657` | latest | 1 | 1 | 23 days ago |
+| [Cloud Dialer · 20261120.091653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261120.091653) | `cloud-comms-dialer-20261120.091653` | latest | 1 | 1 | 23 days ago |
+| [Cloud Dialer · 20261120.081901](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261120.081901) | `cloud-comms-dialer-20261120.081901` | latest | 1 | 1 | 23 days ago |
+| [Cloud Chat · 20261120.091653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261120.091653) | `cloud-comms-chat-20261120.091653` | latest | 1 | 2 | 23 days ago |
+| [Cloud Chat · 20261120.081901](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261120.081901) | `cloud-comms-chat-20261120.081901` | latest | 1 | 2 | 23 days ago |
+| [Cloud Matrix · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261119.200516) | `cloud-comms-matrix-20261119.200516` | latest | 1 | 5 | 24 days ago |
+| [Cloud Mail · 20261119.203525](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.203525) | `cloud-comms-mail-20261119.203525` | latest | 1 | 1 | 24 days ago |
+| [Cloud Mail · 20261119.201632](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.201632) | `cloud-comms-mail-20261119.201632` | latest | 1 | 1 | 24 days ago |
+| [Cloud Mail · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.200516) | `cloud-comms-mail-20261119.200516` | latest | 1 | 1 | 24 days ago |
+| [Cloud Mail · 20261119.121035](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.121035) | `cloud-comms-mail-20261119.121035` | latest | 1 | 5 | 24 days ago |
+| [Cloud Mail · 20261119.102251](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261119.102251) | `cloud-comms-mail-20261119.102251` | latest | 1 | 1 | 24 days ago |
+| [Cloud Dialer · 20261119.203525](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261119.203525) | `cloud-comms-dialer-20261119.203525` | latest | 1 | 1 | 24 days ago |
+| [Cloud Dialer · 20261119.201632](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261119.201632) | `cloud-comms-dialer-20261119.201632` | latest | 1 | 1 | 24 days ago |
+| [Cloud Dialer · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261119.200516) | `cloud-comms-dialer-20261119.200516` | latest | 1 | 1 | 24 days ago |
+| [Cloud Chat · 20261119.203525](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261119.203525) | `cloud-comms-chat-20261119.203525` | latest | 1 | 2 | 24 days ago |
+| [Cloud Chat · 20261119.201632](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261119.201632) | `cloud-comms-chat-20261119.201632` | latest | 1 | 1 | 24 days ago |
+| [Cloud Chat · 20261119.200516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261119.200516) | `cloud-comms-chat-20261119.200516` | latest | 1 | 2 | 24 days ago |
+| [Cloud Matrix · 20261118.092841](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261118.092841) | `cloud-comms-matrix-20261118.092841` | latest | 1 | 5 | 25 days ago |
+| [Cloud Mail · 20261118.152050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.152050) | `cloud-comms-mail-20261118.152050` | latest | 1 | 1 | 25 days ago |
+| [Cloud Mail · 20261118.131108](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.131108) | `cloud-comms-mail-20261118.131108` | latest | 1 | 1 | 25 days ago |
+| [Cloud Mail · 20261118.111417](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.111417) | `cloud-comms-mail-20261118.111417` | latest | 1 | 1 | 25 days ago |
+| [Cloud Mail · 20261118.102305](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.102305) | `cloud-comms-mail-20261118.102305` | latest | 1 | 1 | 25 days ago |
+| [Cloud Mail · 20261118.083138](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.083138) | `cloud-comms-mail-20261118.083138` | latest | 1 | 1 | 25 days ago |
+| [Cloud Mail · 20261118.073411](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261118.073411) | `cloud-comms-mail-20261118.073411` | latest | 1 | 1 | 25 days ago |
+| [Cloud Dialer · 20261118.152050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261118.152050) | `cloud-comms-dialer-20261118.152050` | latest | 1 | 1 | 25 days ago |
+| [Cloud Dialer · 20261118.092841](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261118.092841) | `cloud-comms-dialer-20261118.092841` | latest | 1 | 1 | 25 days ago |
+| [Cloud Dialer · 20261118.073411](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261118.073411) | `cloud-comms-dialer-20261118.073411` | latest | 1 | 1 | 25 days ago |
+| [Cloud Chat · 20261118.152050](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.152050) | `cloud-comms-chat-20261118.152050` | latest | 1 | 2 | 25 days ago |
+| [Cloud Chat · 20261118.134927](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.134927) | `cloud-comms-chat-20261118.134927` | latest | 1 | 2 | 25 days ago |
+| [Cloud Chat · 20261118.132919](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.132919) | `cloud-comms-chat-20261118.132919` | latest | 1 | 2 | 25 days ago |
+| [Cloud Chat · 20261118.131501](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.131501) | `cloud-comms-chat-20261118.131501` | latest | 1 | 2 | 25 days ago |
+| [Cloud Chat · 20261118.123516](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.123516) | `cloud-comms-chat-20261118.123516` | latest | 1 | 1 | 25 days ago |
+| [Cloud Chat · 20261118.120101](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.120101) | `cloud-comms-chat-20261118.120101` | latest | 1 | 1 | 25 days ago |
+| [Cloud Chat · 20261118.111733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.111733) | `cloud-comms-chat-20261118.111733` | latest | 1 | 11 | 25 days ago |
+| [Cloud Chat · 20261118.111323](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.111323) | `cloud-comms-chat-20261118.111323` | latest | 1 | 2 | 25 days ago |
+| [Cloud Chat · 20261118.073411](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261118.073411) | `cloud-comms-chat-20261118.073411` | latest | 1 | 2 | 25 days ago |
+| [Cloud Matrix · 20261117.230351](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.230351) | `cloud-comms-matrix-20261117.230351` | latest | 1 | 5 | 25 days ago |
+| [Cloud Matrix · 20261117.224410](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.224410) | `cloud-comms-matrix-20261117.224410` | latest | 1 | 1 | 25 days ago |
+| [Cloud Matrix · 20261117.203021](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.203021) | `cloud-comms-matrix-20261117.203021` | latest | 1 | 1 | 26 days ago |
+| [Cloud Matrix · 20261117.193122](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.193122) | `cloud-comms-matrix-20261117.193122` | latest | 1 | 1 | 26 days ago |
+| [Cloud Matrix · 20261117.083910](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261117.083910) | `cloud-comms-matrix-20261117.083910` | latest | 1 | 5 | 26 days ago |
+| [Cloud Mail · 20261117.230752](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.230752) | `cloud-comms-mail-20261117.230752` | latest | 1 | 1 | 25 days ago |
+| [Cloud Mail · 20261117.224141](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.224141) | `cloud-comms-mail-20261117.224141` | latest | 1 | 1 | 25 days ago |
 | [Cloud Mail · 20261117.221104](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.221104) | `cloud-comms-mail-20261117.221104` | latest | 1 | 1 | 25 days ago |
-| [Cloud Mail · 20261117.211609](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.211609) | `cloud-comms-mail-20261117.211609` | latest | 1 | 1 | 25 days ago |
-| [Cloud Mail · 20261117.204340](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.204340) | `cloud-comms-mail-20261117.204340` | latest | 1 | 1 | 25 days ago |
-| [Cloud Mail · 20261117.191508](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.191508) | `cloud-comms-mail-20261117.191508` | latest | 1 | 1 | 25 days ago |
-| [Cloud Mail · 20261117.084352](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.084352) | `cloud-comms-mail-20261117.084352` | latest | 1 | 1 | 25 days ago |
-| [Cloud Dialer · 20261117.231416](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.231416) | `cloud-comms-dialer-20261117.231416` | latest | 1 | 1 | 24 days ago |
-| [Cloud Dialer · 20261117.224914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.224914) | `cloud-comms-dialer-20261117.224914` | latest | 1 | 1 | 24 days ago |
+| [Cloud Mail · 20261117.211609](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.211609) | `cloud-comms-mail-20261117.211609` | latest | 1 | 1 | 26 days ago |
+| [Cloud Mail · 20261117.204340](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.204340) | `cloud-comms-mail-20261117.204340` | latest | 1 | 1 | 26 days ago |
+| [Cloud Mail · 20261117.191508](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.191508) | `cloud-comms-mail-20261117.191508` | latest | 1 | 1 | 26 days ago |
+| [Cloud Mail · 20261117.084352](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261117.084352) | `cloud-comms-mail-20261117.084352` | latest | 1 | 1 | 26 days ago |
+| [Cloud Dialer · 20261117.231416](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.231416) | `cloud-comms-dialer-20261117.231416` | latest | 1 | 1 | 25 days ago |
+| [Cloud Dialer · 20261117.224914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.224914) | `cloud-comms-dialer-20261117.224914` | latest | 1 | 1 | 25 days ago |
 | [Cloud Dialer · 20261117.220129](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.220129) | `cloud-comms-dialer-20261117.220129` | latest | 1 | 1 | 25 days ago |
-| [Cloud Dialer · 20261117.213526](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.213526) | `cloud-comms-dialer-20261117.213526` | latest | 1 | 1 | 25 days ago |
-| [Cloud Dialer · 20261117.205736](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.205736) | `cloud-comms-dialer-20261117.205736` | latest | 1 | 1 | 25 days ago |
-| [Cloud Dialer · 20261117.192807](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.192807) | `cloud-comms-dialer-20261117.192807` | latest | 1 | 1 | 25 days ago |
-| [Cloud Dialer · 20261117.082317](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.082317) | `cloud-comms-dialer-20261117.082317` | latest | 1 | 4 | 25 days ago |
-| [Cloud Dialer · 20261117.074713](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.074713) | `cloud-comms-dialer-20261117.074713` | latest | 1 | 1 | 25 days ago |
-| [Cloud Chat · 20261117.230030](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.230030) | `cloud-comms-chat-20261117.230030` | latest | 1 | 1 | 24 days ago |
-| [Cloud Chat · 20261117.223815](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.223815) | `cloud-comms-chat-20261117.223815` | latest | 1 | 2 | 24 days ago |
-| [Cloud Chat · 20261117.221313](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.221313) | `cloud-comms-chat-20261117.221313` | latest | 1 | 1 | 24 days ago |
-| [Cloud Chat · 20261117.212943](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.212943) | `cloud-comms-chat-20261117.212943` | latest | 1 | 2 | 25 days ago |
-| [Cloud Chat · 20261117.205834](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.205834) | `cloud-comms-chat-20261117.205834` | latest | 1 | 2 | 25 days ago |
-| [Cloud Chat · 20261117.203813](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.203813) | `cloud-comms-chat-20261117.203813` | latest | 1 | 2 | 25 days ago |
-| [Cloud Chat · 20261117.191704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.191704) | `cloud-comms-chat-20261117.191704` | latest | 1 | 2 | 25 days ago |
-| [Cloud Chat · 20261117.080151](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.080151) | `cloud-comms-chat-20261117.080151` | latest | 1 | 2 | 25 days ago |
-| [Cloud Chat · 20261117.074438](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.074438) | `cloud-comms-chat-20261117.074438` | latest | 1 | 2 | 25 days ago |
-| [Cloud Mail · 20261116.122832](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.122832) | `cloud-comms-mail-20261116.122832` | latest | 1 | 10 | 26 days ago |
-| [Cloud Mail · 20261116.121541](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.121541) | `cloud-comms-mail-20261116.121541` | latest | 1 | 3 | 26 days ago |
-| [Cloud Mail · 20261116.095610](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.095610) | `cloud-comms-mail-20261116.095610` | latest | 1 | 3 | 26 days ago |
-| [Cloud Mail · 20261116.020923](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.020923) | `cloud-comms-mail-20261116.020923` | latest | 1 | 7 | 26 days ago |
-| [Cloud Dialer · 20261116.151040](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.151040) | `cloud-comms-dialer-20261116.151040` | latest | 1 | 1 | 26 days ago |
-| [Cloud Dialer · 20261116.143825](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.143825) | `cloud-comms-dialer-20261116.143825` | latest | 1 | 1 | 26 days ago |
-| [Cloud Dialer · 20261116.142819](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.142819) | `cloud-comms-dialer-20261116.142819` | latest | 1 | 1 | 26 days ago |
-| [Cloud Dialer · 20261116.134643](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.134643) | `cloud-comms-dialer-20261116.134643` | latest | 1 | 1 | 26 days ago |
-| [Cloud Dialer · 20261116.092343](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.092343) | `cloud-comms-dialer-20261116.092343` | latest | 1 | 3 | 26 days ago |
-| [Cloud Dialer · 20261116.091407](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.091407) | `cloud-comms-dialer-20261116.091407` | latest | 1 | 3 | 26 days ago |
-| [Cloud Dialer · 20261116.020333](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.020333) | `cloud-comms-dialer-20261116.020333` | latest | 1 | 5 | 26 days ago |
-| [Cloud Chat · 20261116.020040](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261116.020040) | `cloud-comms-chat-20261116.020040` | latest | 1 | 4 | 26 days ago |
-| [Cloud Matrix · 20261115.225108](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261115.225108) | `cloud-comms-matrix-20261115.225108` | latest | 1 | 3 | 26 days ago |
-| [Cloud Matrix · 20261115.222113](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261115.222113) | `cloud-comms-matrix-20261115.222113` | latest | 1 | 3 | 26 days ago |
-| [Cloud Mail · 20261115.224428](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261115.224428) | `cloud-comms-mail-20261115.224428` | latest | 1 | 3 | 26 days ago |
-| [Cloud Mail · 20261115.222545](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261115.222545) | `cloud-comms-mail-20261115.222545` | latest | 1 | 3 | 26 days ago |
-| [Cloud Mail · 20261115.112608](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261115.112608) | `cloud-comms-mail-20261115.112608` | latest | 1 | 7 | 27 days ago |
-| [Cloud Dialer · 20261115.225312](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261115.225312) | `cloud-comms-dialer-20261115.225312` | latest | 1 | 3 | 26 days ago |
-| [Cloud Dialer · 20261115.223059](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261115.223059) | `cloud-comms-dialer-20261115.223059` | latest | 1 | 3 | 26 days ago |
-| [Cloud Chat · 20261115.224549](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261115.224549) | `cloud-comms-chat-20261115.224549` | latest | 1 | 4 | 26 days ago |
-| [Cloud Chat · 20261115.222119](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261115.222119) | `cloud-comms-chat-20261115.222119` | latest | 1 | 4 | 26 days ago |
-| [Cloud Mail · 20261114.222315](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261114.222315) | `cloud-comms-mail-20261114.222315` | latest | 1 | 7 | 27 days ago |
+| [Cloud Dialer · 20261117.213526](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.213526) | `cloud-comms-dialer-20261117.213526` | latest | 1 | 1 | 26 days ago |
+| [Cloud Dialer · 20261117.205736](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.205736) | `cloud-comms-dialer-20261117.205736` | latest | 1 | 1 | 26 days ago |
+| [Cloud Dialer · 20261117.192807](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.192807) | `cloud-comms-dialer-20261117.192807` | latest | 1 | 1 | 26 days ago |
+| [Cloud Dialer · 20261117.082317](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.082317) | `cloud-comms-dialer-20261117.082317` | latest | 1 | 4 | 26 days ago |
+| [Cloud Dialer · 20261117.074713](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261117.074713) | `cloud-comms-dialer-20261117.074713` | latest | 1 | 1 | 26 days ago |
+| [Cloud Chat · 20261117.230030](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.230030) | `cloud-comms-chat-20261117.230030` | latest | 1 | 1 | 25 days ago |
+| [Cloud Chat · 20261117.223815](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.223815) | `cloud-comms-chat-20261117.223815` | latest | 1 | 2 | 25 days ago |
+| [Cloud Chat · 20261117.221313](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.221313) | `cloud-comms-chat-20261117.221313` | latest | 1 | 1 | 25 days ago |
+| [Cloud Chat · 20261117.212943](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.212943) | `cloud-comms-chat-20261117.212943` | latest | 1 | 2 | 26 days ago |
+| [Cloud Chat · 20261117.205834](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.205834) | `cloud-comms-chat-20261117.205834` | latest | 1 | 2 | 26 days ago |
+| [Cloud Chat · 20261117.203813](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.203813) | `cloud-comms-chat-20261117.203813` | latest | 1 | 2 | 26 days ago |
+| [Cloud Chat · 20261117.191704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.191704) | `cloud-comms-chat-20261117.191704` | latest | 1 | 2 | 26 days ago |
+| [Cloud Chat · 20261117.080151](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.080151) | `cloud-comms-chat-20261117.080151` | latest | 1 | 2 | 26 days ago |
+| [Cloud Chat · 20261117.074438](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261117.074438) | `cloud-comms-chat-20261117.074438` | latest | 1 | 2 | 26 days ago |
+| [Cloud Mail · 20261116.122832](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.122832) | `cloud-comms-mail-20261116.122832` | latest | 1 | 10 | 27 days ago |
+| [Cloud Mail · 20261116.121541](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.121541) | `cloud-comms-mail-20261116.121541` | latest | 1 | 3 | 27 days ago |
+| [Cloud Mail · 20261116.095610](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.095610) | `cloud-comms-mail-20261116.095610` | latest | 1 | 3 | 27 days ago |
+| [Cloud Mail · 20261116.020923](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261116.020923) | `cloud-comms-mail-20261116.020923` | latest | 1 | 7 | 27 days ago |
+| [Cloud Dialer · 20261116.151040](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.151040) | `cloud-comms-dialer-20261116.151040` | latest | 1 | 1 | 27 days ago |
+| [Cloud Dialer · 20261116.143825](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.143825) | `cloud-comms-dialer-20261116.143825` | latest | 1 | 1 | 27 days ago |
+| [Cloud Dialer · 20261116.142819](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.142819) | `cloud-comms-dialer-20261116.142819` | latest | 1 | 1 | 27 days ago |
+| [Cloud Dialer · 20261116.134643](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.134643) | `cloud-comms-dialer-20261116.134643` | latest | 1 | 1 | 27 days ago |
+| [Cloud Dialer · 20261116.092343](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.092343) | `cloud-comms-dialer-20261116.092343` | latest | 1 | 3 | 27 days ago |
+| [Cloud Dialer · 20261116.091407](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.091407) | `cloud-comms-dialer-20261116.091407` | latest | 1 | 3 | 27 days ago |
+| [Cloud Dialer · 20261116.020333](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261116.020333) | `cloud-comms-dialer-20261116.020333` | latest | 1 | 5 | 27 days ago |
+| [Cloud Chat · 20261116.020040](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261116.020040) | `cloud-comms-chat-20261116.020040` | latest | 1 | 4 | 27 days ago |
+| [Cloud Matrix · 20261115.225108](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261115.225108) | `cloud-comms-matrix-20261115.225108` | latest | 1 | 3 | 27 days ago |
+| [Cloud Matrix · 20261115.222113](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261115.222113) | `cloud-comms-matrix-20261115.222113` | latest | 1 | 3 | 27 days ago |
+| [Cloud Mail · 20261115.224428](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261115.224428) | `cloud-comms-mail-20261115.224428` | latest | 1 | 3 | 27 days ago |
+| [Cloud Mail · 20261115.222545](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261115.222545) | `cloud-comms-mail-20261115.222545` | latest | 1 | 3 | 27 days ago |
+| [Cloud Mail · 20261115.112608](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261115.112608) | `cloud-comms-mail-20261115.112608` | latest | 1 | 7 | 28 days ago |
+| [Cloud Dialer · 20261115.225312](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261115.225312) | `cloud-comms-dialer-20261115.225312` | latest | 1 | 3 | 27 days ago |
+| [Cloud Dialer · 20261115.223059](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261115.223059) | `cloud-comms-dialer-20261115.223059` | latest | 1 | 3 | 27 days ago |
+| [Cloud Chat · 20261115.224549](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261115.224549) | `cloud-comms-chat-20261115.224549` | latest | 1 | 4 | 27 days ago |
+| [Cloud Chat · 20261115.222119](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261115.222119) | `cloud-comms-chat-20261115.222119` | latest | 1 | 4 | 27 days ago |
+| [Cloud Mail · 20261114.222315](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261114.222315) | `cloud-comms-mail-20261114.222315` | latest | 1 | 7 | 28 days ago |
 | [Cloud Mail · 20261114.215759](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261114.215759) | `cloud-comms-mail-20261114.215759` | latest | 1 | 3 | 28 days ago |
-| [Cloud Mail · 20261114.003320](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261114.003320) | `cloud-comms-mail-20261114.003320` | latest | 1 | 7 | 28 days ago |
-| [Cloud Dialer · 20261114.001720](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261114.001720) | `cloud-comms-dialer-20261114.001720` | latest | 1 | 3 | 28 days ago |
-| [Cloud Matrix · 20261113.174812](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.174812) | `cloud-comms-matrix-20261113.174812` | latest | 1 | 7 | 29 days ago |
-| [Cloud Matrix · 20261113.171946](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.171946) | `cloud-comms-matrix-20261113.171946` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.162606](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.162606) | `cloud-comms-matrix-20261113.162606` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.160107](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.160107) | `cloud-comms-matrix-20261113.160107` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.122426](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.122426) | `cloud-comms-matrix-20261113.122426` | latest | 1 | 7 | 29 days ago |
-| [Cloud Matrix · 20261113.095540](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.095540) | `cloud-comms-matrix-20261113.095540` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.070415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.070415) | `cloud-comms-matrix-20261113.070415` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.063702](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.063702) | `cloud-comms-matrix-20261113.063702` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.060425](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.060425) | `cloud-comms-matrix-20261113.060425` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.052842](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.052842) | `cloud-comms-matrix-20261113.052842` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.043733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.043733) | `cloud-comms-matrix-20261113.043733` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.030215](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.030215) | `cloud-comms-matrix-20261113.030215` | latest | 1 | 7 | 29 days ago |
-| [Cloud Matrix · 20261113.020036](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.020036) | `cloud-comms-matrix-20261113.020036` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.004409](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.004409) | `cloud-comms-matrix-20261113.004409` | latest | 1 | 3 | 29 days ago |
-| [Cloud Matrix · 20261113.001047](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.001047) | `cloud-comms-matrix-20261113.001047` | latest | 1 | 2 | 29 days ago |
-| [Cloud Matrix · 20261112.234158](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.234158) | `cloud-comms-matrix-20261112.234158` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.174920](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.174920) | `cloud-comms-mail-20261113.174920` | latest | 1 | 4 | 29 days ago |
-| [Cloud Mail · 20261113.171805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.171805) | `cloud-comms-mail-20261113.171805` | latest | 1 | 2 | 29 days ago |
-| [Cloud Mail · 20261113.163749](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.163749) | `cloud-comms-mail-20261113.163749` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.154948](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.154948) | `cloud-comms-mail-20261113.154948` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.134207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.134207) | `cloud-comms-mail-20261113.134207` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.121504](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.121504) | `cloud-comms-mail-20261113.121504` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.103900](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.103900) | `cloud-comms-mail-20261113.103900` | latest | 1 | 2 | 29 days ago |
-| [Cloud Mail · 20261113.101246](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.101246) | `cloud-comms-mail-20261113.101246` | latest | 1 | 7 | 29 days ago |
-| [Cloud Mail · 20261113.094704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.094704) | `cloud-comms-mail-20261113.094704` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.071410](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.071410) | `cloud-comms-mail-20261113.071410` | latest | 1 | 2 | 29 days ago |
-| [Cloud Mail · 20261113.064717](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.064717) | `cloud-comms-mail-20261113.064717` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.060501](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.060501) | `cloud-comms-mail-20261113.060501` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.051320](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.051320) | `cloud-comms-mail-20261113.051320` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.042733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.042733) | `cloud-comms-mail-20261113.042733` | latest | 1 | 4 | 29 days ago |
-| [Cloud Mail · 20261113.035719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.035719) | `cloud-comms-mail-20261113.035719` | latest | 1 | 4 | 29 days ago |
-| [Cloud Mail · 20261113.031508](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.031508) | `cloud-comms-mail-20261113.031508` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.024808](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.024808) | `cloud-comms-mail-20261113.024808` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.021100](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.021100) | `cloud-comms-mail-20261113.021100` | latest | 1 | 3 | 29 days ago |
-| [Cloud Mail · 20261113.014209](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.014209) | `cloud-comms-mail-20261113.014209` | latest | 1 | 2 | 29 days ago |
-| [Cloud Dialer · 20261113.175652](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.175652) | `cloud-comms-dialer-20261113.175652` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.173457](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.173457) | `cloud-comms-dialer-20261113.173457` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.163436](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.163436) | `cloud-comms-dialer-20261113.163436` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.155405](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.155405) | `cloud-comms-dialer-20261113.155405` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.121743](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.121743) | `cloud-comms-dialer-20261113.121743` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.105447](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.105447) | `cloud-comms-dialer-20261113.105447` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.102247](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.102247) | `cloud-comms-dialer-20261113.102247` | latest | 1 | 2 | 29 days ago |
-| [Cloud Dialer · 20261113.094722](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.094722) | `cloud-comms-dialer-20261113.094722` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.071149](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.071149) | `cloud-comms-dialer-20261113.071149` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.064658](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.064658) | `cloud-comms-dialer-20261113.064658` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.060351](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.060351) | `cloud-comms-dialer-20261113.060351` | latest | 1 | 4 | 29 days ago |
-| [Cloud Dialer · 20261113.051726](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.051726) | `cloud-comms-dialer-20261113.051726` | latest | 1 | 2 | 29 days ago |
-| [Cloud Dialer · 20261113.043639](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.043639) | `cloud-comms-dialer-20261113.043639` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.025929](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.025929) | `cloud-comms-dialer-20261113.025929` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.015748](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.015748) | `cloud-comms-dialer-20261113.015748` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261113.001422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.001422) | `cloud-comms-dialer-20261113.001422` | latest | 1 | 3 | 29 days ago |
-| [Cloud Chat · 20261113.174938](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.174938) | `cloud-comms-chat-20261113.174938` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.172440](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.172440) | `cloud-comms-chat-20261113.172440` | latest | 1 | 3 | 29 days ago |
-| [Cloud Chat · 20261113.162148](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.162148) | `cloud-comms-chat-20261113.162148` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.155707](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.155707) | `cloud-comms-chat-20261113.155707` | latest | 1 | 3 | 29 days ago |
-| [Cloud Chat · 20261113.121832](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.121832) | `cloud-comms-chat-20261113.121832` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.105017](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.105017) | `cloud-comms-chat-20261113.105017` | latest | 1 | 6 | 29 days ago |
-| [Cloud Chat · 20261113.102651](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.102651) | `cloud-comms-chat-20261113.102651` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.095313](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.095313) | `cloud-comms-chat-20261113.095313` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.071246](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.071246) | `cloud-comms-chat-20261113.071246` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.064829](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.064829) | `cloud-comms-chat-20261113.064829` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.055651](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.055651) | `cloud-comms-chat-20261113.055651` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.051434](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.051434) | `cloud-comms-chat-20261113.051434` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.042534](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.042534) | `cloud-comms-chat-20261113.042534` | latest | 1 | 3 | 29 days ago |
-| [Cloud Chat · 20261113.025639](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.025639) | `cloud-comms-chat-20261113.025639` | latest | 1 | 3 | 29 days ago |
-| [Cloud Chat · 20261113.014209](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.014209) | `cloud-comms-chat-20261113.014209` | latest | 1 | 4 | 29 days ago |
-| [Cloud Chat · 20261113.001709](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.001709) | `cloud-comms-chat-20261113.001709` | latest | 1 | 3 | 29 days ago |
-| [Cloud Chat · 20261112.234554](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.234554) | `cloud-comms-chat-20261112.234554` | latest | 1 | 4 | 29 days ago |
+| [Cloud Mail · 20261114.003320](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261114.003320) | `cloud-comms-mail-20261114.003320` | latest | 1 | 7 | 29 days ago |
+| [Cloud Dialer · 20261114.001720](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261114.001720) | `cloud-comms-dialer-20261114.001720` | latest | 1 | 3 | 29 days ago |
+| [Cloud Matrix · 20261113.174812](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.174812) | `cloud-comms-matrix-20261113.174812` | latest | 1 | 7 | 1 month ago |
+| [Cloud Matrix · 20261113.171946](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.171946) | `cloud-comms-matrix-20261113.171946` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.162606](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.162606) | `cloud-comms-matrix-20261113.162606` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.160107](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.160107) | `cloud-comms-matrix-20261113.160107` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.122426](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.122426) | `cloud-comms-matrix-20261113.122426` | latest | 1 | 7 | 1 month ago |
+| [Cloud Matrix · 20261113.095540](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.095540) | `cloud-comms-matrix-20261113.095540` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.070415](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.070415) | `cloud-comms-matrix-20261113.070415` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.063702](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.063702) | `cloud-comms-matrix-20261113.063702` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.060425](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.060425) | `cloud-comms-matrix-20261113.060425` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.052842](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.052842) | `cloud-comms-matrix-20261113.052842` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.043733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.043733) | `cloud-comms-matrix-20261113.043733` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.030215](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.030215) | `cloud-comms-matrix-20261113.030215` | latest | 1 | 7 | 1 month ago |
+| [Cloud Matrix · 20261113.020036](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.020036) | `cloud-comms-matrix-20261113.020036` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.004409](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.004409) | `cloud-comms-matrix-20261113.004409` | latest | 1 | 3 | 1 month ago |
+| [Cloud Matrix · 20261113.001047](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261113.001047) | `cloud-comms-matrix-20261113.001047` | latest | 1 | 2 | 1 month ago |
+| [Cloud Matrix · 20261112.234158](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.234158) | `cloud-comms-matrix-20261112.234158` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.174920](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.174920) | `cloud-comms-mail-20261113.174920` | latest | 1 | 4 | 1 month ago |
+| [Cloud Mail · 20261113.171805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.171805) | `cloud-comms-mail-20261113.171805` | latest | 1 | 2 | 1 month ago |
+| [Cloud Mail · 20261113.163749](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.163749) | `cloud-comms-mail-20261113.163749` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.154948](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.154948) | `cloud-comms-mail-20261113.154948` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.134207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.134207) | `cloud-comms-mail-20261113.134207` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.121504](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.121504) | `cloud-comms-mail-20261113.121504` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.103900](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.103900) | `cloud-comms-mail-20261113.103900` | latest | 1 | 2 | 1 month ago |
+| [Cloud Mail · 20261113.101246](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.101246) | `cloud-comms-mail-20261113.101246` | latest | 1 | 7 | 1 month ago |
+| [Cloud Mail · 20261113.094704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.094704) | `cloud-comms-mail-20261113.094704` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.071410](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.071410) | `cloud-comms-mail-20261113.071410` | latest | 1 | 2 | 1 month ago |
+| [Cloud Mail · 20261113.064717](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.064717) | `cloud-comms-mail-20261113.064717` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.060501](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.060501) | `cloud-comms-mail-20261113.060501` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.051320](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.051320) | `cloud-comms-mail-20261113.051320` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.042733](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.042733) | `cloud-comms-mail-20261113.042733` | latest | 1 | 4 | 1 month ago |
+| [Cloud Mail · 20261113.035719](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.035719) | `cloud-comms-mail-20261113.035719` | latest | 1 | 4 | 1 month ago |
+| [Cloud Mail · 20261113.031508](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.031508) | `cloud-comms-mail-20261113.031508` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.024808](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.024808) | `cloud-comms-mail-20261113.024808` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.021100](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.021100) | `cloud-comms-mail-20261113.021100` | latest | 1 | 3 | 1 month ago |
+| [Cloud Mail · 20261113.014209](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261113.014209) | `cloud-comms-mail-20261113.014209` | latest | 1 | 2 | 1 month ago |
+| [Cloud Dialer · 20261113.175652](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.175652) | `cloud-comms-dialer-20261113.175652` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.173457](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.173457) | `cloud-comms-dialer-20261113.173457` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.163436](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.163436) | `cloud-comms-dialer-20261113.163436` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.155405](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.155405) | `cloud-comms-dialer-20261113.155405` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.121743](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.121743) | `cloud-comms-dialer-20261113.121743` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.105447](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.105447) | `cloud-comms-dialer-20261113.105447` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.102247](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.102247) | `cloud-comms-dialer-20261113.102247` | latest | 1 | 2 | 1 month ago |
+| [Cloud Dialer · 20261113.094722](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.094722) | `cloud-comms-dialer-20261113.094722` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.071149](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.071149) | `cloud-comms-dialer-20261113.071149` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.064658](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.064658) | `cloud-comms-dialer-20261113.064658` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.060351](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.060351) | `cloud-comms-dialer-20261113.060351` | latest | 1 | 4 | 1 month ago |
+| [Cloud Dialer · 20261113.051726](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.051726) | `cloud-comms-dialer-20261113.051726` | latest | 1 | 2 | 1 month ago |
+| [Cloud Dialer · 20261113.043639](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.043639) | `cloud-comms-dialer-20261113.043639` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.025929](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.025929) | `cloud-comms-dialer-20261113.025929` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.015748](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.015748) | `cloud-comms-dialer-20261113.015748` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261113.001422](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261113.001422) | `cloud-comms-dialer-20261113.001422` | latest | 1 | 3 | 1 month ago |
+| [Cloud Chat · 20261113.174938](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.174938) | `cloud-comms-chat-20261113.174938` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.172440](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.172440) | `cloud-comms-chat-20261113.172440` | latest | 1 | 3 | 1 month ago |
+| [Cloud Chat · 20261113.162148](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.162148) | `cloud-comms-chat-20261113.162148` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.155707](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.155707) | `cloud-comms-chat-20261113.155707` | latest | 1 | 3 | 1 month ago |
+| [Cloud Chat · 20261113.121832](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.121832) | `cloud-comms-chat-20261113.121832` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.105017](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.105017) | `cloud-comms-chat-20261113.105017` | latest | 1 | 6 | 1 month ago |
+| [Cloud Chat · 20261113.102651](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.102651) | `cloud-comms-chat-20261113.102651` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.095313](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.095313) | `cloud-comms-chat-20261113.095313` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.071246](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.071246) | `cloud-comms-chat-20261113.071246` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.064829](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.064829) | `cloud-comms-chat-20261113.064829` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.055651](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.055651) | `cloud-comms-chat-20261113.055651` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.051434](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.051434) | `cloud-comms-chat-20261113.051434` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.042534](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.042534) | `cloud-comms-chat-20261113.042534` | latest | 1 | 3 | 1 month ago |
+| [Cloud Chat · 20261113.025639](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.025639) | `cloud-comms-chat-20261113.025639` | latest | 1 | 3 | 1 month ago |
+| [Cloud Chat · 20261113.014209](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.014209) | `cloud-comms-chat-20261113.014209` | latest | 1 | 4 | 1 month ago |
+| [Cloud Chat · 20261113.001709](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261113.001709) | `cloud-comms-chat-20261113.001709` | latest | 1 | 3 | 1 month ago |
+| [Cloud Chat · 20261112.234554](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.234554) | `cloud-comms-chat-20261112.234554` | latest | 1 | 4 | 1 month ago |
 | [Cloud-Lib-Calc native engine lib-calc-native-20261112.145653](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261112.145653) | `lib-calc-native-20261112.145653` | latest | 2 | 2 | 1 month ago |
 | [Cloud-Lib-Calc native engine lib-calc-native-20261112.144504](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261112.144504) | `lib-calc-native-20261112.144504` | latest | 2 | 0 | 1 month ago |
-| [Cloud Matrix · 20261112.230439](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.230439) | `cloud-comms-matrix-20261112.230439` | latest | 1 | 3 | 29 days ago |
+| [Cloud Matrix · 20261112.230439](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.230439) | `cloud-comms-matrix-20261112.230439` | latest | 1 | 3 | 1 month ago |
 | [Cloud Matrix · 20261112.202805](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.202805) | `cloud-comms-matrix-20261112.202805` | latest | 1 | 3 | 1 month ago |
 | [Cloud Matrix · 20261112.200153](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.200153) | `cloud-comms-matrix-20261112.200153` | latest | 1 | 3 | 1 month ago |
 | [Cloud Matrix · 20261112.193404](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.193404) | `cloud-comms-matrix-20261112.193404` | latest | 1 | 3 | 1 month ago |
@@ -490,7 +490,7 @@
 | [Cloud Matrix · 20261112.093821](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.093821) | `cloud-comms-matrix-20261112.093821` | latest | 1 | 2 | 1 month ago |
 | [Cloud Matrix · 20261112.023428](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.023428) | `cloud-comms-matrix-20261112.023428` | latest | 1 | 7 | 1 month ago |
 | [Cloud Matrix · 20261112.011242](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261112.011242) | `cloud-comms-matrix-20261112.011242` | latest | 1 | 3 | 1 month ago |
-| [Cloud Mail · 20261112.224547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.224547) | `cloud-comms-mail-20261112.224547` | latest | 1 | 3 | 29 days ago |
+| [Cloud Mail · 20261112.224547](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.224547) | `cloud-comms-mail-20261112.224547` | latest | 1 | 3 | 1 month ago |
 | [Cloud Mail · 20261112.215151](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.215151) | `cloud-comms-mail-20261112.215151` | latest | 1 | 3 | 1 month ago |
 | [Cloud Mail · 20261112.213613](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.213613) | `cloud-comms-mail-20261112.213613` | latest | 1 | 3 | 1 month ago |
 | [Cloud Mail · 20261112.210543](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.210543) | `cloud-comms-mail-20261112.210543` | latest | 1 | 3 | 1 month ago |
@@ -513,8 +513,8 @@
 | [Cloud Mail · 20261112.085110](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.085110) | `cloud-comms-mail-20261112.085110` | latest | 1 | 2 | 1 month ago |
 | [Cloud Mail · 20261112.024031](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.024031) | `cloud-comms-mail-20261112.024031` | latest | 1 | 3 | 1 month ago |
 | [Cloud Mail · 20261112.011544](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261112.011544) | `cloud-comms-mail-20261112.011544` | latest | 1 | 3 | 1 month ago |
-| [Cloud Dialer · 20261112.235113](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.235113) | `cloud-comms-dialer-20261112.235113` | latest | 1 | 3 | 29 days ago |
-| [Cloud Dialer · 20261112.231109](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.231109) | `cloud-comms-dialer-20261112.231109` | latest | 1 | 3 | 29 days ago |
+| [Cloud Dialer · 20261112.235113](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.235113) | `cloud-comms-dialer-20261112.235113` | latest | 1 | 3 | 1 month ago |
+| [Cloud Dialer · 20261112.231109](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.231109) | `cloud-comms-dialer-20261112.231109` | latest | 1 | 3 | 1 month ago |
 | [Cloud Dialer · 20261112.203057](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.203057) | `cloud-comms-dialer-20261112.203057` | latest | 1 | 2 | 1 month ago |
 | [Cloud Dialer · 20261112.194006](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.194006) | `cloud-comms-dialer-20261112.194006` | latest | 1 | 3 | 1 month ago |
 | [Cloud Dialer · 20261112.191027](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.191027) | `cloud-comms-dialer-20261112.191027` | latest | 1 | 3 | 1 month ago |
@@ -531,7 +531,7 @@
 | [Cloud Dialer · 20261112.101852](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.101852) | `cloud-comms-dialer-20261112.101852` | latest | 1 | 1 | 1 month ago |
 | [Cloud Dialer · 20261112.095200](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.095200) | `cloud-comms-dialer-20261112.095200` | latest | 1 | 1 | 1 month ago |
 | [Cloud Dialer · 20261112.024906](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261112.024906) | `cloud-comms-dialer-20261112.024906` | latest | 1 | 1 | 1 month ago |
-| [Cloud Chat · 20261112.230006](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.230006) | `cloud-comms-chat-20261112.230006` | latest | 1 | 1 | 29 days ago |
+| [Cloud Chat · 20261112.230006](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.230006) | `cloud-comms-chat-20261112.230006` | latest | 1 | 1 | 1 month ago |
 | [Cloud Chat · 20261112.220556](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.220556) | `cloud-comms-chat-20261112.220556` | latest | 1 | 1 | 1 month ago |
 | [Cloud Chat · 20261112.203212](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.203212) | `cloud-comms-chat-20261112.203212` | latest | 1 | 1 | 1 month ago |
 | [Cloud Chat · 20261112.195153](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261112.195153) | `cloud-comms-chat-20261112.195153` | latest | 1 | 1 | 1 month ago |
@@ -1120,7 +1120,7 @@
 | [Cloud Dialer · 20261022.122256](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.122256) | `cloud-comms-dialer-20261022.122256` | latest | 1 | 5 | 1 month ago |
 | [Cloud Dialer · 20261022.113344](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.113344) | `cloud-comms-dialer-20261022.113344` | latest | 1 | 5 | 1 month ago |
 | [Cloud Dialer · 20261022.111036](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.111036) | `cloud-comms-dialer-20261022.111036` | latest | 1 | 5 | 1 month ago |
-| [Cloud Dialer · 20261022.102935](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.102935) | `cloud-comms-dialer-20261022.102935` | latest | 1 | 7 | 1 month ago |
+| [Cloud Dialer · 20261022.102935](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.102935) | `cloud-comms-dialer-20261022.102935` | latest | 1 | 8 | 1 month ago |
 | [Cloud Dialer · 20261022.094311](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.094311) | `cloud-comms-dialer-20261022.094311` | latest | 1 | 5 | 1 month ago |
 | [Cloud Dialer · 20261022.090616](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.090616) | `cloud-comms-dialer-20261022.090616` | latest | 1 | 3 | 1 month ago |
 | [Cloud Dialer · 20261022.084551](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261022.084551) | `cloud-comms-dialer-20261022.084551` | latest | 1 | 2 | 1 month ago |
@@ -1139,7 +1139,7 @@
 | [Cloud Chat · 20261022.111610](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261022.111610) | `cloud-comms-chat-20261022.111610` | latest | 1 | 6 | 1 month ago |
 | [Cloud Chat · 20261022.103826](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261022.103826) | `cloud-comms-chat-20261022.103826` | latest | 1 | 5 | 1 month ago |
 | [Cloud Chat · 20261022.094138](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261022.094138) | `cloud-comms-chat-20261022.094138` | latest | 1 | 7 | 1 month ago |
-| [Unison 2.53.8 static arm64 (r1)](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/unison-static-2.53.8-r1) | `unison-static-2.53.8-r1` | latest | 1 | 1,179 | 1 month ago |
+| [Unison 2.53.8 static arm64 (r1)](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/unison-static-2.53.8-r1) | `unison-static-2.53.8-r1` | latest | 1 | 1,181 | 1 month ago |
 | [Cloud Matrix · 20261021.173920](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261021.173920) | `cloud-comms-matrix-20261021.173920` | latest | 1 | 3 | 1 month ago |
 | [Cloud Matrix · 20261021.154535](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261021.154535) | `cloud-comms-matrix-20261021.154535` | latest | 1 | 5 | 1 month ago |
 | [Cloud Matrix · 20261021.114824](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261021.114824) | `cloud-comms-matrix-20261021.114824` | latest | 1 | 3 | 1 month ago |
@@ -1246,17 +1246,17 @@
 | [Cloud Chat · 20261015.214356](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261015.214356) | `cloud-comms-chat-20261015.214356` | latest | 1 | 4 | 1 month ago |
 | [Cloud Chat · 20261015.172019](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261015.172019) | `cloud-comms-chat-20261015.172019` | latest | 1 | 4 | 1 month ago |
 | [Cloud Chat · 20261015.120221](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261015.120221) | `cloud-comms-chat-20261015.120221` | latest | 1 | 3 | 1 month ago |
-| [Cloud Matrix · 20261014.200647](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261014.200647) | `cloud-comms-matrix-20261014.200647` | latest | 1 | 11 | 1 month ago |
-| [Cloud Mail · 20261014.203640](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.203640) | `cloud-comms-mail-20261014.203640` | latest | 1 | 3 | 1 month ago |
-| [Cloud Mail · 20261014.200700](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.200700) | `cloud-comms-mail-20261014.200700` | latest | 1 | 3 | 1 month ago |
-| [Cloud Mail · 20261014.112914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.112914) | `cloud-comms-mail-20261014.112914` | latest | 1 | 5 | 1 month ago |
-| [Cloud Mail · 20261014.100930](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.100930) | `cloud-comms-mail-20261014.100930` | latest | 1 | 5 | 1 month ago |
-| [Cloud Mail · 20261014.085343](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.085343) | `cloud-comms-mail-20261014.085343` | latest | 1 | 3 | 1 month ago |
-| [Cloud Mail · 20261014.081734](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.081734) | `cloud-comms-mail-20261014.081734` | latest | 1 | 3 | 1 month ago |
-| [Cloud Dialer · 20261014.111611](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261014.111611) | `cloud-comms-dialer-20261014.111611` | latest | 1 | 2 | 1 month ago |
-| [Cloud Chat · 20261014.200704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261014.200704) | `cloud-comms-chat-20261014.200704` | latest | 1 | 2 | 1 month ago |
-| [Cloud Chat · 20261014.111623](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261014.111623) | `cloud-comms-chat-20261014.111623` | latest | 1 | 5 | 1 month ago |
-| [Cloud Chat · 20261014.075908](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261014.075908) | `cloud-comms-chat-20261014.075908` | latest | 1 | 5 | 1 month ago |
+| [Cloud Matrix · 20261014.200647](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261014.200647) | `cloud-comms-matrix-20261014.200647` | latest | 1 | 11 | 2 months ago |
+| [Cloud Mail · 20261014.203640](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.203640) | `cloud-comms-mail-20261014.203640` | latest | 1 | 3 | 2 months ago |
+| [Cloud Mail · 20261014.200700](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.200700) | `cloud-comms-mail-20261014.200700` | latest | 1 | 3 | 2 months ago |
+| [Cloud Mail · 20261014.112914](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.112914) | `cloud-comms-mail-20261014.112914` | latest | 1 | 5 | 2 months ago |
+| [Cloud Mail · 20261014.100930](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.100930) | `cloud-comms-mail-20261014.100930` | latest | 1 | 5 | 2 months ago |
+| [Cloud Mail · 20261014.085343](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.085343) | `cloud-comms-mail-20261014.085343` | latest | 1 | 3 | 2 months ago |
+| [Cloud Mail · 20261014.081734](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261014.081734) | `cloud-comms-mail-20261014.081734` | latest | 1 | 3 | 2 months ago |
+| [Cloud Dialer · 20261014.111611](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261014.111611) | `cloud-comms-dialer-20261014.111611` | latest | 1 | 2 | 2 months ago |
+| [Cloud Chat · 20261014.200704](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261014.200704) | `cloud-comms-chat-20261014.200704` | latest | 1 | 2 | 2 months ago |
+| [Cloud Chat · 20261014.111623](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261014.111623) | `cloud-comms-chat-20261014.111623` | latest | 1 | 5 | 2 months ago |
+| [Cloud Chat · 20261014.075908](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261014.075908) | `cloud-comms-chat-20261014.075908` | latest | 1 | 5 | 2 months ago |
 | [Cloud Mail · 20261013.213848](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261013.213848) | `cloud-comms-mail-20261013.213848` | latest | 1 | 7 | 2 months ago |
 | [Cloud Mail · 20261013.191939](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261013.191939) | `cloud-comms-mail-20261013.191939` | latest | 1 | 3 | 2 months ago |
 | [Cloud Mail · 20261013.184640](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261013.184640) | `cloud-comms-mail-20261013.184640` | latest | 1 | 3 | 2 months ago |
@@ -1343,7 +1343,7 @@
 | [Cloud Chat · 20261003.102352](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261003.102352) | `cloud-comms-chat-20261003.102352` | latest | 1 | 6 | 2 months ago |
 | [nixdroid-bootstrap-7fc927a68576](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/nixdroid-bootstrap-7fc927a68576) | `nixdroid-bootstrap-7fc927a68576` | prerelease | 4 | 603 | 2 months ago |
 | [Cloud-Lib-Calc native engine lib-calc-native-20261002.110512](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261002.110512) | `lib-calc-native-20261002.110512` | latest | 2 | 0 | 2 months ago |
-| [Cloud-Lib-Calc native engine lib-calc-native-20261002.105615](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261002.105615) | `lib-calc-native-20261002.105615` | latest | 2 | 504 | 2 months ago |
+| [Cloud-Lib-Calc native engine lib-calc-native-20261002.105615](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261002.105615) | `lib-calc-native-20261002.105615` | latest | 2 | 506 | 2 months ago |
 | [Cloud Matrix · 20261002.170032](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261002.170032) | `cloud-comms-matrix-20261002.170032` | latest | 1 | 4 | 2 months ago |
 | [Cloud Matrix · 20261002.135841](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261002.135841) | `cloud-comms-matrix-20261002.135841` | latest | 1 | 4 | 2 months ago |
 | [Cloud Matrix · 20261002.081354](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261002.081354) | `cloud-comms-matrix-20261002.081354` | latest | 1 | 3 | 2 months ago |
@@ -1442,7 +1442,7 @@
 | [Cloud Dialer · 20260915.222207](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260915.222207) | `cloud-comms-dialer-20260915.222207` | latest | 1 | 6 | 2 months ago |
 | [Cloud Chat · 20260915.222229](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260915.222229) | `cloud-comms-chat-20260915.222229` | latest | 1 | 5 | 2 months ago |
 | [Cloud Chat · 20260915.215306](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260915.215306) | `cloud-comms-chat-20260915.215306` | latest | 1 | 3 | 2 months ago |
-| [Cloud Mail · 20260914.092206](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260914.092206) | `cloud-comms-mail-20260914.092206` | latest | 1 | 8 | 2 months ago |
+| [Cloud Mail · 20260914.092206](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260914.092206) | `cloud-comms-mail-20260914.092206` | latest | 1 | 8 | 3 months ago |
 | [Cloud Mail · 20260913.121712](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260913.121712) | `cloud-comms-mail-20260913.121712` | latest | 1 | 5 | 3 months ago |
 | [Cloud Matrix · 20260912.175150](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260912.175150) | `cloud-comms-matrix-20260912.175150` | latest | 1 | 4 | 3 months ago |
 | [Cloud Mail · 20260912.175155](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260912.175155) | `cloud-comms-mail-20260912.175155` | latest | 1 | 8 | 3 months ago |
@@ -1627,7 +1627,7 @@
 | [Cloud Dialer · 20260827.123949](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260827.123949) | `cloud-comms-dialer-20260827.123949` | latest | 1 | 1 | 3 months ago |
 | [Cloud Chat · 20260827.222026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260827.222026) | `cloud-comms-chat-20260827.222026` | latest | 1 | 0 | 3 months ago |
 | [Cloud Chat · 20260827.124026](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260827.124026) | `cloud-comms-chat-20260827.124026` | latest | 1 | 1 | 3 months ago |
-| [latest](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/latest) | `latest` | latest | 410 | 10,159 | 3 months ago |
+| [latest](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/latest) | `latest` | latest | 410 | 17,807 | 3 months ago |
 | [Cloud Matrix · 20260826.110920](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260826.110920) | `cloud-comms-matrix-20260826.110920` | latest | 1 | 0 | 3 months ago |
 | [Cloud Mail · 20260826.163031](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260826.163031) | `cloud-comms-mail-20260826.163031` | latest | 1 | 5 | 3 months ago |
 | [Cloud Mail · 20260826.161443](https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260826.161443) | `cloud-comms-mail-20260826.161443` | latest | 1 | 1 | 3 months ago |
@@ -1646,11 +1646,11 @@
 
 | Release | Tag | State | Assets | Downloads | Published |
 |:---|:---|:---|:---|:---|:---|
-| [cgc index: cgc-db-cloudy-u-containers_cgc](https://github.com/diegonmarcos/cloudy-u-containers_cgc/releases/tag/cgc-db-cloudy-u-containers_cgc) | `cgc-db-cloudy-u-containers_cgc` | latest | 3 | 1 | 16 days ago |
+| [cgc index: cgc-db-cloudy-u-containers_cgc](https://github.com/diegonmarcos/cloudy-u-containers_cgc/releases/tag/cgc-db-cloudy-u-containers_cgc) | `cgc-db-cloudy-u-containers_cgc` | latest | 3 | 1 | 17 days ago |
 
 ---
 
-### 📁 [cloudy-u-desktop](https://github.com/diegonmarcos/cloudy-u-desktop/releases) <sup>13 · 1,272 downloads</sup>
+### 📁 [cloudy-u-desktop](https://github.com/diegonmarcos/cloudy-u-desktop/releases) <sup>13 · 1,278 downloads</sup>
 
 | Release | Tag | State | Assets | Downloads | Published |
 |:---|:---|:---|:---|:---|:---|
@@ -1659,14 +1659,14 @@
 | [my-konsole rescue ISO (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/my-konsole-iso-latest) | `my-konsole-iso-latest` | latest | 3 | 0 | 3 months ago |
 | [httpd-web-server-json-md-eruda (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/httpd-web-server-json-md-eruda-latest) | `httpd-web-server-json-md-eruda-latest` | latest | 2 | 3 | 4 months ago |
 | [my-browser-rust-chromium (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/my-browser-rust-chromium-latest) | `my-browser-rust-chromium-latest` | latest | 1 | 0 | 4 months ago |
-| [my-ai (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/my-ai-latest) | `my-ai-latest` | latest | 9 | 24 | 4 months ago |
+| [my-ai (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/my-ai-latest) | `my-ai-latest` | latest | 9 | 24 | 5 months ago |
 | [HM incremental nix cache](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/hm-nixcache) | `hm-nixcache` | latest | 0 | 0 | 5 months ago |
 | [my-browser (qute)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/my-browser-latest) | `my-browser-latest` | latest | 2 | 1 | 5 months ago |
 | [my-konsole (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/my-konsole-latest) | `my-konsole-latest` | latest | 5 | 9 | 5 months ago |
 | [qute-standalone-latest](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/qute-standalone-latest) | `qute-standalone-latest` | latest | 1 | 0 | 5 months ago |
 | [Cloud Terminal (rolling)](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/cloud-terminal-latest) | `cloud-terminal-latest` | latest | 2 | 0 | 5 months ago |
 | [latest](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/latest) | `latest` | latest | 2 | 0 | 6 months ago |
-| [octocode 0.12.2 with HuggingFace](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/octocode-0.12.2-hf) | `octocode-0.12.2-hf` | latest | 1 | 1,218 | 8 months ago |
+| [octocode 0.12.2 with HuggingFace](https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/octocode-0.12.2-hf) | `octocode-0.12.2-hf` | latest | 1 | 1,224 | 8 months ago |
 
 ---
 
@@ -1693,4 +1693,4 @@
 
 ---
 
-<sub>Auto-generated from GitHub Releases API · <code>releases/src/fetch.ts</code> + <code>releases/src/generate-md.ts</code> · Dec 12, 2026</sub>
+<sub>Auto-generated from GitHub Releases API · <code>releases/src/fetch.ts</code> + <code>releases/src/generate-md.ts</code> · Dec 13, 2026</sub>

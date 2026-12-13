@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-12T22:28:40.023Z",
+  "fetched_at": "2026-12-13T21:55:09.289Z",
   "owner": "diegonmarcos",
   "total_releases": 1642,
   "total_assets": 2134,
-  "total_downloads": 31727,
+  "total_downloads": 39443,
   "repos": {
     "CG-galaxy-gaia": {
       "repo_url": "https://github.com/diegonmarcos/CG-galaxy-gaia",
@@ -143,7 +143,7 @@
             {
               "name": "cloud-comms-matrix.apk",
               "size": 111654159,
-              "download_count": 3,
+              "download_count": 5,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-matrix-20261212.195931/cloud-comms-matrix.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:16:39Z"
@@ -794,7 +794,7 @@
             {
               "name": "cloud-comms-chat.apk",
               "size": 196524291,
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-chat-20261212.182116/cloud-comms-chat.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T18:50:52Z"
@@ -4472,7 +4472,7 @@
             {
               "name": "firestack-arm64.aar",
               "size": 7187471,
-              "download_count": 894,
+              "download_count": 915,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/firestack-aar-20261124.220901/firestack-arm64.aar",
               "content_type": "application/octet-stream",
               "updated_at": "2026-11-24T22:11:57Z"
@@ -4480,7 +4480,7 @@
             {
               "name": "firestack-x86_64.aar",
               "size": 7796637,
-              "download_count": 1055,
+              "download_count": 1082,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/firestack-aar-20261124.220901/firestack-x86_64.aar",
               "content_type": "application/octet-stream",
               "updated_at": "2026-11-24T22:11:57Z"
@@ -4501,7 +4501,7 @@
             {
               "name": "gh_2.101.0_linux_amd64_16k.tar.gz",
               "size": 14949306,
-              "download_count": 199,
+              "download_count": 201,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/gh_2.101.0_linux_amd64_16k.tar.gz",
               "content_type": "application/x-gtar",
               "updated_at": "2026-11-24T21:43:19Z"
@@ -4509,7 +4509,7 @@
             {
               "name": "rclone-v1.75.1-linux-amd64-16k.zip",
               "size": 29141825,
-              "download_count": 196,
+              "download_count": 198,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/rclone-v1.75.1-linux-amd64-16k.zip",
               "content_type": "application/zip",
               "updated_at": "2026-11-24T21:43:19Z"
@@ -4517,7 +4517,7 @@
             {
               "name": "unison-2.53.8-linux-x86_64-musl-static-16k.tar.gz",
               "size": 1172624,
-              "download_count": 226,
+              "download_count": 228,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/unison-2.53.8-linux-x86_64-musl-static-16k.tar.gz",
               "content_type": "application/x-gtar",
               "updated_at": "2026-11-24T21:43:18Z"
@@ -23097,7 +23097,7 @@
             {
               "name": "cloud-comms-dialer.apk",
               "size": 6749244,
-              "download_count": 7,
+              "download_count": 8,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-dialer-20261022.102935/cloud-comms-dialer.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-10-22T10:33:02Z"
@@ -23496,7 +23496,7 @@
             {
               "name": "unison-2.53.8-linux-aarch64-musl-static.tar.gz",
               "size": 1302189,
-              "download_count": 1179,
+              "download_count": 1181,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/unison-static-2.53.8-r1/unison-2.53.8-linux-aarch64-musl-static.tar.gz",
               "content_type": "application/x-gtar",
               "updated_at": "2026-10-21T19:09:17Z"
@@ -27836,7 +27836,7 @@
             {
               "name": "libqalc-arm64-v8a.so",
               "size": 8019424,
-              "download_count": 252,
+              "download_count": 253,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/lib-calc-native-20261002.105615/libqalc-arm64-v8a.so",
               "content_type": "application/x-sharedlib",
               "updated_at": "2026-10-02T10:59:24Z"
@@ -27844,7 +27844,7 @@
             {
               "name": "libqalc-x86_64.so",
               "size": 8708384,
-              "download_count": 252,
+              "download_count": 253,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/lib-calc-native-20261002.105615/libqalc-x86_64.so",
               "content_type": "application/x-sharedlib",
               "updated_at": "2026-10-02T10:59:24Z"
@@ -33832,7 +33832,7 @@
             {
               "name": "C3-Morpheus-x86_64.apk",
               "size": 21625643,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:37:30Z"
@@ -33840,7 +33840,7 @@
             {
               "name": "C3-Morpheus-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:37:29Z"
@@ -33856,7 +33856,7 @@
             {
               "name": "C3-Morpheus.apk",
               "size": 21625643,
-              "download_count": 19,
+              "download_count": 125,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:31:36Z"
@@ -33864,7 +33864,7 @@
             {
               "name": "C3-Morpheus.apk.sha256",
               "size": 65,
-              "download_count": 15,
+              "download_count": 105,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:31:36Z"
@@ -33880,7 +33880,7 @@
             {
               "name": "C3-Watchdog-x86_64.apk",
               "size": 23899148,
-              "download_count": 13,
+              "download_count": 17,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:33:38Z"
@@ -33888,7 +33888,7 @@
             {
               "name": "C3-Watchdog-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 13,
+              "download_count": 17,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:33:37Z"
@@ -33904,7 +33904,7 @@
             {
               "name": "C3-Watchdog.apk",
               "size": 23899148,
-              "download_count": 14,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:44:19Z"
@@ -33912,7 +33912,7 @@
             {
               "name": "C3-Watchdog.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 100,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:44:18Z"
@@ -33928,7 +33928,7 @@
             {
               "name": "C3-WatchTower-x86_64.apk",
               "size": 20921048,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:43:13Z"
@@ -33936,7 +33936,7 @@
             {
               "name": "C3-WatchTower-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:43:12Z"
@@ -33952,7 +33952,7 @@
             {
               "name": "C3-WatchTower.apk",
               "size": 20921048,
-              "download_count": 14,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:40:29Z"
@@ -33960,7 +33960,7 @@
             {
               "name": "C3-WatchTower.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 101,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:28Z"
@@ -34040,7 +34040,7 @@
             {
               "name": "Capital-Stack-FinTerminal-x86_64.apk",
               "size": 26060763,
-              "download_count": 10,
+              "download_count": 16,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:43:53Z"
@@ -34048,7 +34048,7 @@
             {
               "name": "Capital-Stack-FinTerminal-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:43:52Z"
@@ -34056,7 +34056,7 @@
             {
               "name": "Capital-Stack-FinTerminal-x86_64.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:43:58Z"
@@ -34064,7 +34064,7 @@
             {
               "name": "Capital-Stack-FinTerminal.apk",
               "size": 26056670,
-              "download_count": 13,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:41:24Z"
@@ -34072,7 +34072,7 @@
             {
               "name": "Capital-Stack-FinTerminal.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:41:23Z"
@@ -34088,7 +34088,7 @@
             {
               "name": "CG-Omniverse-x86_64.apk",
               "size": 26713105,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:42:31Z"
@@ -34096,7 +34096,7 @@
             {
               "name": "CG-Omniverse-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:42:30Z"
@@ -34112,7 +34112,7 @@
             {
               "name": "CG-Omniverse.apk",
               "size": 26709012,
-              "download_count": 16,
+              "download_count": 123,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:35:46Z"
@@ -34120,7 +34120,7 @@
             {
               "name": "CG-Omniverse.apk.sha256",
               "size": 65,
-              "download_count": 13,
+              "download_count": 104,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:35:45Z"
@@ -34128,7 +34128,7 @@
             {
               "name": "CG-Omniverse.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:35:52Z"
@@ -34136,7 +34136,7 @@
             {
               "name": "Cloud-Account-x86_64.apk",
               "size": 35444601,
-              "download_count": 13,
+              "download_count": 18,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:35:50Z"
@@ -34144,7 +34144,7 @@
             {
               "name": "Cloud-Account-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 12,
+              "download_count": 16,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:35:49Z"
@@ -34152,7 +34152,7 @@
             {
               "name": "Cloud-Account-x86_64.apk.source",
               "size": 106,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:35:58Z"
@@ -34160,7 +34160,7 @@
             {
               "name": "Cloud-Account.apk",
               "size": 35444604,
-              "download_count": 18,
+              "download_count": 125,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:33:40Z"
@@ -34168,7 +34168,7 @@
             {
               "name": "Cloud-Account.apk.sha256",
               "size": 65,
-              "download_count": 15,
+              "download_count": 106,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:33:38Z"
@@ -34176,7 +34176,7 @@
             {
               "name": "Cloud-Account.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:33:47Z"
@@ -34184,7 +34184,7 @@
             {
               "name": "Cloud-Account.wasm.zip",
               "size": 4535735,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:08:31Z"
@@ -34256,7 +34256,7 @@
             {
               "name": "Cloud-Browser-x86_64.apk",
               "size": 48869260,
-              "download_count": 12,
+              "download_count": 17,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:41:12Z"
@@ -34264,7 +34264,7 @@
             {
               "name": "Cloud-Browser-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:41:10Z"
@@ -34272,7 +34272,7 @@
             {
               "name": "Cloud-Browser-x86_64.apk.source",
               "size": 106,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:41:18Z"
@@ -34280,7 +34280,7 @@
             {
               "name": "Cloud-Browser.apk",
               "size": 48230293,
-              "download_count": 14,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:47:28Z"
@@ -34288,7 +34288,7 @@
             {
               "name": "Cloud-Browser.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:47:27Z"
@@ -34296,7 +34296,7 @@
             {
               "name": "Cloud-Browser.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:47:34Z"
@@ -34304,7 +34304,7 @@
             {
               "name": "Cloud-Browser.wasm.zip",
               "size": 4536055,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:07:58Z"
@@ -34328,7 +34328,7 @@
             {
               "name": "Cloud-C3-WebServer-x86_64.apk",
               "size": 9601076,
-              "download_count": 0,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:36:53Z"
@@ -34336,7 +34336,7 @@
             {
               "name": "Cloud-C3-WebServer-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 0,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:36:53Z"
@@ -34352,7 +34352,7 @@
             {
               "name": "Cloud-C3-WebServer.apk",
               "size": 9343040,
-              "download_count": 8,
+              "download_count": 115,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:34:49Z"
@@ -34360,7 +34360,7 @@
             {
               "name": "Cloud-C3-WebServer.apk.sha256",
               "size": 65,
-              "download_count": 6,
+              "download_count": 97,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:34:49Z"
@@ -34368,26 +34368,26 @@
             {
               "name": "Cloud-C3-WebServer.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:34:56Z"
             },
             {
               "name": "Cloud-C3.apk",
-              "size": 27770294,
-              "download_count": 22,
+              "size": 29593095,
+              "download_count": 60,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T20:54:07Z"
+              "updated_at": "2026-12-13T08:59:48Z"
             },
             {
               "name": "Cloud-C3.apk.sha256",
               "size": 65,
-              "download_count": 19,
+              "download_count": 48,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T20:54:06Z"
+              "updated_at": "2026-12-13T08:59:47Z"
             },
             {
               "name": "Cloud-C3.apk.source",
@@ -34395,12 +34395,12 @@
               "download_count": 0,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T20:54:13Z"
+              "updated_at": "2026-12-13T08:59:54Z"
             },
             {
               "name": "Cloud-C3.wasm.zip",
               "size": 4513473,
-              "download_count": 120,
+              "download_count": 122,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-10-30T01:10:31Z"
@@ -34424,7 +34424,7 @@
             {
               "name": "Cloud-Calc-x86_64.apk",
               "size": 30218329,
-              "download_count": 3,
+              "download_count": 16,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:12:33Z"
@@ -34432,7 +34432,7 @@
             {
               "name": "Cloud-Calc-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 3,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:12:32Z"
@@ -34440,7 +34440,7 @@
             {
               "name": "Cloud-Calc-x86_64.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:12:42Z"
@@ -34448,7 +34448,7 @@
             {
               "name": "Cloud-Calc.apk",
               "size": 30201960,
-              "download_count": 8,
+              "download_count": 115,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:11:41Z"
@@ -34456,7 +34456,7 @@
             {
               "name": "Cloud-Calc.apk.sha256",
               "size": 65,
-              "download_count": 7,
+              "download_count": 98,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:11:40Z"
@@ -34472,7 +34472,7 @@
             {
               "name": "Cloud-Calc.wasm.zip",
               "size": 4475966,
-              "download_count": 120,
+              "download_count": 122,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-10-30T01:09:57Z"
@@ -34496,7 +34496,7 @@
             {
               "name": "Cloud-Camera.apk",
               "size": 160500449,
-              "download_count": 25,
+              "download_count": 136,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:40:34Z"
@@ -34504,7 +34504,7 @@
             {
               "name": "Cloud-Camera.apk.sha256",
               "size": 65,
-              "download_count": 22,
+              "download_count": 117,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:29Z"
@@ -34520,7 +34520,7 @@
             {
               "name": "Cloud-Camera.wasm.zip",
               "size": 4535405,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:16:17Z"
@@ -34544,7 +34544,7 @@
             {
               "name": "Cloud-Canvas-x86_64.apk",
               "size": 67934065,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:41:28Z"
@@ -34552,7 +34552,7 @@
             {
               "name": "Cloud-Canvas-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:41:25Z"
@@ -34568,7 +34568,7 @@
             {
               "name": "Cloud-Canvas.apk",
               "size": 67725211,
-              "download_count": 20,
+              "download_count": 127,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:30:07Z"
@@ -34576,7 +34576,7 @@
             {
               "name": "Cloud-Canvas.apk.sha256",
               "size": 65,
-              "download_count": 17,
+              "download_count": 108,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:30:05Z"
@@ -34592,7 +34592,7 @@
             {
               "name": "Cloud-Code.apk",
               "size": 47931364,
-              "download_count": 52,
+              "download_count": 162,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T18:41:33Z"
@@ -34600,7 +34600,7 @@
             {
               "name": "Cloud-Code.apk.sha256",
               "size": 65,
-              "download_count": 45,
+              "download_count": 139,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T18:41:31Z"
@@ -34608,7 +34608,7 @@
             {
               "name": "Cloud-Code.apk.source",
               "size": 106,
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T18:41:38Z"
@@ -34616,7 +34616,7 @@
             {
               "name": "Cloud-Code.wasm.zip",
               "size": 4315010,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:03:17Z"
@@ -34640,7 +34640,7 @@
             {
               "name": "cloud-comms-chat.apk",
               "size": 196524291,
-              "download_count": 19,
+              "download_count": 130,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:59:06Z"
@@ -34648,7 +34648,7 @@
             {
               "name": "cloud-comms-chat.apk.sha256",
               "size": 65,
-              "download_count": 17,
+              "download_count": 111,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:58:59Z"
@@ -34664,7 +34664,7 @@
             {
               "name": "cloud-comms-dialer.apk",
               "size": 7851741,
-              "download_count": 28,
+              "download_count": 138,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:38:13Z"
@@ -34672,7 +34672,7 @@
             {
               "name": "cloud-comms-dialer.apk.sha256",
               "size": 65,
-              "download_count": 24,
+              "download_count": 117,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:38:12Z"
@@ -34680,7 +34680,7 @@
             {
               "name": "cloud-comms-dialer.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:38:19Z"
@@ -34688,7 +34688,7 @@
             {
               "name": "cloud-comms-mail.apk",
               "size": 14881286,
-              "download_count": 21,
+              "download_count": 132,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:56:07Z"
@@ -34696,7 +34696,7 @@
             {
               "name": "cloud-comms-mail.apk.sha256",
               "size": 65,
-              "download_count": 19,
+              "download_count": 113,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:56:07Z"
@@ -34704,7 +34704,7 @@
             {
               "name": "cloud-comms-mail.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:56:14Z"
@@ -34728,7 +34728,7 @@
             {
               "name": "cloud-comms-matrix.apk",
               "size": 111654159,
-              "download_count": 10,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:16:46Z"
@@ -34736,7 +34736,7 @@
             {
               "name": "cloud-comms-matrix.apk.sha256",
               "size": 65,
-              "download_count": 8,
+              "download_count": 103,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:16:43Z"
@@ -34752,7 +34752,7 @@
             {
               "name": "Cloud-Contacts-x86_64.apk",
               "size": 24974772,
-              "download_count": 11,
+              "download_count": 16,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:46:38Z"
@@ -34760,7 +34760,7 @@
             {
               "name": "Cloud-Contacts-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:37Z"
@@ -34768,7 +34768,7 @@
             {
               "name": "Cloud-Contacts-x86_64.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:44Z"
@@ -34776,7 +34776,7 @@
             {
               "name": "Cloud-Contacts.apk",
               "size": 24974775,
-              "download_count": 14,
+              "download_count": 120,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:46:08Z"
@@ -34784,7 +34784,7 @@
             {
               "name": "Cloud-Contacts.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 101,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:07Z"
@@ -34800,7 +34800,7 @@
             {
               "name": "Cloud-Dialer.wasm.zip",
               "size": 4535128,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Dialer.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:13:22Z"
@@ -34824,7 +34824,7 @@
             {
               "name": "Cloud-Drive-x86_64.apk",
               "size": 46597430,
-              "download_count": 10,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:53:34Z"
@@ -34832,7 +34832,7 @@
             {
               "name": "Cloud-Drive-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 13,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:53:31Z"
@@ -34840,7 +34840,7 @@
             {
               "name": "Cloud-Drive-x86_64.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 2,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:53:41Z"
@@ -34848,7 +34848,7 @@
             {
               "name": "Cloud-Drive.apk",
               "size": 46888258,
-              "download_count": 12,
+              "download_count": 119,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:50:13Z"
@@ -34856,7 +34856,7 @@
             {
               "name": "Cloud-Drive.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:50:12Z"
@@ -34864,7 +34864,7 @@
             {
               "name": "Cloud-Drive.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:50:19Z"
@@ -34872,7 +34872,7 @@
             {
               "name": "Cloud-Drive.wasm.zip",
               "size": 4539202,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:07:52Z"
@@ -34896,7 +34896,7 @@
             {
               "name": "cloud-gallery-x86_64.apk",
               "size": 123966541,
-              "download_count": 2,
+              "download_count": 6,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:15:15Z"
@@ -34904,7 +34904,7 @@
             {
               "name": "cloud-gallery-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 2,
+              "download_count": 6,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:15:11Z"
@@ -34920,7 +34920,7 @@
             {
               "name": "cloud-gallery.apk",
               "size": 106218651,
-              "download_count": 8,
+              "download_count": 114,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:13:23Z"
@@ -34928,7 +34928,7 @@
             {
               "name": "cloud-gallery.apk.sha256",
               "size": 65,
-              "download_count": 6,
+              "download_count": 96,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:13:20Z"
@@ -34936,7 +34936,7 @@
             {
               "name": "cloud-gallery.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 2,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:13:30Z"
@@ -34944,7 +34944,7 @@
             {
               "name": "Cloud-Keyboard-Libs.apk",
               "size": 96534161,
-              "download_count": 18,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:11:06Z"
@@ -34952,7 +34952,7 @@
             {
               "name": "Cloud-Keyboard-Libs.apk.sha256",
               "size": 65,
-              "download_count": 12,
+              "download_count": 80,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:11:02Z"
@@ -34968,7 +34968,7 @@
             {
               "name": "Cloud-Keyboard.apk",
               "size": 111728679,
-              "download_count": 18,
+              "download_count": 129,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:59:00Z"
@@ -34976,7 +34976,7 @@
             {
               "name": "Cloud-Keyboard.apk.sha256",
               "size": 65,
-              "download_count": 17,
+              "download_count": 112,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:58:56Z"
@@ -34992,7 +34992,7 @@
             {
               "name": "Cloud-KG-Store-x86_64.apk",
               "size": 27635230,
-              "download_count": 14,
+              "download_count": 19,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:34:02Z"
@@ -35000,7 +35000,7 @@
             {
               "name": "Cloud-KG-Store-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 13,
+              "download_count": 17,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:34:01Z"
@@ -35008,7 +35008,7 @@
             {
               "name": "Cloud-KG-Store-x86_64.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:34:08Z"
@@ -35032,7 +35032,7 @@
             {
               "name": "Cloud-KG-Store.apk",
               "size": 27635233,
-              "download_count": 21,
+              "download_count": 128,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:25:58Z"
@@ -35040,7 +35040,7 @@
             {
               "name": "Cloud-KG-Store.apk.sha256",
               "size": 65,
-              "download_count": 18,
+              "download_count": 109,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:25:57Z"
@@ -35048,7 +35048,7 @@
             {
               "name": "Cloud-KG-Store.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:26:04Z"
@@ -35079,147 +35079,147 @@
             },
             {
               "name": "Cloud-Lib-Analytics-Sink.apk",
-              "size": 11631096,
-              "download_count": 102,
+              "size": 11647480,
+              "download_count": 41,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:51Z"
+              "updated_at": "2026-12-13T06:37:39Z"
             },
             {
               "name": "Cloud-Lib-Analytics-Sink.apk.sha256",
               "size": 65,
-              "download_count": 47,
+              "download_count": 27,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:57Z"
+              "updated_at": "2026-12-13T06:37:44Z"
             },
             {
               "name": "Cloud-Lib-Analytics-Sink.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:05Z"
+              "updated_at": "2026-12-13T06:37:52Z"
             },
             {
               "name": "Cloud-Lib-Cal.apk",
               "size": 11680248,
-              "download_count": 108,
+              "download_count": 41,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:51Z"
+              "updated_at": "2026-12-13T06:37:39Z"
             },
             {
               "name": "Cloud-Lib-Cal.apk.sha256",
               "size": 65,
-              "download_count": 47,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:57Z"
+              "updated_at": "2026-12-13T06:37:44Z"
             },
             {
               "name": "Cloud-Lib-Cal.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:10Z"
+              "updated_at": "2026-12-13T06:37:56Z"
             },
             {
               "name": "Cloud-Lib-Calc.apk",
-              "size": 28371585,
-              "download_count": 104,
+              "size": 28387969,
+              "download_count": 41,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:52Z"
+              "updated_at": "2026-12-13T06:37:40Z"
             },
             {
               "name": "Cloud-Lib-Calc.apk.sha256",
               "size": 65,
-              "download_count": 44,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:57Z"
+              "updated_at": "2026-12-13T06:37:45Z"
             },
             {
               "name": "Cloud-Lib-Calc.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:15Z"
+              "updated_at": "2026-12-13T06:38:01Z"
             },
             {
               "name": "Cloud-Lib-Decisions-Engine.apk",
               "size": 11778729,
-              "download_count": 109,
+              "download_count": 43,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:51Z"
+              "updated_at": "2026-12-13T06:37:39Z"
             },
             {
               "name": "Cloud-Lib-Decisions-Engine.apk.sha256",
               "size": 65,
-              "download_count": 48,
+              "download_count": 30,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:58Z"
+              "updated_at": "2026-12-13T06:37:45Z"
             },
             {
               "name": "Cloud-Lib-Decisions-Engine.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:20Z"
+              "updated_at": "2026-12-13T06:38:05Z"
             },
             {
               "name": "Cloud-Lib-Feed.apk",
               "size": 11631096,
-              "download_count": 108,
+              "download_count": 43,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:51Z"
+              "updated_at": "2026-12-13T06:37:39Z"
             },
             {
               "name": "Cloud-Lib-Feed.apk.sha256",
               "size": 65,
-              "download_count": 47,
+              "download_count": 30,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:58Z"
+              "updated_at": "2026-12-13T06:37:45Z"
             },
             {
               "name": "Cloud-Lib-Feed.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:25Z"
+              "updated_at": "2026-12-13T06:38:10Z"
             },
             {
               "name": "Cloud-Lib-Fleetconfig.apk",
-              "size": 11614653,
-              "download_count": 126,
+              "size": 11631037,
+              "download_count": 40,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:52Z"
+              "updated_at": "2026-12-13T06:37:40Z"
             },
             {
               "name": "Cloud-Lib-Fleetconfig.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:58Z"
+              "updated_at": "2026-12-13T06:37:45Z"
             },
             {
               "name": "Cloud-Lib-Fleetconfig.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:30Z"
+              "updated_at": "2026-12-13T06:38:14Z"
             },
             {
               "name": "Cloud-Lib-Fleetconfigs-Logcat.apk",
@@ -35271,27 +35271,27 @@
             },
             {
               "name": "Cloud-Lib-Gh.apk",
-              "size": 43162296,
-              "download_count": 108,
+              "size": 43166392,
+              "download_count": 43,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:54Z"
+              "updated_at": "2026-12-13T06:37:42Z"
             },
             {
               "name": "Cloud-Lib-Gh.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 30,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:58Z"
+              "updated_at": "2026-12-13T06:37:46Z"
             },
             {
               "name": "Cloud-Lib-Gh.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:34Z"
+              "updated_at": "2026-12-13T06:38:19Z"
             },
             {
               "name": "Cloud-Lib-Git-Sync-Engine.apk",
@@ -35344,122 +35344,122 @@
             {
               "name": "Cloud-Lib-Ml-L-Image-Mlkit.apk",
               "size": 121151233,
-              "download_count": 108,
+              "download_count": 41,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:57Z"
+              "updated_at": "2026-12-13T06:37:44Z"
             },
             {
               "name": "Cloud-Lib-Ml-L-Image-Mlkit.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:59Z"
+              "updated_at": "2026-12-13T06:37:46Z"
             },
             {
               "name": "Cloud-Lib-Ml-L-Image-Mlkit.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:39Z"
+              "updated_at": "2026-12-13T06:38:24Z"
             },
             {
               "name": "Cloud-Lib-Ml-L-Sound-Yamnet.apk",
-              "size": 26258209,
-              "download_count": 108,
+              "size": 26274593,
+              "download_count": 42,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:54Z"
+              "updated_at": "2026-12-13T06:37:41Z"
             },
             {
               "name": "Cloud-Lib-Ml-L-Sound-Yamnet.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 29,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:59Z"
+              "updated_at": "2026-12-13T06:37:46Z"
             },
             {
               "name": "Cloud-Lib-Ml-L-Sound-Yamnet.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:44Z"
+              "updated_at": "2026-12-13T06:38:28Z"
             },
             {
               "name": "Cloud-Lib-Mounts-Engine.apk",
-              "size": 23322624,
-              "download_count": 108,
+              "size": 23339008,
+              "download_count": 41,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:54Z"
+              "updated_at": "2026-12-13T06:37:41Z"
             },
             {
               "name": "Cloud-Lib-Mounts-Engine.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:59Z"
+              "updated_at": "2026-12-13T06:37:46Z"
             },
             {
               "name": "Cloud-Lib-Mounts-Engine.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:49Z"
+              "updated_at": "2026-12-13T06:38:33Z"
             },
             {
               "name": "Cloud-Lib-Net-Wg.apk",
               "size": 48548790,
-              "download_count": 108,
+              "download_count": 41,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:56Z"
+              "updated_at": "2026-12-13T06:37:43Z"
             },
             {
               "name": "Cloud-Lib-Net-Wg.apk.sha256",
               "size": 65,
-              "download_count": 45,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:23:59Z"
+              "updated_at": "2026-12-13T06:37:46Z"
             },
             {
               "name": "Cloud-Lib-Net-Wg.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:53Z"
+              "updated_at": "2026-12-13T06:38:37Z"
             },
             {
               "name": "Cloud-Lib-News.apk",
-              "size": 11713016,
-              "download_count": 108,
+              "size": 11729400,
+              "download_count": 42,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:56Z"
+              "updated_at": "2026-12-13T06:37:43Z"
             },
             {
               "name": "Cloud-Lib-News.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 28,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:00Z"
+              "updated_at": "2026-12-13T06:37:47Z"
             },
             {
               "name": "Cloud-Lib-News.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:58Z"
+              "updated_at": "2026-12-13T06:38:42Z"
             },
             {
               "name": "Cloud-Lib-Ocr.apk",
@@ -35487,56 +35487,56 @@
             },
             {
               "name": "Cloud-Lib-Ops-Engine.apk",
-              "size": 12111573,
-              "download_count": 108,
+              "size": 12209877,
+              "download_count": 42,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:23:56Z"
+              "updated_at": "2026-12-13T06:37:43Z"
             },
             {
               "name": "Cloud-Lib-Ops-Engine.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 29,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:00Z"
+              "updated_at": "2026-12-13T06:37:47Z"
             },
             {
               "name": "Cloud-Lib-Ops-Engine.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:25:03Z"
+              "updated_at": "2026-12-13T06:38:46Z"
             },
             {
               "name": "Cloud-Lib-Rclone-Engine.apk",
-              "size": 86921264,
-              "download_count": 108,
+              "size": 86929456,
+              "download_count": 42,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T04:24:00Z"
+              "updated_at": "2026-12-13T06:37:45Z"
             },
             {
               "name": "Cloud-Lib-Rclone-Engine.apk.sha256",
               "size": 65,
-              "download_count": 46,
+              "download_count": 29,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:24:00Z"
+              "updated_at": "2026-12-13T06:37:47Z"
             },
             {
               "name": "Cloud-Lib-Rclone-Engine.apk.source",
               "size": 106,
-              "download_count": 25,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T04:25:08Z"
+              "updated_at": "2026-12-13T06:38:51Z"
             },
             {
               "name": "Cloud-Lib-Rootfs-Nixdroid-x86_64.apk",
               "size": 682816213,
-              "download_count": 326,
+              "download_count": 328,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-03T02:37:00Z"
@@ -35544,7 +35544,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Nixdroid-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 93,
+              "download_count": 95,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-03T02:36:44Z"
@@ -35560,7 +35560,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Nixdroid.apk",
               "size": 666317525,
-              "download_count": 726,
+              "download_count": 809,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-03T02:38:10Z"
@@ -35568,7 +35568,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Nixdroid.apk.sha256",
               "size": 65,
-              "download_count": 470,
+              "download_count": 537,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-03T02:37:49Z"
@@ -35584,7 +35584,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Termux-x86_64.apk",
               "size": 489366230,
-              "download_count": 402,
+              "download_count": 404,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-02T19:33:21Z"
@@ -35592,7 +35592,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Termux-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 108,
+              "download_count": 110,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-02T19:32:51Z"
@@ -35608,7 +35608,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Termux.apk",
               "size": 478331606,
-              "download_count": 778,
+              "download_count": 861,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-02T19:32:31Z"
@@ -35616,7 +35616,7 @@
             {
               "name": "Cloud-Lib-Rootfs-Termux.apk.sha256",
               "size": 65,
-              "download_count": 470,
+              "download_count": 537,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-02T19:32:06Z"
@@ -35656,7 +35656,7 @@
             {
               "name": "Cloud-Me-x86_64.apk",
               "size": 61175198,
-              "download_count": 11,
+              "download_count": 17,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:46:33Z"
@@ -35664,7 +35664,7 @@
             {
               "name": "Cloud-Me-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 13,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:30Z"
@@ -35680,7 +35680,7 @@
             {
               "name": "Cloud-Me.apk",
               "size": 61171105,
-              "download_count": 14,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:43:37Z"
@@ -35688,7 +35688,7 @@
             {
               "name": "Cloud-Me.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:43:35Z"
@@ -35704,7 +35704,7 @@
             {
               "name": "Cloud-Me.wasm.zip",
               "size": 4509055,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:21:29Z"
@@ -35728,7 +35728,7 @@
             {
               "name": "cloud-media-center-x86_64.apk",
               "size": 4835019,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:41:44Z"
@@ -35736,7 +35736,7 @@
             {
               "name": "cloud-media-center-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:41:44Z"
@@ -35752,7 +35752,7 @@
             {
               "name": "cloud-media-center.apk",
               "size": 4777681,
-              "download_count": 16,
+              "download_count": 122,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:37:57Z"
@@ -35760,7 +35760,7 @@
             {
               "name": "cloud-media-center.apk.sha256",
               "size": 65,
-              "download_count": 13,
+              "download_count": 103,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:37:57Z"
@@ -35776,7 +35776,7 @@
             {
               "name": "Cloud-MyTerminal.apk",
               "size": 27815623,
-              "download_count": 26,
+              "download_count": 135,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:40:29Z"
@@ -35784,7 +35784,7 @@
             {
               "name": "Cloud-MyTerminal.apk.sha256",
               "size": 65,
-              "download_count": 22,
+              "download_count": 116,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:27Z"
@@ -35792,7 +35792,7 @@
             {
               "name": "Cloud-MyTerminal.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:47:58Z"
@@ -35808,7 +35808,7 @@
             {
               "name": "Cloud-Myterminal.wasm.zip",
               "size": 4314195,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Myterminal.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:17:23Z"
@@ -35832,7 +35832,7 @@
             {
               "name": "Cloud-Nav-x86_64.apk",
               "size": 49639655,
-              "download_count": 10,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:46:06Z"
@@ -35840,7 +35840,7 @@
             {
               "name": "Cloud-Nav-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 13,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:04Z"
@@ -35848,7 +35848,7 @@
             {
               "name": "Cloud-Nav-x86_64.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:12Z"
@@ -35856,7 +35856,7 @@
             {
               "name": "Cloud-Nav.apk",
               "size": 49385709,
-              "download_count": 14,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:46:34Z"
@@ -35864,7 +35864,7 @@
             {
               "name": "Cloud-Nav.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:32Z"
@@ -35880,7 +35880,7 @@
             {
               "name": "Cloud-Nav.wasm.zip",
               "size": 4534846,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:09:42Z"
@@ -35904,7 +35904,7 @@
             {
               "name": "Cloud-News-x86_64.apk",
               "size": 25085767,
-              "download_count": 11,
+              "download_count": 16,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:31:59Z"
@@ -35912,7 +35912,7 @@
             {
               "name": "Cloud-News-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:31:58Z"
@@ -35920,7 +35920,7 @@
             {
               "name": "Cloud-News-x86_64.apk.source",
               "size": 106,
-              "download_count": 3,
+              "download_count": 5,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:32:04Z"
@@ -35936,7 +35936,7 @@
             {
               "name": "Cloud-News.apk",
               "size": 25085770,
-              "download_count": 20,
+              "download_count": 127,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:29:06Z"
@@ -35944,7 +35944,7 @@
             {
               "name": "Cloud-News.apk.sha256",
               "size": 65,
-              "download_count": 17,
+              "download_count": 108,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:29:05Z"
@@ -35960,7 +35960,7 @@
             {
               "name": "Cloud-News.wasm.zip",
               "size": 4313879,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:00:52Z"
@@ -36000,7 +36000,7 @@
             {
               "name": "cloud-nixdroid-x86_64.apk",
               "size": 7397284,
-              "download_count": 1,
+              "download_count": 5,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:19:37Z"
@@ -36008,7 +36008,7 @@
             {
               "name": "cloud-nixdroid-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 1,
+              "download_count": 5,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:19:36Z"
@@ -36024,7 +36024,7 @@
             {
               "name": "cloud-nixdroid.apk",
               "size": 7364522,
-              "download_count": 8,
+              "download_count": 115,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:22:40Z"
@@ -36032,7 +36032,7 @@
             {
               "name": "cloud-nixdroid.apk.sha256",
               "size": 65,
-              "download_count": 6,
+              "download_count": 97,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:22:39Z"
@@ -36040,7 +36040,7 @@
             {
               "name": "cloud-nixdroid.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:22:46Z"
@@ -36048,7 +36048,7 @@
             {
               "name": "Cloud-Notes.apk",
               "size": 142060866,
-              "download_count": 7,
+              "download_count": 120,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:29:31Z"
@@ -36056,7 +36056,7 @@
             {
               "name": "Cloud-Notes.apk.sha256",
               "size": 65,
-              "download_count": 5,
+              "download_count": 101,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:29:26Z"
@@ -36072,7 +36072,7 @@
             {
               "name": "Cloud-Notes.wasm.zip",
               "size": 4535689,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:05:23Z"
@@ -36096,7 +36096,7 @@
             {
               "name": "Cloud-Office.apk",
               "size": 264575052,
-              "download_count": 36,
+              "download_count": 156,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:18:22Z"
@@ -36104,7 +36104,7 @@
             {
               "name": "Cloud-Office.apk.sha256",
               "size": 65,
-              "download_count": 30,
+              "download_count": 126,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:18:26Z"
@@ -36120,7 +36120,7 @@
             {
               "name": "Cloud-Office.wasm.zip",
               "size": 4314310,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:02:04Z"
@@ -36144,7 +36144,7 @@
             {
               "name": "Cloud-Search-x86_64.apk",
               "size": 24202915,
-              "download_count": 10,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:40:15Z"
@@ -36152,7 +36152,7 @@
             {
               "name": "Cloud-Search-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 13,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:14Z"
@@ -36160,7 +36160,7 @@
             {
               "name": "Cloud-Search-x86_64.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:21Z"
@@ -36176,7 +36176,7 @@
             {
               "name": "Cloud-Search.apk",
               "size": 24202918,
-              "download_count": 11,
+              "download_count": 119,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:50:14Z"
@@ -36184,7 +36184,7 @@
             {
               "name": "Cloud-Search.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:50:13Z"
@@ -36200,7 +36200,7 @@
             {
               "name": "Cloud-Search.wasm.zip",
               "size": 4496494,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:13:01Z"
@@ -36256,7 +36256,7 @@
             {
               "name": "Cloud-Shopping-x86_64.apk",
               "size": 23093590,
-              "download_count": 9,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:46:25Z"
@@ -36264,7 +36264,7 @@
             {
               "name": "Cloud-Shopping-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 13,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:24Z"
@@ -36272,7 +36272,7 @@
             {
               "name": "Cloud-Shopping-x86_64.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:46:32Z"
@@ -36280,7 +36280,7 @@
             {
               "name": "Cloud-Shopping.apk",
               "size": 23093593,
-              "download_count": 13,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:44:39Z"
@@ -36288,7 +36288,7 @@
             {
               "name": "Cloud-Shopping.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:44:38Z"
@@ -36304,7 +36304,7 @@
             {
               "name": "Cloud-Store-x86_64.apk",
               "size": 43469825,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:00:39Z"
@@ -36320,7 +36320,7 @@
             {
               "name": "Cloud-Store-x86_64.apk.source",
               "size": 106,
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:00:45Z"
@@ -36328,7 +36328,7 @@
             {
               "name": "Cloud-Store.apk",
               "size": 42994695,
-              "download_count": 4,
+              "download_count": 40,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:01:53Z"
@@ -36336,7 +36336,7 @@
             {
               "name": "Cloud-Store.apk.sha256",
               "size": 65,
-              "download_count": 2,
+              "download_count": 22,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:01:51Z"
@@ -36352,7 +36352,7 @@
             {
               "name": "Cloud-Store.wasm.zip",
               "size": 4556975,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:18:24Z"
@@ -36375,11 +36375,11 @@
             },
             {
               "name": "Cloud-SuperApp-x86_64.apk",
-              "size": 52562773,
+              "size": 52685653,
               "download_count": 0,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T22:01:34Z"
+              "updated_at": "2026-12-13T13:33:00Z"
             },
             {
               "name": "Cloud-SuperApp-x86_64.apk.sha256",
@@ -36387,7 +36387,7 @@
               "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T22:01:32Z"
+              "updated_at": "2026-12-13T13:32:58Z"
             },
             {
               "name": "Cloud-SuperApp-x86_64.apk.source",
@@ -36395,23 +36395,23 @@
               "download_count": 0,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T22:01:41Z"
+              "updated_at": "2026-12-13T13:33:09Z"
             },
             {
               "name": "Cloud-SuperApp.apk",
-              "size": 50965342,
-              "download_count": 2,
+              "size": 51084126,
+              "download_count": 30,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk",
               "content_type": "application/vnd.android.package-archive",
-              "updated_at": "2026-12-12T22:02:45Z"
+              "updated_at": "2026-12-13T13:31:18Z"
             },
             {
               "name": "Cloud-SuperApp.apk.sha256",
               "size": 65,
-              "download_count": 3,
+              "download_count": 31,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk.sha256",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T22:02:43Z"
+              "updated_at": "2026-12-13T13:31:17Z"
             },
             {
               "name": "Cloud-SuperApp.apk.source",
@@ -36419,12 +36419,12 @@
               "download_count": 0,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk.source",
               "content_type": "application/octet-stream",
-              "updated_at": "2026-12-12T22:02:53Z"
+              "updated_at": "2026-12-13T13:31:26Z"
             },
             {
               "name": "Cloud-SuperIntel-x86_64.apk",
               "size": 25770422,
-              "download_count": 0,
+              "download_count": 5,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:54:49Z"
@@ -36432,7 +36432,7 @@
             {
               "name": "Cloud-SuperIntel-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 0,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:54:48Z"
@@ -36440,7 +36440,7 @@
             {
               "name": "Cloud-SuperIntel-x86_64.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 2,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:54:54Z"
@@ -36456,7 +36456,7 @@
             {
               "name": "Cloud-SuperIntel.apk",
               "size": 25770425,
-              "download_count": 3,
+              "download_count": 110,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:56:16Z"
@@ -36464,7 +36464,7 @@
             {
               "name": "Cloud-SuperIntel.apk.sha256",
               "size": 65,
-              "download_count": 3,
+              "download_count": 94,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:56:15Z"
@@ -36480,7 +36480,7 @@
             {
               "name": "Cloud-Tasks-x86_64.apk",
               "size": 28462821,
-              "download_count": 9,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:52:28Z"
@@ -36488,7 +36488,7 @@
             {
               "name": "Cloud-Tasks-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 8,
+              "download_count": 12,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:52:27Z"
@@ -36496,7 +36496,7 @@
             {
               "name": "Cloud-Tasks-x86_64.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:52:33Z"
@@ -36504,7 +36504,7 @@
             {
               "name": "Cloud-Tasks.apk",
               "size": 28462824,
-              "download_count": 10,
+              "download_count": 118,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:57:46Z"
@@ -36512,7 +36512,7 @@
             {
               "name": "Cloud-Tasks.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 101,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:57:45Z"
@@ -36528,7 +36528,7 @@
             {
               "name": "cloud-terminal-x86_64.apk",
               "size": 37446069,
-              "download_count": 2,
+              "download_count": 6,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:17:21Z"
@@ -36536,7 +36536,7 @@
             {
               "name": "cloud-terminal-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 2,
+              "download_count": 6,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:17:20Z"
@@ -36552,7 +36552,7 @@
             {
               "name": "cloud-terminal.apk",
               "size": 37204426,
-              "download_count": 7,
+              "download_count": 115,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:17:08Z"
@@ -36560,7 +36560,7 @@
             {
               "name": "cloud-terminal.apk.sha256",
               "size": 65,
-              "download_count": 6,
+              "download_count": 98,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:17:07Z"
@@ -36568,7 +36568,7 @@
             {
               "name": "cloud-terminal.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:17:14Z"
@@ -36576,7 +36576,7 @@
             {
               "name": "Cloud-Tools-Small-LLMs-x86_64.apk",
               "size": 24208484,
-              "download_count": 11,
+              "download_count": 16,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:40:45Z"
@@ -36584,7 +36584,7 @@
             {
               "name": "Cloud-Tools-Small-LLMs-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 9,
+              "download_count": 13,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:44Z"
@@ -36592,7 +36592,7 @@
             {
               "name": "Cloud-Tools-Small-LLMs-x86_64.apk.source",
               "size": 106,
-              "download_count": 2,
+              "download_count": 4,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:51Z"
@@ -36600,7 +36600,7 @@
             {
               "name": "Cloud-Tools-Small-LLMs.apk",
               "size": 24208487,
-              "download_count": 18,
+              "download_count": 126,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:30:49Z"
@@ -36608,7 +36608,7 @@
             {
               "name": "Cloud-Tools-Small-LLMs.apk.sha256",
               "size": 65,
-              "download_count": 15,
+              "download_count": 107,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:30:48Z"
@@ -36624,7 +36624,7 @@
             {
               "name": "Cloud-Tools-Small-LLMs.wasm.zip",
               "size": 4535814,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:20:40Z"
@@ -36664,7 +36664,7 @@
             {
               "name": "Cloud-Unix-Termux-Boot.apk",
               "size": 578894,
-              "download_count": 708,
+              "download_count": 792,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-05T00:53:23Z"
@@ -36672,7 +36672,7 @@
             {
               "name": "Cloud-Unix-Termux-Boot.apk.sha256",
               "size": 65,
-              "download_count": 490,
+              "download_count": 558,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-05T00:53:27Z"
@@ -36688,7 +36688,7 @@
             {
               "name": "Cloud-Vault-x86_64.apk",
               "size": 115162124,
-              "download_count": 4,
+              "download_count": 8,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:06:52Z"
@@ -36696,7 +36696,7 @@
             {
               "name": "Cloud-Vault-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 4,
+              "download_count": 8,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:06:43Z"
@@ -36712,7 +36712,7 @@
             {
               "name": "Cloud-Vault.apk",
               "size": 115162124,
-              "download_count": 8,
+              "download_count": 116,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T21:06:39Z"
@@ -36720,7 +36720,7 @@
             {
               "name": "Cloud-Vault.apk.sha256",
               "size": 65,
-              "download_count": 7,
+              "download_count": 99,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T21:06:36Z"
@@ -36736,7 +36736,7 @@
             {
               "name": "Cloud-Vault.wasm.zip",
               "size": 4517961,
-              "download_count": 9,
+              "download_count": 11,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-05T00:56:15Z"
@@ -36768,7 +36768,7 @@
             {
               "name": "Cloud-Wallet-x86_64.apk",
               "size": 25083350,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:37:26Z"
@@ -36776,7 +36776,7 @@
             {
               "name": "Cloud-Wallet-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:37:25Z"
@@ -36792,7 +36792,7 @@
             {
               "name": "Cloud-Wallet.apk",
               "size": 25083353,
-              "download_count": 17,
+              "download_count": 125,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:32:15Z"
@@ -36800,7 +36800,7 @@
             {
               "name": "Cloud-Wallet.apk.sha256",
               "size": 65,
-              "download_count": 14,
+              "download_count": 106,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:32:14Z"
@@ -36816,7 +36816,7 @@
             {
               "name": "Cloud-Wallet.wasm.zip",
               "size": 4535084,
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.wasm.zip",
               "content_type": "application/zip",
               "updated_at": "2026-12-12T17:03:35Z"
@@ -36840,7 +36840,7 @@
             {
               "name": "Cloud-Wiki-x86_64.apk",
               "size": 27479439,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:33:40Z"
@@ -36848,7 +36848,7 @@
             {
               "name": "Cloud-Wiki-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:33:39Z"
@@ -36864,7 +36864,7 @@
             {
               "name": "Cloud-Wiki.apk",
               "size": 27479442,
-              "download_count": 19,
+              "download_count": 127,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:28:33Z"
@@ -36872,7 +36872,7 @@
             {
               "name": "Cloud-Wiki.apk.sha256",
               "size": 65,
-              "download_count": 16,
+              "download_count": 108,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:28:32Z"
@@ -36960,7 +36960,7 @@
             {
               "name": "Hardtech-BioMed-x86_64.apk",
               "size": 23824512,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:34:20Z"
@@ -36968,7 +36968,7 @@
             {
               "name": "Hardtech-BioMed-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 15,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:34:19Z"
@@ -36984,7 +36984,7 @@
             {
               "name": "Hardtech-BioMed.apk",
               "size": 23824515,
-              "download_count": 13,
+              "download_count": 121,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:42:17Z"
@@ -36992,7 +36992,7 @@
             {
               "name": "Hardtech-BioMed.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 102,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:42:16Z"
@@ -37000,7 +37000,7 @@
             {
               "name": "Hardtech-BioMed.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:42:23Z"
@@ -37008,7 +37008,7 @@
             {
               "name": "Hardtech-CAD-x86_64.apk",
               "size": 36315525,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:37:44Z"
@@ -37016,7 +37016,7 @@
             {
               "name": "Hardtech-CAD-x86_64.apk.sha256",
               "size": 65,
-              "download_count": 10,
+              "download_count": 14,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:37:43Z"
@@ -37032,7 +37032,7 @@
             {
               "name": "Hardtech-CAD.apk",
               "size": 36315528,
-              "download_count": 14,
+              "download_count": 122,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk",
               "content_type": "application/vnd.android.package-archive",
               "updated_at": "2026-12-12T20:40:34Z"
@@ -37040,7 +37040,7 @@
             {
               "name": "Hardtech-CAD.apk.sha256",
               "size": 65,
-              "download_count": 11,
+              "download_count": 103,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk.sha256",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:32Z"
@@ -37048,7 +37048,7 @@
             {
               "name": "Hardtech-CAD.apk.source",
               "size": 106,
-              "download_count": 0,
+              "download_count": 1,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk.source",
               "content_type": "application/octet-stream",
               "updated_at": "2026-12-12T20:40:39Z"
@@ -37814,7 +37814,7 @@
             {
               "name": "octocode-0.12.2-huggingface-x86_64-linux-nixos.tar.gz",
               "size": 27050620,
-              "download_count": 1218,
+              "download_count": 1224,
               "browser_download_url": "https://github.com/diegonmarcos/cloudy-u-desktop/releases/download/octocode-0.12.2-hf/octocode-0.12.2-huggingface-x86_64-linux-nixos.tar.gz",
               "content_type": "application/x-gtar",
               "updated_at": "2026-03-24T12:47:34Z"
