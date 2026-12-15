@@ -7,7 +7,7 @@
   <a href="ghcr-byrepocodespc.md"><img src="https://img.shields.io/badge/%F0%9F%92%BB%20By%20Codespace-30363d?style=for-the-badge" alt="By Codespace" height="28"></a>
 </p>
 
-<p align="center"><sub><b>644</b> packages · <b>161.00 GB</b> total</sub></p>
+<p align="center"><sub><b>650</b> packages · <b>161.29 GB</b> total</sub></p>
 
 # 🏗️ Packages — By Architecture
 
@@ -15,13 +15,13 @@
 
 | Architecture | Packages | Total Size |
 |:---|:---|:---|
-| `linux/amd64` | 181 | 113.35 GB |
-| `linux/arm64` | 325 | 50.44 GB |
+| `linux/amd64` | 182 | 114.52 GB |
+| `linux/arm64` | 331 | 50.61 GB |
 | *unknown* | 147 | — |
 
 ---
 
-### 🌐 Multi-architecture <sup>9</sup>
+### 🌐 Multi-architecture <sup>10</sup>
 
 | Package | Platforms | Size (largest) | Ports | Entrypoint |
 |:---|:---|:---|:---|:---|
@@ -31,13 +31,14 @@
 | [cloud-data-reports](https://github.com/users/diegonmarcos/packages/container/package/cloud-data-reports) | `linux/amd64` `linux/arm64` | 219.9 MB | — | `/opt/reports/entrypoint.sh` |
 | [cloud-notes-sync](https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync) | `linux/amd64` `linux/arm64` | 88.1 MB | 1234 | `docker-entrypoint.sh` |
 | [cloud-notes-web](https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web) | `linux/amd64` `linux/arm64` | 105.0 MB | 80 | `/docker-entrypoint.sh` |
+| [hermes-agent](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent) | `linux/amd64` `linux/arm64` | 1.09 GB | — | `/opt/hermes/docker/entrypoint-dispatch.sh` |
 | [my-watchdog](https://github.com/users/diegonmarcos/packages/container/package/my-watchdog) | `linux/amd64` `linux/arm64` | 418 KB | — | `/watchdog-d` |
 | [nocodb](https://github.com/users/diegonmarcos/packages/container/package/nocodb) | `linux/amd64` `linux/arm64` | 397.8 MB | 8080 | `/usr/bin/dumb-init --` |
 | [nocodb-db](https://github.com/users/diegonmarcos/packages/container/package/nocodb-db) | `linux/amd64` `linux/arm64` | 147.9 MB | 5432 | `docker-entrypoint.sh` |
 
 ---
 
-### 💻 Single-architecture <sup>488</sup>
+### 💻 Single-architecture <sup>493</sup>
 
 | Package | Platform | Size | Ports | Entrypoint |
 |:---|:---|:---|:---|:---|
@@ -47,6 +48,9 @@
 | [alerts-api](https://github.com/users/diegonmarcos/packages/container/package/alerts-api) | `linux/amd64` | 50.2 MB | 5000 | `—` |
 | [alerts-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/alerts-api-binaries) | `linux/amd64` | 50.2 MB | 5000 | `—` |
 | [alerts-api-configs](https://github.com/users/diegonmarcos/packages/container/package/alerts-api-configs) | `linux/amd64` | 2.1 MB | — | `—` |
+| [am-api](https://github.com/users/diegonmarcos/packages/container/package/am-api) | `linux/arm64` | 110.5 MB | — | `—` |
+| [am-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/am-api-binaries) | `linux/arm64` | 110.5 MB | — | `—` |
+| [am-api-configs](https://github.com/users/diegonmarcos/packages/container/package/am-api-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [auth-broker](https://github.com/users/diegonmarcos/packages/container/package/auth-broker) | `linux/arm64` | 43.8 MB | — | `—` |
 | [auth-broker-binaries](https://github.com/users/diegonmarcos/packages/container/package/auth-broker-binaries) | `linux/arm64` | 43.8 MB | — | `—` |
 | [auth-broker-configs](https://github.com/users/diegonmarcos/packages/container/package/auth-broker-configs) | `linux/arm64` | 1.9 MB | — | `—` |
@@ -89,8 +93,8 @@
 | [c3bot-relay](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay) | `linux/arm64` | 76.8 MB | — | `—` |
 | [c3bot-relay-binaries](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-binaries) | `linux/arm64` | 76.8 MB | — | `—` |
 | [c3bot-relay-configs](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-configs) | `linux/arm64` | 1.9 MB | — | `—` |
-| [c3bot-relay-go](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go) | `linux/arm64` | 3.4 MB | — | `—` |
-| [c3bot-relay-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-binaries) | `linux/arm64` | 3.4 MB | — | `—` |
+| [c3bot-relay-go](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go) | `linux/arm64` | 3.5 MB | — | `—` |
+| [c3bot-relay-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-binaries) | `linux/arm64` | 3.5 MB | — | `—` |
 | [c3bot-relay-go-configs](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [caddy](https://github.com/users/diegonmarcos/packages/container/package/caddy) | `linux/amd64` | 41.4 MB | 2019, 443, 443/udp, 80 | `—` |
 | [caddy-binaries](https://github.com/users/diegonmarcos/packages/container/package/caddy-binaries) | `linux/amd64` | 41.4 MB | 2019, 443, 443/udp, 80 | `—` |
@@ -142,7 +146,7 @@
 | [cgc-db-cloudy-h-webapps-desk](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-desk) | `linux/amd64` | 55.7 MB | — | `—` |
 | [cgc-db-cloudy-h-webapps-mob](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-mob) | `linux/amd64` | 30.7 MB | — | `—` |
 | [cgc-db-cloudy-t-infra](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-t-infra) | `linux/amd64` | 78.1 MB | — | `—` |
-| [cgc-db-cloudy-u-android](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-android) | `linux/amd64` | 1.26 GB | — | `—` |
+| [cgc-db-cloudy-u-android](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-android) | `linux/amd64` | 1.33 GB | — | `—` |
 | [cgc-db-cloudy-u-containers](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers) | `linux/amd64` | 320.8 MB | — | `—` |
 | [cgc-db-cloudy-u-containers_cgc](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers_cgc) | `linux/amd64` | 7.7 MB | — | `—` |
 | [cgc-db-cloudy-u-desktop](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-desktop) | `linux/amd64` | 46.7 MB | — | `—` |
@@ -169,8 +173,8 @@
 | [cloud-cgc-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-mcp) | `linux/arm64` | 2.57 GB | — | `—` |
 | [cloud-cgc-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-mcp-binaries) | `linux/arm64` | 2.57 GB | — | `—` |
 | [cloud-cgc-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
-| [cloud-cgc-pub-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp) | `linux/arm64` | 372.6 MB | — | `—` |
-| [cloud-cgc-pub-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-binaries) | `linux/arm64` | 372.6 MB | — | `—` |
+| [cloud-cgc-pub-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp) | `linux/arm64` | 372.9 MB | — | `—` |
+| [cloud-cgc-pub-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-binaries) | `linux/arm64` | 372.9 MB | — | `—` |
 | [cloud-cgc-pub-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [cloud-drive-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp) | `linux/arm64` | 304.0 MB | — | `—` |
 | [cloud-drive-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp-binaries) | `linux/arm64` | 304.0 MB | — | `—` |
@@ -204,7 +208,7 @@
 | [cloud-services-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-services-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [cloud-spec](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec) | `linux/arm64` | 1.8 MB | — | `—` |
 | [cloud-spec-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-binaries) | `linux/arm64` | 1.8 MB | — | `—` |
-| [cloud-spec-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-configs) | `linux/arm64` | 4.0 MB | — | `—` |
+| [cloud-spec-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-configs) | `linux/arm64` | 4.1 MB | — | `—` |
 | [cloud-superapp-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp) | `linux/arm64` | 100.6 MB | — | `—` |
 | [cloud-superapp-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp-binaries) | `linux/arm64` | 100.6 MB | — | `—` |
 | [cloud-superapp-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
@@ -232,14 +236,17 @@
 | [cloudy-ai-tokens-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api) | `linux/arm64` | 53.9 MB | — | `—` |
 | [cloudy-ai-tokens-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api-binaries) | `linux/arm64` | 53.9 MB | — | `—` |
 | [cloudy-ai-tokens-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api-configs) | `linux/arm64` | 1.9 MB | — | `—` |
-| [cloudy-all-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api) | `linux/arm64` | 102.2 MB | — | `—` |
-| [cloudy-all-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-binaries) | `linux/arm64` | 102.2 MB | — | `—` |
+| [cloudy-all-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api) | `linux/arm64` | 102.3 MB | — | `—` |
+| [cloudy-all-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-binaries) | `linux/arm64` | 102.3 MB | — | `—` |
 | [cloudy-all-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-configs) | `linux/arm64` | 1.9 MB | — | `—` |
+| [cloudy-all-go-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api) | `linux/arm64` | 3.9 MB | — | `—` |
+| [cloudy-all-go-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api-binaries) | `linux/arm64` | 3.9 MB | — | `—` |
+| [cloudy-all-go-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [cloudy-all-go-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp) | `linux/arm64` | 3.8 MB | — | `—` |
 | [cloudy-all-go-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp-binaries) | `linux/arm64` | 3.8 MB | — | `—` |
 | [cloudy-all-go-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
-| [cloudy-all-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp) | `linux/arm64` | 112.2 MB | — | `—` |
-| [cloudy-all-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-binaries) | `linux/arm64` | 112.2 MB | — | `—` |
+| [cloudy-all-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp) | `linux/arm64` | 112.5 MB | — | `—` |
+| [cloudy-all-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-binaries) | `linux/arm64` | 112.5 MB | — | `—` |
 | [cloudy-all-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [cloudy-apps-communication-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp) | `linux/arm64` | 131.0 MB | — | `—` |
 | [cloudy-apps-communication-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp-binaries) | `linux/arm64` | 131.0 MB | — | `—` |
@@ -254,8 +261,8 @@
 | [cloudy-browser-scrapper-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api) | `linux/arm64` | 260.1 MB | — | `—` |
 | [cloudy-browser-scrapper-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api-binaries) | `linux/arm64` | 260.1 MB | — | `—` |
 | [cloudy-browser-scrapper-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api-configs) | `linux/arm64` | 1.9 MB | — | `—` |
-| [cloudy-c3-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api) | `linux/arm64` | 244.5 MB | — | `—` |
-| [cloudy-c3-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries) | `linux/arm64` | 244.5 MB | — | `—` |
+| [cloudy-c3-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api) | `linux/arm64` | 244.6 MB | — | `—` |
+| [cloudy-c3-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries) | `linux/arm64` | 244.6 MB | — | `—` |
 | [cloudy-c3-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [cloudy-cgc-pub-graph-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api) | `linux/arm64` | 28.3 MB | — | `/surreal` |
 | [cloudy-cgc-pub-graph-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api-binaries) | `linux/arm64` | 28.3 MB | — | `/surreal` |
@@ -269,8 +276,8 @@
 | [cloudy-mail-http-to-smtp-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api) | `linux/amd64` | 32.5 MB | — | `—` |
 | [cloudy-mail-http-to-smtp-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api-binaries) | `linux/amd64` | 32.5 MB | — | `—` |
 | [cloudy-mail-http-to-smtp-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api-configs) | `linux/amd64` | 2.1 MB | — | `—` |
-| [code-server](https://github.com/users/diegonmarcos/packages/container/package/code-server) | `linux/arm64` | 297.0 MB | 8443 | `/init` |
-| [code-server-binaries](https://github.com/users/diegonmarcos/packages/container/package/code-server-binaries) | `linux/arm64` | 297.0 MB | 8443 | `/init` |
+| [code-server](https://github.com/users/diegonmarcos/packages/container/package/code-server) | `linux/arm64` | 298.0 MB | 8443 | `/init` |
+| [code-server-binaries](https://github.com/users/diegonmarcos/packages/container/package/code-server-binaries) | `linux/arm64` | 298.0 MB | 8443 | `/init` |
 | [code-server-configs](https://github.com/users/diegonmarcos/packages/container/package/code-server-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [contacts-radicale](https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale) | `linux/arm64` | 42.3 MB | 5232 | `docker-entrypoint.sh` |
 | [contacts-radicale-binaries](https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale-binaries) | `linux/arm64` | 42.3 MB | 5232 | `docker-entrypoint.sh` |
@@ -322,8 +329,8 @@
 | [gitea](https://github.com/users/diegonmarcos/packages/container/package/gitea) | `linux/arm64` | 66.2 MB | 22, 3000 | `/usr/bin/entrypoint` |
 | [gitea-binaries](https://github.com/users/diegonmarcos/packages/container/package/gitea-binaries) | `linux/arm64` | 66.2 MB | 22, 3000 | `/usr/bin/entrypoint` |
 | [gitea-configs](https://github.com/users/diegonmarcos/packages/container/package/gitea-configs) | `linux/arm64` | 1.9 MB | — | `—` |
-| [google-personal-mcp](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp) | `linux/arm64` | 135.2 MB | — | `—` |
-| [google-personal-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries) | `linux/arm64` | 135.2 MB | — | `—` |
+| [google-personal-mcp](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp) | `linux/arm64` | 135.4 MB | — | `—` |
+| [google-personal-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries) | `linux/arm64` | 135.4 MB | — | `—` |
 | [google-personal-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [google-workspace-mcp](https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp) | `linux/arm64` | 134.5 MB | — | `—` |
 | [google-workspace-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp-binaries) | `linux/arm64` | 134.5 MB | — | `—` |
@@ -335,7 +342,6 @@
 | [hedgedoc-binaries](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-binaries) | `linux/arm64` | 189.8 MB | 3000 | `/usr/local/bin/docker-entrypoint.sh` |
 | [hedgedoc-configs](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [hedgedoc-db](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-db) | `linux/amd64` | 104.9 MB | 5432 | `docker-entrypoint.sh` |
-| [hermes-agent](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent) | `linux/arm64` | 1.11 GB | — | `/opt/hermes/docker/entrypoint-dispatch.sh` |
 | [hermes-agent-binaries](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent-binaries) | `linux/arm64` | 1.11 GB | — | `/opt/hermes/docker/entrypoint-dispatch.sh` |
 | [hermes-agent-configs](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [hickory-dns](https://github.com/users/diegonmarcos/packages/container/package/hickory-dns) | `linux/amd64` | 11.6 MB | — | `hickory-dns` |
@@ -356,8 +362,8 @@
 | [jev-sidecar](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar) | `linux/arm64` | 41.4 MB | 3110 | `—` |
 | [jev-sidecar-binaries](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-binaries) | `linux/arm64` | 41.4 MB | 3110 | `—` |
 | [jev-sidecar-configs](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-configs) | `linux/arm64` | 2.0 MB | — | `—` |
-| [jev-sidecar-go](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go) | `linux/arm64` | 3.2 MB | — | `—` |
-| [jev-sidecar-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-binaries) | `linux/arm64` | 3.2 MB | — | `—` |
+| [jev-sidecar-go](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go) | `linux/arm64` | 3.3 MB | — | `—` |
+| [jev-sidecar-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-binaries) | `linux/arm64` | 3.3 MB | — | `—` |
 | [jev-sidecar-go-configs](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-configs) | `linux/arm64` | 1.9 MB | — | `—` |
 | [kali-data](https://github.com/users/diegonmarcos/packages/container/package/kali-data) | `linux/amd64` | 814.6 MB | — | `/usr/local/bin/data-init.sh` |
 | [kali-lib](https://github.com/users/diegonmarcos/packages/container/package/kali-lib) | `linux/amd64` | 14.19 GB | — | `—` |
@@ -532,7 +538,7 @@
 
 ---
 
-### `linux/amd64` <sup>181 packages</sup>
+### `linux/amd64` <sup>182 packages</sup>
 
 | Package | Size | Layers | Ports | Working Dir | Entrypoint |
 |:---|:---|:---|:---|:---|:---|
@@ -581,7 +587,7 @@
 | [cgc-db-cloudy-h-webapps-desk](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-desk) | 55.7 MB | 2 | — | `/` | `—` |
 | [cgc-db-cloudy-h-webapps-mob](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-mob) | 30.7 MB | 2 | — | `/` | `—` |
 | [cgc-db-cloudy-t-infra](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-t-infra) | 78.1 MB | 2 | — | `/` | `—` |
-| [cgc-db-cloudy-u-android](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-android) | 1.26 GB | 2 | — | `/` | `—` |
+| [cgc-db-cloudy-u-android](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-android) | 1.33 GB | 2 | — | `/` | `—` |
 | [cgc-db-cloudy-u-containers](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers) | 320.8 MB | 2 | — | `/` | `—` |
 | [cgc-db-cloudy-u-containers_cgc](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers_cgc) | 7.7 MB | 2 | — | `/` | `—` |
 | [cgc-db-cloudy-u-desktop](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-desktop) | 46.7 MB | 2 | — | `/` | `—` |
@@ -630,6 +636,7 @@
 | [git-proxy-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/git-proxy-api-binaries) | 79.6 MB | 11 | — | `/app` | `—` |
 | [git-proxy-api-configs](https://github.com/users/diegonmarcos/packages/container/package/git-proxy-api-configs) | 2.1 MB | 2 | — | `/` | `—` |
 | [hedgedoc-db](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-db) | 104.9 MB | 12 | 5432 | `/` | `docker-entrypoint.sh` |
+| [hermes-agent](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent) | 1.09 GB | 39 | — | `/opt/hermes` | `/opt/hermes/docker/entrypoint-dispatch.sh` |
 | [hickory-dns](https://github.com/users/diegonmarcos/packages/container/package/hickory-dns) | 11.6 MB | 7 | — | `/` | `hickory-dns` |
 | [hickory-dns-binaries](https://github.com/users/diegonmarcos/packages/container/package/hickory-dns-binaries) | 11.6 MB | 7 | — | `/` | `hickory-dns` |
 | [hickory-dns-configs](https://github.com/users/diegonmarcos/packages/container/package/hickory-dns-configs) | 2.2 MB | 2 | — | `/` | `—` |
@@ -720,13 +727,16 @@
 
 ---
 
-### `linux/arm64` <sup>325 packages</sup>
+### `linux/arm64` <sup>331 packages</sup>
 
 | Package | Size | Layers | Ports | Working Dir | Entrypoint |
 |:---|:---|:---|:---|:---|:---|
 | [agents-tmp-reaper](https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper) | 12.4 MB | 5 | — | `/app` | `—` |
 | [agents-tmp-reaper-binaries](https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper-binaries) | 12.4 MB | 5 | — | `/app` | `—` |
 | [agents-tmp-reaper-configs](https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper-configs) | 1.9 MB | 2 | — | `/` | `—` |
+| [am-api](https://github.com/users/diegonmarcos/packages/container/package/am-api) | 110.5 MB | 11 | — | `/app` | `—` |
+| [am-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/am-api-binaries) | 110.5 MB | 11 | — | `/app` | `—` |
+| [am-api-configs](https://github.com/users/diegonmarcos/packages/container/package/am-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [auth-broker](https://github.com/users/diegonmarcos/packages/container/package/auth-broker) | 43.8 MB | 9 | — | `/app` | `—` |
 | [auth-broker-binaries](https://github.com/users/diegonmarcos/packages/container/package/auth-broker-binaries) | 43.8 MB | 9 | — | `/app` | `—` |
 | [auth-broker-configs](https://github.com/users/diegonmarcos/packages/container/package/auth-broker-configs) | 1.9 MB | 2 | — | `/` | `—` |
@@ -761,8 +771,8 @@
 | [c3bot-relay](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay) | 76.8 MB | 10 | — | `/app` | `—` |
 | [c3bot-relay-binaries](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-binaries) | 76.8 MB | 10 | — | `/app` | `—` |
 | [c3bot-relay-configs](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [c3bot-relay-go](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go) | 3.4 MB | 13 | — | `/home/nonroot` | `—` |
-| [c3bot-relay-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-binaries) | 3.4 MB | 13 | — | `/home/nonroot` | `—` |
+| [c3bot-relay-go](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go) | 3.5 MB | 13 | — | `/home/nonroot` | `—` |
+| [c3bot-relay-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-binaries) | 3.5 MB | 13 | — | `/home/nonroot` | `—` |
 | [c3bot-relay-go-configs](https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [calendar-radicale](https://github.com/users/diegonmarcos/packages/container/package/calendar-radicale) | 42.3 MB | 5 | 5232 | `/` | `docker-entrypoint.sh` |
 | [calendar-radicale-binaries](https://github.com/users/diegonmarcos/packages/container/package/calendar-radicale-binaries) | 42.3 MB | 5 | 5232 | `/` | `docker-entrypoint.sh` |
@@ -798,8 +808,8 @@
 | [cloud-cgc-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-mcp) | 2.57 GB | 16 | — | `/app` | `—` |
 | [cloud-cgc-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-mcp-binaries) | 2.57 GB | 16 | — | `/app` | `—` |
 | [cloud-cgc-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [cloud-cgc-pub-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp) | 372.6 MB | 8 | — | `/app` | `—` |
-| [cloud-cgc-pub-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-binaries) | 372.6 MB | 8 | — | `/app` | `—` |
+| [cloud-cgc-pub-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp) | 372.9 MB | 8 | — | `/app` | `—` |
+| [cloud-cgc-pub-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-binaries) | 372.9 MB | 8 | — | `/app` | `—` |
 | [cloud-cgc-pub-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [cloud-data-reports](https://github.com/users/diegonmarcos/packages/container/package/cloud-data-reports) | 215.4 MB | 17 | — | `/root/git/cloud-infra/a_solutions/infra-obs_reports/src` | `/opt/reports/entrypoint.sh` |
 | [cloud-drive-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp) | 304.0 MB | 12 | — | `/app` | `—` |
@@ -830,7 +840,7 @@
 | [cloud-services-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-services-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [cloud-spec](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec) | 1.8 MB | 1 | — | `/` | `—` |
 | [cloud-spec-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-binaries) | 1.8 MB | 1 | — | `/` | `—` |
-| [cloud-spec-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-configs) | 4.0 MB | 2 | — | `/` | `—` |
+| [cloud-spec-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-configs) | 4.1 MB | 2 | — | `/` | `—` |
 | [cloud-superapp-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp) | 100.6 MB | 11 | — | `/app` | `—` |
 | [cloud-superapp-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp-binaries) | 100.6 MB | 11 | — | `/app` | `—` |
 | [cloud-superapp-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
@@ -857,14 +867,17 @@
 | [cloudy-ai-tokens-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api) | 53.9 MB | 10 | — | `/app` | `—` |
 | [cloudy-ai-tokens-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api-binaries) | 53.9 MB | 10 | — | `/app` | `—` |
 | [cloudy-ai-tokens-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [cloudy-all-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api) | 102.2 MB | 12 | — | `/app` | `—` |
-| [cloudy-all-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-binaries) | 102.2 MB | 12 | — | `/app` | `—` |
+| [cloudy-all-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api) | 102.3 MB | 12 | — | `/app` | `—` |
+| [cloudy-all-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-binaries) | 102.3 MB | 12 | — | `/app` | `—` |
 | [cloudy-all-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
+| [cloudy-all-go-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api) | 3.9 MB | 13 | — | `/home/nonroot` | `—` |
+| [cloudy-all-go-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api-binaries) | 3.9 MB | 13 | — | `/home/nonroot` | `—` |
+| [cloudy-all-go-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [cloudy-all-go-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp) | 3.8 MB | 13 | — | `/home/nonroot` | `—` |
 | [cloudy-all-go-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp-binaries) | 3.8 MB | 13 | — | `/home/nonroot` | `—` |
 | [cloudy-all-go-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [cloudy-all-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp) | 112.2 MB | 12 | — | `/app` | `—` |
-| [cloudy-all-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-binaries) | 112.2 MB | 12 | — | `/app` | `—` |
+| [cloudy-all-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp) | 112.5 MB | 12 | — | `/app` | `—` |
+| [cloudy-all-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-binaries) | 112.5 MB | 12 | — | `/app` | `—` |
 | [cloudy-all-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [cloudy-apps-communication-mcp](https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp) | 131.0 MB | 12 | — | `/app` | `—` |
 | [cloudy-apps-communication-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp-binaries) | 131.0 MB | 12 | — | `/app` | `—` |
@@ -878,14 +891,14 @@
 | [cloudy-browser-scrapper-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api) | 260.1 MB | 10 | — | `/app` | `—` |
 | [cloudy-browser-scrapper-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api-binaries) | 260.1 MB | 10 | — | `/app` | `—` |
 | [cloudy-browser-scrapper-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [cloudy-c3-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api) | 244.5 MB | 11 | — | `/app` | `—` |
-| [cloudy-c3-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries) | 244.5 MB | 11 | — | `/app` | `—` |
+| [cloudy-c3-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api) | 244.6 MB | 11 | — | `/app` | `—` |
+| [cloudy-c3-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries) | 244.6 MB | 11 | — | `/app` | `—` |
 | [cloudy-c3-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [cloudy-cgc-pub-graph-api](https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api) | 28.3 MB | 10 | — | `/` | `/surreal` |
 | [cloudy-cgc-pub-graph-api-binaries](https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api-binaries) | 28.3 MB | 10 | — | `/` | `/surreal` |
 | [cloudy-cgc-pub-graph-api-configs](https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [code-server](https://github.com/users/diegonmarcos/packages/container/package/code-server) | 297.0 MB | 10 | 8443 | `/` | `/init` |
-| [code-server-binaries](https://github.com/users/diegonmarcos/packages/container/package/code-server-binaries) | 297.0 MB | 10 | 8443 | `/` | `/init` |
+| [code-server](https://github.com/users/diegonmarcos/packages/container/package/code-server) | 298.0 MB | 10 | 8443 | `/` | `/init` |
+| [code-server-binaries](https://github.com/users/diegonmarcos/packages/container/package/code-server-binaries) | 298.0 MB | 10 | 8443 | `/` | `/init` |
 | [code-server-configs](https://github.com/users/diegonmarcos/packages/container/package/code-server-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [contacts-radicale](https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale) | 42.3 MB | 5 | 5232 | `/` | `docker-entrypoint.sh` |
 | [contacts-radicale-binaries](https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale-binaries) | 42.3 MB | 5 | 5232 | `/` | `docker-entrypoint.sh` |
@@ -924,8 +937,8 @@
 | [gitea](https://github.com/users/diegonmarcos/packages/container/package/gitea) | 66.2 MB | 5 | 22, 3000 | `/` | `/usr/bin/entrypoint` |
 | [gitea-binaries](https://github.com/users/diegonmarcos/packages/container/package/gitea-binaries) | 66.2 MB | 5 | 22, 3000 | `/` | `/usr/bin/entrypoint` |
 | [gitea-configs](https://github.com/users/diegonmarcos/packages/container/package/gitea-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [google-personal-mcp](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp) | 135.2 MB | 12 | — | `/app` | `—` |
-| [google-personal-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries) | 135.2 MB | 12 | — | `/app` | `—` |
+| [google-personal-mcp](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp) | 135.4 MB | 12 | — | `/app` | `—` |
+| [google-personal-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries) | 135.4 MB | 12 | — | `/app` | `—` |
 | [google-personal-mcp-configs](https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [google-workspace-mcp](https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp) | 134.5 MB | 12 | — | `/app` | `—` |
 | [google-workspace-mcp-binaries](https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp-binaries) | 134.5 MB | 12 | — | `/app` | `—` |
@@ -936,14 +949,14 @@
 | [hedgedoc](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc) | 189.8 MB | 15 | 3000 | `/hedgedoc` | `/usr/local/bin/docker-entrypoint.sh` |
 | [hedgedoc-binaries](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-binaries) | 189.8 MB | 15 | 3000 | `/hedgedoc` | `/usr/local/bin/docker-entrypoint.sh` |
 | [hedgedoc-configs](https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-configs) | 1.9 MB | 2 | — | `/` | `—` |
-| [hermes-agent](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent) | 1.11 GB | 45 | — | `/opt/hermes` | `/opt/hermes/docker/entrypoint-dispatch.sh` |
+| [hermes-agent](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent) | 1.06 GB | 39 | — | `/opt/hermes` | `/opt/hermes/docker/entrypoint-dispatch.sh` |
 | [hermes-agent-binaries](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent-binaries) | 1.11 GB | 45 | — | `/opt/hermes` | `/opt/hermes/docker/entrypoint-dispatch.sh` |
 | [hermes-agent-configs](https://github.com/users/diegonmarcos/packages/container/package/hermes-agent-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [jev-sidecar](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar) | 41.4 MB | 6 | 3110 | `/` | `—` |
 | [jev-sidecar-binaries](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-binaries) | 41.4 MB | 6 | 3110 | `/` | `—` |
 | [jev-sidecar-configs](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-configs) | 2.0 MB | 2 | — | `/` | `—` |
-| [jev-sidecar-go](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go) | 3.2 MB | 13 | — | `/home/nonroot` | `—` |
-| [jev-sidecar-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-binaries) | 3.2 MB | 13 | — | `/home/nonroot` | `—` |
+| [jev-sidecar-go](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go) | 3.3 MB | 13 | — | `/home/nonroot` | `—` |
+| [jev-sidecar-go-binaries](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-binaries) | 3.3 MB | 13 | — | `/home/nonroot` | `—` |
 | [jev-sidecar-go-configs](https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [kg-bridge-configs](https://github.com/users/diegonmarcos/packages/container/package/kg-bridge-configs) | 1.9 MB | 2 | — | `/` | `—` |
 | [kg-graph](https://github.com/users/diegonmarcos/packages/container/package/kg-graph) | 28.0 MB | 10 | — | `/` | `/surreal` |
@@ -1056,42 +1069,42 @@
 
 | Package | Visibility | Updated |
 |:---|:---|:---|
-| [c3-morpheus](https://github.com/users/diegonmarcos/packages/container/package/c3-morpheus) | public | yesterday |
-| [c3-watchdog](https://github.com/users/diegonmarcos/packages/container/package/c3-watchdog) | public | yesterday |
-| [c3-watchtower](https://github.com/users/diegonmarcos/packages/container/package/c3-watchtower) | public | yesterday |
+| [c3-morpheus](https://github.com/users/diegonmarcos/packages/container/package/c3-morpheus) | public | today |
+| [c3-watchdog](https://github.com/users/diegonmarcos/packages/container/package/c3-watchdog) | public | today |
+| [c3-watchtower](https://github.com/users/diegonmarcos/packages/container/package/c3-watchtower) | public | today |
 | [capital-finterm](https://github.com/users/diegonmarcos/packages/container/package/capital-finterm) | public | 1 month ago |
-| [capital-stack-finterminal](https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal) | public | yesterday |
-| [cg-omniverse](https://github.com/users/diegonmarcos/packages/container/package/cg-omniverse) | public | yesterday |
+| [capital-stack-finterminal](https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal) | public | today |
+| [cg-omniverse](https://github.com/users/diegonmarcos/packages/container/package/cg-omniverse) | public | today |
 | [cgc-db-cloud-data](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-data) | private | 1 month ago |
 | [cgc-db-cloud-data-my-ai-memory](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-data-my-ai-memory) | private | 1 month ago |
 | [cgc-db-cloud-me-my-ai](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-my-ai) | private | 1 month ago |
 | [cgc-db-cloud-my-ai_memory](https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-my-ai_memory) | private | 3 months ago |
 | [claude-api-superset](https://github.com/users/diegonmarcos/packages/container/package/claude-api-superset) | private | 5 months ago |
 | [claude-api-superset-binaries](https://github.com/users/diegonmarcos/packages/container/package/claude-api-superset-binaries) | private | 5 months ago |
-| [cloud-account](https://github.com/users/diegonmarcos/packages/container/package/cloud-account) | public | yesterday |
+| [cloud-account](https://github.com/users/diegonmarcos/packages/container/package/cloud-account) | public | today |
 | [cloud-affine](https://github.com/users/diegonmarcos/packages/container/package/cloud-affine) | public | 2 months ago |
 | [cloud-agenda](https://github.com/users/diegonmarcos/packages/container/package/cloud-agenda) | public | 2 months ago |
-| [cloud-browser](https://github.com/users/diegonmarcos/packages/container/package/cloud-browser) | public | yesterday |
+| [cloud-browser](https://github.com/users/diegonmarcos/packages/container/package/cloud-browser) | public | today |
 | [cloud-c3](https://github.com/users/diegonmarcos/packages/container/package/cloud-c3) | public | today |
-| [cloud-c3-webserver](https://github.com/users/diegonmarcos/packages/container/package/cloud-c3-webserver) | public | yesterday |
-| [cloud-calc](https://github.com/users/diegonmarcos/packages/container/package/cloud-calc) | public | yesterday |
+| [cloud-c3-webserver](https://github.com/users/diegonmarcos/packages/container/package/cloud-c3-webserver) | public | today |
+| [cloud-calc](https://github.com/users/diegonmarcos/packages/container/package/cloud-calc) | public | today |
 | [cloud-calendar](https://github.com/users/diegonmarcos/packages/container/package/cloud-calendar) | public | 3 months ago |
-| [cloud-camera](https://github.com/users/diegonmarcos/packages/container/package/cloud-camera) | public | yesterday |
-| [cloud-canvas](https://github.com/users/diegonmarcos/packages/container/package/cloud-canvas) | public | yesterday |
-| [cloud-code](https://github.com/users/diegonmarcos/packages/container/package/cloud-code) | public | yesterday |
-| [cloud-comms-chat](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-chat) | public | yesterday |
+| [cloud-camera](https://github.com/users/diegonmarcos/packages/container/package/cloud-camera) | public | today |
+| [cloud-canvas](https://github.com/users/diegonmarcos/packages/container/package/cloud-canvas) | public | today |
+| [cloud-code](https://github.com/users/diegonmarcos/packages/container/package/cloud-code) | public | today |
+| [cloud-comms-chat](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-chat) | public | today |
 | [cloud-comms-contacts](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-contacts) | public | 3 months ago |
-| [cloud-comms-dialer](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-dialer) | public | yesterday |
+| [cloud-comms-dialer](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-dialer) | public | today |
 | [cloud-comms-hub](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-hub) | public | 4 months ago |
-| [cloud-comms-mail](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-mail) | public | yesterday |
-| [cloud-comms-matrix](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-matrix) | public | yesterday |
-| [cloud-contacts](https://github.com/users/diegonmarcos/packages/container/package/cloud-contacts) | public | yesterday |
-| [cloud-drive](https://github.com/users/diegonmarcos/packages/container/package/cloud-drive) | public | yesterday |
-| [cloud-gallery](https://github.com/users/diegonmarcos/packages/container/package/cloud-gallery) | public | yesterday |
+| [cloud-comms-mail](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-mail) | public | today |
+| [cloud-comms-matrix](https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-matrix) | public | today |
+| [cloud-contacts](https://github.com/users/diegonmarcos/packages/container/package/cloud-contacts) | public | today |
+| [cloud-drive](https://github.com/users/diegonmarcos/packages/container/package/cloud-drive) | public | 2 days ago |
+| [cloud-gallery](https://github.com/users/diegonmarcos/packages/container/package/cloud-gallery) | public | today |
 | [cloud-ide-hub](https://github.com/users/diegonmarcos/packages/container/package/cloud-ide-hub) | public | 2 months ago |
-| [cloud-keyboard](https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard) | public | yesterday |
-| [cloud-keyboard-libs](https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard-libs) | public | yesterday |
-| [cloud-kg-store](https://github.com/users/diegonmarcos/packages/container/package/cloud-kg-store) | public | yesterday |
+| [cloud-keyboard](https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard) | public | today |
+| [cloud-keyboard-libs](https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard-libs) | public | today |
+| [cloud-kg-store](https://github.com/users/diegonmarcos/packages/container/package/cloud-kg-store) | public | today |
 | [cloud-lib-account](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-account) | public | 2 months ago |
 | [cloud-lib-account-ui](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-account-ui) | public | 1 month ago |
 | [cloud-lib-analytics](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-analytics) | public | 2 months ago |
@@ -1122,7 +1135,7 @@
 | [cloud-lib-git-sync-engine](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-git-sync-engine) | public | 1 month ago |
 | [cloud-lib-gix](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-gix) | public | 2 months ago |
 | [cloud-lib-health](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-health) | public | 2 months ago |
-| [cloud-lib-json-canvas](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-json-canvas) | public | 11 days ago |
+| [cloud-lib-json-canvas](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-json-canvas) | public | 12 days ago |
 | [cloud-lib-kde-connect](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-kde-connect) | public | 2 months ago |
 | [cloud-lib-launcher-apptabs](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-launcher-apptabs) | public | 2 months ago |
 | [cloud-lib-launcher-onehand](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-launcher-onehand) | public | 2 months ago |
@@ -1160,33 +1173,33 @@
 | [cloud-lib-web-core](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-web-core) | public | 1 month ago |
 | [cloud-lib-webserver](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-webserver) | public | 2 months ago |
 | [cloud-lib-zoomies](https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-zoomies) | public | 3 months ago |
-| [cloud-me](https://github.com/users/diegonmarcos/packages/container/package/cloud-me) | public | yesterday |
-| [cloud-media-center](https://github.com/users/diegonmarcos/packages/container/package/cloud-media-center) | public | yesterday |
-| [cloud-myterminal](https://github.com/users/diegonmarcos/packages/container/package/cloud-myterminal) | public | yesterday |
-| [cloud-nav](https://github.com/users/diegonmarcos/packages/container/package/cloud-nav) | public | yesterday |
-| [cloud-news](https://github.com/users/diegonmarcos/packages/container/package/cloud-news) | public | yesterday |
-| [cloud-notes](https://github.com/users/diegonmarcos/packages/container/package/cloud-notes) | public | yesterday |
-| [cloud-office](https://github.com/users/diegonmarcos/packages/container/package/cloud-office) | public | yesterday |
-| [cloud-search](https://github.com/users/diegonmarcos/packages/container/package/cloud-search) | public | yesterday |
+| [cloud-me](https://github.com/users/diegonmarcos/packages/container/package/cloud-me) | public | today |
+| [cloud-media-center](https://github.com/users/diegonmarcos/packages/container/package/cloud-media-center) | public | today |
+| [cloud-myterminal](https://github.com/users/diegonmarcos/packages/container/package/cloud-myterminal) | public | today |
+| [cloud-nav](https://github.com/users/diegonmarcos/packages/container/package/cloud-nav) | public | today |
+| [cloud-news](https://github.com/users/diegonmarcos/packages/container/package/cloud-news) | public | today |
+| [cloud-notes](https://github.com/users/diegonmarcos/packages/container/package/cloud-notes) | public | today |
+| [cloud-office](https://github.com/users/diegonmarcos/packages/container/package/cloud-office) | public | today |
+| [cloud-search](https://github.com/users/diegonmarcos/packages/container/package/cloud-search) | public | today |
 | [cloud-sheets](https://github.com/users/diegonmarcos/packages/container/package/cloud-sheets) | public | 3 months ago |
-| [cloud-shopping](https://github.com/users/diegonmarcos/packages/container/package/cloud-shopping) | public | yesterday |
-| [cloud-store](https://github.com/users/diegonmarcos/packages/container/package/cloud-store) | public | yesterday |
+| [cloud-shopping](https://github.com/users/diegonmarcos/packages/container/package/cloud-shopping) | public | today |
+| [cloud-store](https://github.com/users/diegonmarcos/packages/container/package/cloud-store) | public | today |
 | [cloud-superapp](https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp) | public | today |
 | [cloud-superintel](https://github.com/users/diegonmarcos/packages/container/package/cloud-superintel) | public | today |
-| [cloud-tasks](https://github.com/users/diegonmarcos/packages/container/package/cloud-tasks) | public | yesterday |
-| [cloud-terminal](https://github.com/users/diegonmarcos/packages/container/package/cloud-terminal) | public | yesterday |
-| [cloud-tools-small-llms](https://github.com/users/diegonmarcos/packages/container/package/cloud-tools-small-llms) | public | yesterday |
-| [cloud-unix-termux-boot](https://github.com/users/diegonmarcos/packages/container/package/cloud-unix-termux-boot) | public | 8 days ago |
-| [cloud-vault](https://github.com/users/diegonmarcos/packages/container/package/cloud-vault) | public | yesterday |
-| [cloud-wallet](https://github.com/users/diegonmarcos/packages/container/package/cloud-wallet) | public | yesterday |
+| [cloud-tasks](https://github.com/users/diegonmarcos/packages/container/package/cloud-tasks) | public | today |
+| [cloud-terminal](https://github.com/users/diegonmarcos/packages/container/package/cloud-terminal) | public | today |
+| [cloud-tools-small-llms](https://github.com/users/diegonmarcos/packages/container/package/cloud-tools-small-llms) | public | today |
+| [cloud-unix-termux-boot](https://github.com/users/diegonmarcos/packages/container/package/cloud-unix-termux-boot) | public | 10 days ago |
+| [cloud-vault](https://github.com/users/diegonmarcos/packages/container/package/cloud-vault) | public | today |
+| [cloud-wallet](https://github.com/users/diegonmarcos/packages/container/package/cloud-wallet) | public | today |
 | [cloud-watchdog](https://github.com/users/diegonmarcos/packages/container/package/cloud-watchdog) | public | 3 months ago |
 | [cloud-webserver](https://github.com/users/diegonmarcos/packages/container/package/cloud-webserver) | public | 2 months ago |
-| [cloud-wiki](https://github.com/users/diegonmarcos/packages/container/package/cloud-wiki) | public | yesterday |
+| [cloud-wiki](https://github.com/users/diegonmarcos/packages/container/package/cloud-wiki) | public | today |
 | [cloud-writer](https://github.com/users/diegonmarcos/packages/container/package/cloud-writer) | public | 1 month ago |
 | [fincept-server-configs](https://github.com/users/diegonmarcos/packages/container/package/fincept-server-configs) | private | 7 months ago |
-| [hardtech-biomed](https://github.com/users/diegonmarcos/packages/container/package/hardtech-biomed) | public | yesterday |
-| [hardtech-cad](https://github.com/users/diegonmarcos/packages/container/package/hardtech-cad) | public | yesterday |
-| [hardtech-sim2real](https://github.com/users/diegonmarcos/packages/container/package/hardtech-sim2real) | public | 26 days ago |
+| [hardtech-biomed](https://github.com/users/diegonmarcos/packages/container/package/hardtech-biomed) | public | today |
+| [hardtech-cad](https://github.com/users/diegonmarcos/packages/container/package/hardtech-cad) | public | today |
+| [hardtech-sim2real](https://github.com/users/diegonmarcos/packages/container/package/hardtech-sim2real) | public | 27 days ago |
 | [my-browser-rust-chromium](https://github.com/users/diegonmarcos/packages/container/package/my-browser-rust-chromium) | public | 1 month ago |
 | [qutebrowser-standalone](https://github.com/users/diegonmarcos/packages/container/package/qutebrowser-standalone) | public | 1 month ago |
 | [redroid-cloud](https://github.com/users/diegonmarcos/packages/container/package/redroid-cloud) | public | 5 months ago |
@@ -1198,7 +1211,7 @@
 | [unix-hm-cache-mc](https://github.com/users/diegonmarcos/packages/container/package/unix-hm-cache-mc) | private | 2 months ago |
 | [unix-my-konsole-boot-cache](https://github.com/users/diegonmarcos/packages/container/package/unix-my-konsole-boot-cache) | public | 3 months ago |
 | [unix-termux-nixcache](https://github.com/users/diegonmarcos/packages/container/package/unix-termux-nixcache) | public | 2 months ago |
-| [vault-db-backup](https://github.com/users/diegonmarcos/packages/container/package/vault-db-backup) | private | 6 days ago |
+| [vault-db-backup](https://github.com/users/diegonmarcos/packages/container/package/vault-db-backup) | private | today |
 | [waydroid-container](https://github.com/users/diegonmarcos/packages/container/package/waydroid-container) | public | 3 months ago |
 | [waydroid-container-mc](https://github.com/users/diegonmarcos/packages/container/package/waydroid-container-mc) | private | 2 months ago |
 | [wireguard-mesh-configs](https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh-configs) | private | 5 months ago |
@@ -1206,4 +1219,4 @@
 
 ---
 
-<sub>Auto-generated from GHCR API · <code>ghrc/src/fetch.ts</code> + <code>ghrc/src/generate-md.ts</code> · Dec 13, 2026</sub>
+<sub>Auto-generated from GHCR API · <code>ghrc/src/fetch.ts</code> + <code>ghrc/src/generate-md.ts</code> · Dec 15, 2026</sub>
