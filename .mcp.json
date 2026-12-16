@@ -1,0 +1,15 @@
+{
+  "_warning": "GENERATED — DO NOT EDIT. deploy-dotfiles.sh from _git-repos-master/0_claude-sot/mcp-policy.json .router (#2110).",
+  "_schema": "mcp-servers/v1",
+  "_doc": "Router only: agents load the fleet MCP router and search it (search_tools -> describe_tool -> call_tool). Every fleet server is behind it; its old names work as aliases. Bearer from AUTHELIA_BEARER_TOKEN / mcp-auth-headers.sh, never committed.",
+  "mcpServers": {
+    "cloudy-all-mcp": {
+      "type": "http",
+      "url": "https://c3-pvt.diegonmarcos.com/cloudy-all-mcp/mcp",
+      "headers": {
+        "Authorization": "Bearer ${AUTHELIA_BEARER_TOKEN:-}"
+      },
+      "headersHelper": "sh \"${CLAUDE_PROJECT_DIR:-.}/.claude/mcp-auth-headers.sh\""
+    }
+  }
+}
