@@ -7,7 +7,7 @@
   <a href="ghcr-byrepocodespc.md"><img src="https://img.shields.io/badge/%F0%9F%92%BB%20By%20Codespace-30363d?style=for-the-badge" alt="By Codespace" height="28"></a>
 </p>
 
-<p align="center"><sub><b>656</b> packages · <b>163.12 GB</b> total</sub></p>
+<p align="center"><sub><b>666</b> packages · <b>164.12 GB</b> total</sub></p>
 
 ```
         ╔══════════════════════════════════════════════════╗
@@ -258,7 +258,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-my-ai:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/vault-db-backup"><b>vault-db-backup</b></a> &nbsp;<img src="https://img.shields.io/badge/Private-gray?style=flat-square" alt="Private" height="18"> &nbsp;<sub>Published 2 days ago · 2 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/vault-db-backup"><b>vault-db-backup</b></a> &nbsp;<img src="https://img.shields.io/badge/Private-gray?style=flat-square" alt="Private" height="18"> &nbsp;<sub>Published 3 days ago · 2 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/vault-db-backup:latest
@@ -274,10 +274,10 @@ docker pull ghcr.io/diegonmarcos/vault-db-backup:latest
 
 ---
 
-### 📁 <a href="https://github.com/diegonmarcos/cloudy-t-infra">cloudy-t-infra</a> &nbsp;<sup>464 packages · 82.13 GB</sup>
+### 📁 <a href="https://github.com/diegonmarcos/cloudy-t-infra">cloudy-t-infra</a> &nbsp;<sup>474 packages · 83.14 GB</sup>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper"><b>agents-tmp-reaper</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 118 tags · linux/arm64 · 12.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper"><b>agents-tmp-reaper</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 128 tags · linux/arm64 · 12.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/agents-tmp-reaper:latest
@@ -285,18 +285,18 @@ docker pull ghcr.io/diegonmarcos/agents-tmp-reaper:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787332327`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1787332327) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787332081`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1787332081) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787331663`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1787331663) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777034279`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1777034279) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776941613`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1776941613) |
-| | *… +113 more SHA builds* | | |
-| ⚪ | *201 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795565012`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1795565012) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795564902`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1795564902) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795551873`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1795551873) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795450061`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1795450061) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795349731`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper/1795349731) |
+| | *… +123 more SHA builds* | | |
+| ⚪ | *229 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper-binaries"><b>agents-tmp-reaper-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 117 tags · linux/arm64 · 12.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/agents-tmp-reaper-binaries"><b>agents-tmp-reaper-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 127 tags · linux/arm64 · 12.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/agents-tmp-reaper-binaries:latest
@@ -304,12 +304,12 @@ docker pull ghcr.io/diegonmarcos/agents-tmp-reaper-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787332794`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1787332794) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787332309`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1787332309) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777034468`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1777034468) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776941840`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1776941840) |
-| | *… +113 more SHA builds* | | |
-| ⚪ | *116 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795565356`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1795565356) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795552248`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1795552248) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795450609`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1795450609) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795350067`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-binaries/1795350067) |
+| | *… +123 more SHA builds* | | |
+| ⚪ | *136 untagged image layers* | | |
 
 </details>
 
@@ -322,13 +322,13 @@ docker pull ghcr.io/diegonmarcos/agents-tmp-reaper-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787330598`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-configs/1787330598) |
-| ⚪ | *133 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795563596`](https://github.com/users/diegonmarcos/packages/container/agents-tmp-reaper-configs/1795563596) |
+| ⚪ | *144 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/alerts-api"><b>alerts-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 6 days ago · 14 tags · linux/amd64 · 50.2 MB · port 5000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/alerts-api"><b>alerts-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 16 tags · linux/amd64 · 50.2 MB · port 5000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/alerts-api:latest
@@ -336,18 +336,18 @@ docker pull ghcr.io/diegonmarcos/alerts-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 11, 2026 | [`1744705127`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1744705127) |
-| 🟢 | `3f2685a2527d` `latest` | Dec 11, 2026 | [`1744704755`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1744704755) |
+| 🟢 | `6606956b8d42` `latest` | Dec 18, 2026 | [`1794456522`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1794456522) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794137678`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1794137678) |
+| 🔹 | `61f289cf62e4` | Dec 18, 2026 | [`1794137848`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1794137848) |
+| 🔹 | `3f2685a2527d` | Dec 11, 2026 | [`1744704755`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1744704755) |
 | 🔹 | `8f4600394bd5` | Nov 13, 2026 | [`1558887056`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1558887056) |
-| 🔹 | `aad264d22849` | Nov 13, 2026 | [`1558463687`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1558463687) |
-| 🔹 | `8f9d961ba992` | Nov 13, 2026 | [`1557633449`](https://github.com/users/diegonmarcos/packages/container/alerts-api/1557633449) |
-| | *… +9 more SHA builds* | | |
-| ⚪ | *26 untagged image layers* | | |
+| | *… +11 more SHA builds* | | |
+| ⚪ | *31 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/alerts-api-binaries"><b>alerts-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 6 days ago · 25 tags · linux/amd64 · 50.2 MB · port 5000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/alerts-api-binaries"><b>alerts-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 27 tags · linux/amd64 · 50.2 MB · port 5000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/alerts-api-binaries:latest
@@ -355,17 +355,17 @@ docker pull ghcr.io/diegonmarcos/alerts-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `3f2685a2527d` `latest` | Dec 11, 2026 | [`1744705198`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1744705198) |
+| 🟢 | `6606956b8d42` `latest` | Dec 18, 2026 | [`1794456846`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1794456846) |
+| 🔹 | `61f289cf62e4` | Dec 18, 2026 | [`1794138174`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1794138174) |
+| 🔹 | `3f2685a2527d` | Dec 11, 2026 | [`1744705198`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1744705198) |
 | 🔹 | `8f4600394bd5` | Nov 13, 2026 | [`1558887506`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1558887506) |
-| 🔹 | `aad264d22849` | Nov 13, 2026 | [`1558464128`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1558464128) |
-| 🔹 | `8f9d961ba992` | Nov 13, 2026 | [`1557633885`](https://github.com/users/diegonmarcos/packages/container/alerts-api-binaries/1557633885) |
-| | *… +21 more SHA builds* | | |
-| ⚪ | *19 untagged image layers* | | |
+| | *… +23 more SHA builds* | | |
+| ⚪ | *23 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/alerts-api-configs"><b>alerts-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 6 days ago · 1 tags · linux/amd64 · 2.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/alerts-api-configs"><b>alerts-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/amd64 · 2.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/alerts-api-configs:latest
@@ -373,13 +373,13 @@ docker pull ghcr.io/diegonmarcos/alerts-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 11, 2026 | [`1744702661`](https://github.com/users/diegonmarcos/packages/container/alerts-api-configs/1744702661) |
-| ⚪ | *47 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794454576`](https://github.com/users/diegonmarcos/packages/container/alerts-api-configs/1794454576) |
+| ⚪ | *53 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/am-api"><b>am-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 6 tags · linux/arm64 · 110.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/am-api"><b>am-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 7 tags · linux/arm64 · 110.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/am-api:latest
@@ -387,18 +387,18 @@ docker pull ghcr.io/diegonmarcos/am-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788297754`](https://github.com/users/diegonmarcos/packages/container/am-api/1788297754) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1788297637`](https://github.com/users/diegonmarcos/packages/container/am-api/1788297637) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794130524`](https://github.com/users/diegonmarcos/packages/container/am-api/1794130524) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794130349`](https://github.com/users/diegonmarcos/packages/container/am-api/1794130349) |
+| 🔹 | `ef75bd75081c` | Dec 17, 2026 | [`1788297754`](https://github.com/users/diegonmarcos/packages/container/am-api/1788297754) |
 | 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787675484`](https://github.com/users/diegonmarcos/packages/container/am-api/1787675484) |
 | 🔹 | `fbe4e883486b` | Dec 14, 2026 | [`1761049719`](https://github.com/users/diegonmarcos/packages/container/am-api/1761049719) |
-| 🔹 | `42daa0bc32e4` | Dec 14, 2026 | [`1760948407`](https://github.com/users/diegonmarcos/packages/container/am-api/1760948407) |
-| | *… +1 more SHA builds* | | |
-| ⚪ | *17 untagged image layers* | | |
+| | *… +2 more SHA builds* | | |
+| ⚪ | *20 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/am-api-binaries"><b>am-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 5 tags · linux/arm64 · 110.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/am-api-binaries"><b>am-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 6 tags · linux/arm64 · 110.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/am-api-binaries:latest
@@ -406,12 +406,12 @@ docker pull ghcr.io/diegonmarcos/am-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788298143`](https://github.com/users/diegonmarcos/packages/container/am-api-binaries/1788298143) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794130800`](https://github.com/users/diegonmarcos/packages/container/am-api-binaries/1794130800) |
+| 🔹 | `ef75bd75081c` | Dec 17, 2026 | [`1788298143`](https://github.com/users/diegonmarcos/packages/container/am-api-binaries/1788298143) |
 | 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787675984`](https://github.com/users/diegonmarcos/packages/container/am-api-binaries/1787675984) |
 | 🔹 | `fbe4e883486b` | Dec 14, 2026 | [`1761050125`](https://github.com/users/diegonmarcos/packages/container/am-api-binaries/1761050125) |
-| 🔹 | `42daa0bc32e4` | Dec 14, 2026 | [`1760948607`](https://github.com/users/diegonmarcos/packages/container/am-api-binaries/1760948607) |
-| | *… +1 more SHA builds* | | |
-| ⚪ | *12 untagged image layers* | | |
+| | *… +2 more SHA builds* | | |
+| ⚪ | *14 untagged image layers* | | |
 
 </details>
 
@@ -424,13 +424,13 @@ docker pull ghcr.io/diegonmarcos/am-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788295793`](https://github.com/users/diegonmarcos/packages/container/am-api-configs/1788295793) |
-| ⚪ | *5 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794129100`](https://github.com/users/diegonmarcos/packages/container/am-api-configs/1794129100) |
+| ⚪ | *6 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/antigravity"><b>antigravity</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 12 tags · linux/arm64 · 838.9 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/antigravity"><b>antigravity</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 18 tags · linux/arm64 · 838.9 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/antigravity:latest
@@ -438,18 +438,18 @@ docker pull ghcr.io/diegonmarcos/antigravity:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787345395`](https://github.com/users/diegonmarcos/packages/container/antigravity/1787345395) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787345349`](https://github.com/users/diegonmarcos/packages/container/antigravity/1787345349) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787345334`](https://github.com/users/diegonmarcos/packages/container/antigravity/1787345334) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779050034`](https://github.com/users/diegonmarcos/packages/container/antigravity/1779050034) |
-| 🔹 | `d107b6a51e72` | Dec 16, 2026 | [`1778773206`](https://github.com/users/diegonmarcos/packages/container/antigravity/1778773206) |
-| | *… +7 more SHA builds* | | |
-| ⚪ | *32 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795575299`](https://github.com/users/diegonmarcos/packages/container/antigravity/1795575299) |
+| 🏷️ | `buildcache` | Dec 16, 2026 | [`1778773204`](https://github.com/users/diegonmarcos/packages/container/antigravity/1778773204) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795562555`](https://github.com/users/diegonmarcos/packages/container/antigravity/1795562555) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795460354`](https://github.com/users/diegonmarcos/packages/container/antigravity/1795460354) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795360127`](https://github.com/users/diegonmarcos/packages/container/antigravity/1795360127) |
+| | *… +13 more SHA builds* | | |
+| ⚪ | *45 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/antigravity-binaries"><b>antigravity-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 11 tags · linux/arm64 · 838.9 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/antigravity-binaries"><b>antigravity-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 17 tags · linux/arm64 · 838.9 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/antigravity-binaries:latest
@@ -457,12 +457,12 @@ docker pull ghcr.io/diegonmarcos/antigravity-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787345998`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1787345998) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787345966`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1787345966) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779050641`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1779050641) |
-| 🔹 | `d107b6a51e72` | Dec 16, 2026 | [`1778773729`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1778773729) |
-| | *… +7 more SHA builds* | | |
-| ⚪ | *27 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795575623`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1795575623) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795563127`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1795563127) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795460727`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1795460727) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795360430`](https://github.com/users/diegonmarcos/packages/container/antigravity-binaries/1795360430) |
+| | *… +13 more SHA builds* | | |
+| ⚪ | *40 untagged image layers* | | |
 
 </details>
 
@@ -475,13 +475,13 @@ docker pull ghcr.io/diegonmarcos/antigravity-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787343831`](https://github.com/users/diegonmarcos/packages/container/antigravity-configs/1787343831) |
-| ⚪ | *13 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795573917`](https://github.com/users/diegonmarcos/packages/container/antigravity-configs/1795573917) |
+| ⚪ | *20 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/auth-broker"><b>auth-broker</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 65 tags · linux/arm64 · 43.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/auth-broker"><b>auth-broker</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 66 tags · linux/arm64 · 43.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/auth-broker:latest
@@ -489,18 +489,18 @@ docker pull ghcr.io/diegonmarcos/auth-broker:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777037104`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1777037104) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794161086`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1794161086) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1777037009`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1777037009) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777037104`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1777037104) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776945229`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1776945229) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760835503`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1760835503) |
-| 🔹 | `7204b0a70814` | Dec 11, 2026 | [`1744939814`](https://github.com/users/diegonmarcos/packages/container/auth-broker/1744939814) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *168 untagged image layers* | | |
+| | *… +61 more SHA builds* | | |
+| ⚪ | *170 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/auth-broker-binaries"><b>auth-broker-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 64 tags · linux/arm64 · 43.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/auth-broker-binaries"><b>auth-broker-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 43.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/auth-broker-binaries:latest
@@ -508,17 +508,17 @@ docker pull ghcr.io/diegonmarcos/auth-broker-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777037317`](https://github.com/users/diegonmarcos/packages/container/auth-broker-binaries/1777037317) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794161295`](https://github.com/users/diegonmarcos/packages/container/auth-broker-binaries/1794161295) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777037317`](https://github.com/users/diegonmarcos/packages/container/auth-broker-binaries/1777037317) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776945446`](https://github.com/users/diegonmarcos/packages/container/auth-broker-binaries/1776945446) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760835697`](https://github.com/users/diegonmarcos/packages/container/auth-broker-binaries/1760835697) |
-| 🔹 | `7204b0a70814` | Dec 11, 2026 | [`1744940059`](https://github.com/users/diegonmarcos/packages/container/auth-broker-binaries/1744940059) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *119 untagged image layers* | | |
+| | *… +61 more SHA builds* | | |
+| ⚪ | *121 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/auth-broker-configs"><b>auth-broker-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/auth-broker-configs"><b>auth-broker-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/auth-broker-configs:latest
@@ -526,13 +526,13 @@ docker pull ghcr.io/diegonmarcos/auth-broker-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777036183`](https://github.com/users/diegonmarcos/packages/container/auth-broker-configs/1777036183) |
-| ⚪ | *79 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794160026`](https://github.com/users/diegonmarcos/packages/container/auth-broker-configs/1794160026) |
+| ⚪ | *80 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/authelia"><b>authelia</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 108 tags · linux/arm64 · 22.2 MB · port 9091</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/authelia"><b>authelia</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 113 tags · linux/arm64 · 22.2 MB · port 9091</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/authelia:latest
@@ -540,17 +540,17 @@ docker pull ghcr.io/diegonmarcos/authelia:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788078241`](https://github.com/users/diegonmarcos/packages/container/authelia/1788078241) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787336829`](https://github.com/users/diegonmarcos/packages/container/authelia/1787336829) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787335729`](https://github.com/users/diegonmarcos/packages/container/authelia/1787335729) |
-| 🔹 | `b6996f3ff415` | Dec 16, 2026 | [`1777424883`](https://github.com/users/diegonmarcos/packages/container/authelia/1777424883) |
-| | *… +104 more SHA builds* | | |
-| ⚪ | *243 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795568327`](https://github.com/users/diegonmarcos/packages/container/authelia/1795568327) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795555305`](https://github.com/users/diegonmarcos/packages/container/authelia/1795555305) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795453346`](https://github.com/users/diegonmarcos/packages/container/authelia/1795453346) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795352491`](https://github.com/users/diegonmarcos/packages/container/authelia/1795352491) |
+| | *… +109 more SHA builds* | | |
+| ⚪ | *254 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/authelia-binaries"><b>authelia-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 107 tags · linux/arm64 · 22.2 MB · port 9091</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/authelia-binaries"><b>authelia-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 112 tags · linux/arm64 · 22.2 MB · port 9091</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/authelia-binaries:latest
@@ -558,12 +558,12 @@ docker pull ghcr.io/diegonmarcos/authelia-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788078657`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1788078657) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787337633`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1787337633) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787336224`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1787336224) |
-| 🔹 | `b6996f3ff415` | Dec 16, 2026 | [`1777425095`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1777425095) |
-| | *… +103 more SHA builds* | | |
-| ⚪ | *159 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795568702`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1795568702) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795555692`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1795555692) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795453661`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1795453661) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795352826`](https://github.com/users/diegonmarcos/packages/container/authelia-binaries/1795352826) |
+| | *… +108 more SHA builds* | | |
+| ⚪ | *170 untagged image layers* | | |
 
 </details>
 
@@ -576,13 +576,13 @@ docker pull ghcr.io/diegonmarcos/authelia-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788076161`](https://github.com/users/diegonmarcos/packages/container/authelia-configs/1788076161) |
-| ⚪ | *474 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795566914`](https://github.com/users/diegonmarcos/packages/container/authelia-configs/1795566914) |
+| ⚪ | *480 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-borg"><b>backup-borg</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 104 tags · linux/arm64 · 3.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-borg"><b>backup-borg</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 110 tags · linux/arm64 · 3.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/backup-borg:latest
@@ -590,17 +590,17 @@ docker pull ghcr.io/diegonmarcos/backup-borg:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787312756`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1787312756) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787312142`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1787312142) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785835876`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1785835876) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777027036`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1777027036) |
-| | *… +100 more SHA builds* | | |
-| ⚪ | *215 untagged image layers* | | |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795536048`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1795536048) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795432863`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1795432863) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795336377`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1795336377) |
+| 🔹 | `6606956b8d42` | Dec 18, 2026 | [`1794473404`](https://github.com/users/diegonmarcos/packages/container/backup-borg/1794473404) |
+| | *… +106 more SHA builds* | | |
+| ⚪ | *234 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-borg-binaries"><b>backup-borg-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 103 tags · linux/arm64 · 3.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-borg-binaries"><b>backup-borg-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 109 tags · linux/arm64 · 3.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/backup-borg-binaries:latest
@@ -608,12 +608,12 @@ docker pull ghcr.io/diegonmarcos/backup-borg-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787313106`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1787313106) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787312673`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1787312673) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785836190`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1785836190) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777027231`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1777027231) |
-| | *… +99 more SHA builds* | | |
-| ⚪ | *161 untagged image layers* | | |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795536369`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1795536369) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795433177`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1795433177) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795336788`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1795336788) |
+| 🔹 | `6606956b8d42` | Dec 18, 2026 | [`1794473679`](https://github.com/users/diegonmarcos/packages/container/backup-borg-binaries/1794473679) |
+| | *… +105 more SHA builds* | | |
+| ⚪ | *180 untagged image layers* | | |
 
 </details>
 
@@ -626,13 +626,13 @@ docker pull ghcr.io/diegonmarcos/backup-borg-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787310829`](https://github.com/users/diegonmarcos/packages/container/backup-borg-configs/1787310829) |
-| ⚪ | *227 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795534522`](https://github.com/users/diegonmarcos/packages/container/backup-borg-configs/1795534522) |
+| ⚪ | *236 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-bup"><b>backup-bup</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 94 tags · linux/arm64 · 3.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-bup"><b>backup-bup</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 101 tags · linux/arm64 · 3.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/backup-bup:latest
@@ -640,17 +640,17 @@ docker pull ghcr.io/diegonmarcos/backup-bup:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787316563`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1787316563) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787314631`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1787314631) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786190671`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1786190671) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777027257`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1777027257) |
-| | *… +90 more SHA builds* | | |
-| ⚪ | *190 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795551018`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1795551018) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795539162`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1795539162) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795435744`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1795435744) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795336817`](https://github.com/users/diegonmarcos/packages/container/backup-bup/1795336817) |
+| | *… +97 more SHA builds* | | |
+| ⚪ | *205 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-bup-binaries"><b>backup-bup-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 93 tags · linux/arm64 · 3.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/backup-bup-binaries"><b>backup-bup-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 100 tags · linux/arm64 · 3.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/backup-bup-binaries:latest
@@ -658,12 +658,12 @@ docker pull ghcr.io/diegonmarcos/backup-bup-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787317003`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1787317003) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787315146`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1787315146) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786191009`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1786191009) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777027478`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1777027478) |
-| | *… +89 more SHA builds* | | |
-| ⚪ | *136 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795551326`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1795551326) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795539614`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1795539614) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795436285`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1795436285) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795337230`](https://github.com/users/diegonmarcos/packages/container/backup-bup-binaries/1795337230) |
+| | *… +96 more SHA builds* | | |
+| ⚪ | *151 untagged image layers* | | |
 
 </details>
 
@@ -676,8 +676,8 @@ docker pull ghcr.io/diegonmarcos/backup-bup-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787314753`](https://github.com/users/diegonmarcos/packages/container/backup-bup-configs/1787314753) |
-| ⚪ | *212 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795549329`](https://github.com/users/diegonmarcos/packages/container/backup-bup-configs/1795549329) |
+| ⚪ | *220 untagged image layers* | | |
 
 </details>
 
@@ -756,7 +756,7 @@ docker pull ghcr.io/diegonmarcos/c3-analytics-api-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-execd"><b>c3-execd</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 15 tags · linux/arm64 · 3.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-execd"><b>c3-execd</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 17 tags · linux/arm64 · 3.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-execd:latest
@@ -764,18 +764,18 @@ docker pull ghcr.io/diegonmarcos/c3-execd:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777034950`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1777034950) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794158877`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1794158877) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1777034108`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1777034108) |
+| 🔹 | `5a6f427c5502` | Dec 18, 2026 | [`1793860257`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1793860257) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777034950`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1777034950) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776941876`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1776941876) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760834722`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1760834722) |
-| 🔹 | `fb08eba38441` | Dec 14, 2026 | [`1760404978`](https://github.com/users/diegonmarcos/packages/container/c3-execd/1760404978) |
-| | *… +10 more SHA builds* | | |
-| ⚪ | *48 untagged image layers* | | |
+| | *… +12 more SHA builds* | | |
+| ⚪ | *53 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-execd-binaries"><b>c3-execd-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 14 tags · linux/arm64 · 3.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-execd-binaries"><b>c3-execd-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 16 tags · linux/arm64 · 3.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-execd-binaries:latest
@@ -783,17 +783,17 @@ docker pull ghcr.io/diegonmarcos/c3-execd-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777035145`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1777035145) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794159090`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1794159090) |
+| 🔹 | `5a6f427c5502` | Dec 18, 2026 | [`1793860469`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1793860469) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777035145`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1777035145) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776942075`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1776942075) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760834923`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1760834923) |
-| 🔹 | `fb08eba38441` | Dec 14, 2026 | [`1760405203`](https://github.com/users/diegonmarcos/packages/container/c3-execd-binaries/1760405203) |
-| | *… +10 more SHA builds* | | |
-| ⚪ | *37 untagged image layers* | | |
+| | *… +12 more SHA builds* | | |
+| ⚪ | *41 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-execd-configs"><b>c3-execd-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-execd-configs"><b>c3-execd-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-execd-configs:latest
@@ -801,8 +801,8 @@ docker pull ghcr.io/diegonmarcos/c3-execd-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777033978`](https://github.com/users/diegonmarcos/packages/container/c3-execd-configs/1777033978) |
-| ⚪ | *18 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794157808`](https://github.com/users/diegonmarcos/packages/container/c3-execd-configs/1794157808) |
+| ⚪ | *20 untagged image layers* | | |
 
 </details>
 
@@ -905,7 +905,7 @@ docker pull ghcr.io/diegonmarcos/c3-infra-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-api"><b>c3-public-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 244 tags · linux/arm64 · 122.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-api"><b>c3-public-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 263 tags · linux/arm64 · 122.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-public-api:latest
@@ -913,18 +913,18 @@ docker pull ghcr.io/diegonmarcos/c3-public-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787762487`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1787762487) |
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787762227`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1787762227) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787674500`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1787674500) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787671027`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1787671027) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787438903`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1787438903) |
-| | *… +239 more SHA builds* | | |
-| ⚪ | *632 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795868823`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1795868823) |
+| 🟢 | `bbb6c39702e1` `latest` | Dec 18, 2026 | [`1795868675`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1795868675) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795718906`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1795718906) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795537851`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1795537851) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795520387`](https://github.com/users/diegonmarcos/packages/container/c3-public-api/1795520387) |
+| | *… +258 more SHA builds* | | |
+| ⚪ | *699 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-api-binaries"><b>c3-public-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 243 tags · linux/arm64 · 122.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-api-binaries"><b>c3-public-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 262 tags · linux/arm64 · 122.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-public-api-binaries:latest
@@ -932,12 +932,12 @@ docker pull ghcr.io/diegonmarcos/c3-public-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787762663`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1787762663) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787674959`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1787674959) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787671527`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1787671527) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787439595`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1787439595) |
-| | *… +239 more SHA builds* | | |
-| ⚪ | *440 untagged image layers* | | |
+| 🟢 | `bbb6c39702e1` `latest` | Dec 18, 2026 | [`1795869098`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1795869098) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795719389`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1795719389) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795538270`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1795538270) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795520828`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-binaries/1795520828) |
+| | *… +258 more SHA builds* | | |
+| ⚪ | *485 untagged image layers* | | |
 
 </details>
 
@@ -950,13 +950,13 @@ docker pull ghcr.io/diegonmarcos/c3-public-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787757791`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-configs/1787757791) |
-| ⚪ | *523 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795864878`](https://github.com/users/diegonmarcos/packages/container/c3-public-api-configs/1795864878) |
+| ⚪ | *544 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-go-api"><b>c3-public-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 29 tags · linux/arm64 · 3.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-go-api"><b>c3-public-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 30 tags · linux/arm64 · 3.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-public-go-api:latest
@@ -964,18 +964,18 @@ docker pull ghcr.io/diegonmarcos/c3-public-go-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `1b1a2d0bb278` `latest` | Dec 16, 2026 | [`1778602853`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1778602853) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794134401`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1794134401) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1777017583`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1777017583) |
+| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778602853`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1778602853) |
 | 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777018207`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1777018207) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776924065`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1776924065) |
-| 🔹 | `d88e5edacf70` | Dec 14, 2026 | [`1761338475`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api/1761338475) |
-| | *… +24 more SHA builds* | | |
-| ⚪ | *112 untagged image layers* | | |
+| | *… +25 more SHA builds* | | |
+| ⚪ | *114 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-go-api-binaries"><b>c3-public-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 28 tags · linux/arm64 · 3.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-go-api-binaries"><b>c3-public-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 29 tags · linux/arm64 · 3.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-public-go-api-binaries:latest
@@ -983,17 +983,17 @@ docker pull ghcr.io/diegonmarcos/c3-public-go-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `1b1a2d0bb278` `latest` | Dec 16, 2026 | [`1778603293`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-binaries/1778603293) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794134667`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-binaries/1794134667) |
+| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778603293`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-binaries/1778603293) |
 | 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777018410`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-binaries/1777018410) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776924276`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-binaries/1776924276) |
-| 🔹 | `d88e5edacf70` | Dec 14, 2026 | [`1761338750`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-binaries/1761338750) |
-| | *… +24 more SHA builds* | | |
-| ⚪ | *89 untagged image layers* | | |
+| | *… +25 more SHA builds* | | |
+| ⚪ | *91 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-go-api-configs"><b>c3-public-go-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-public-go-api-configs"><b>c3-public-go-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-public-go-api-configs:latest
@@ -1001,8 +1001,8 @@ docker pull ghcr.io/diegonmarcos/c3-public-go-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1778600349`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-configs/1778600349) |
-| ⚪ | *40 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794133520`](https://github.com/users/diegonmarcos/packages/container/c3-public-go-api-configs/1794133520) |
+| ⚪ | *41 untagged image layers* | | |
 
 </details>
 
@@ -1105,7 +1105,7 @@ docker pull ghcr.io/diegonmarcos/c3-services-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay"><b>c3bot-relay</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 77 tags · linux/arm64 · 76.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay"><b>c3bot-relay</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 84 tags · linux/arm64 · 76.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3bot-relay:latest
@@ -1113,18 +1113,18 @@ docker pull ghcr.io/diegonmarcos/c3bot-relay:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787465345`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1787465345) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787465130`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1787465130) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787332730`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1787332730) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787332669`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1787332669) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777035227`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1777035227) |
-| | *… +72 more SHA builds* | | |
-| ⚪ | *260 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795749097`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1795749097) |
+| 🏷️ | `buildcache` | Dec 16, 2026 | [`1777034253`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1777034253) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795565125`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1795565125) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795552050`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1795552050) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795450068`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay/1795450068) |
+| | *… +79 more SHA builds* | | |
+| ⚪ | *278 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-binaries"><b>c3bot-relay-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 76 tags · linux/arm64 · 76.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-binaries"><b>c3bot-relay-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 83 tags · linux/arm64 · 76.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3bot-relay-binaries:latest
@@ -1132,12 +1132,12 @@ docker pull ghcr.io/diegonmarcos/c3bot-relay-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787465853`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1787465853) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787333244`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1787333244) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787333185`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1787333185) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777035432`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1777035432) |
-| | *… +72 more SHA builds* | | |
-| ⚪ | *177 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795749511`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1795749511) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795565475`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1795565475) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795552512`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1795552512) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795450570`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-binaries/1795450570) |
+| | *… +79 more SHA builds* | | |
+| ⚪ | *192 untagged image layers* | | |
 
 </details>
 
@@ -1150,13 +1150,13 @@ docker pull ghcr.io/diegonmarcos/c3bot-relay-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787463326`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-configs/1787463326) |
-| ⚪ | *98 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795747364`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-configs/1795747364) |
+| ⚪ | *106 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go"><b>c3bot-relay-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 35 tags · linux/arm64 · 3.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go"><b>c3bot-relay-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 37 tags · linux/arm64 · 3.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3bot-relay-go:latest
@@ -1164,18 +1164,18 @@ docker pull ghcr.io/diegonmarcos/c3bot-relay-go:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777036076`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1777036076) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794160310`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1794160310) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1777035044`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1777035044) |
+| 🔹 | `5a6f427c5502` | Dec 18, 2026 | [`1793860285`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1793860285) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777036076`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1777036076) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776943567`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1776943567) |
-| 🔹 | `fbe4e883486b` | Dec 14, 2026 | [`1761088447`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1761088447) |
-| 🔹 | `e51faf54ebe4` | Dec 14, 2026 | [`1761035566`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go/1761035566) |
-| | *… +30 more SHA builds* | | |
-| ⚪ | *149 untagged image layers* | | |
+| | *… +32 more SHA builds* | | |
+| ⚪ | *154 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-binaries"><b>c3bot-relay-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 34 tags · linux/arm64 · 3.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-binaries"><b>c3bot-relay-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 36 tags · linux/arm64 · 3.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3bot-relay-go-binaries:latest
@@ -1183,17 +1183,17 @@ docker pull ghcr.io/diegonmarcos/c3bot-relay-go-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777036274`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1777036274) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794160501`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1794160501) |
+| 🔹 | `5a6f427c5502` | Dec 18, 2026 | [`1793860442`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1793860442) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777036274`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1777036274) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776943720`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1776943720) |
-| 🔹 | `fbe4e883486b` | Dec 14, 2026 | [`1761088651`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1761088651) |
-| 🔹 | `e51faf54ebe4` | Dec 14, 2026 | [`1761035756`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-binaries/1761035756) |
-| | *… +30 more SHA builds* | | |
-| ⚪ | *107 untagged image layers* | | |
+| | *… +32 more SHA builds* | | |
+| ⚪ | *111 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-configs"><b>c3bot-relay-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3bot-relay-go-configs"><b>c3bot-relay-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3bot-relay-go-configs:latest
@@ -1201,13 +1201,13 @@ docker pull ghcr.io/diegonmarcos/c3bot-relay-go-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777035243`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-configs/1777035243) |
-| ⚪ | *51 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794159331`](https://github.com/users/diegonmarcos/packages/container/c3bot-relay-go-configs/1794159331) |
+| ⚪ | *53 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy"><b>caddy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 235 tags · linux/arm64 · 38.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy"><b>caddy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 237 tags · linux/arm64 · 38.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/caddy:latest
@@ -1215,18 +1215,18 @@ docker pull ghcr.io/diegonmarcos/caddy:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `9127fe40d9d5` `latest` | Dec 16, 2026 | [`1779049741`](https://github.com/users/diegonmarcos/packages/container/caddy/1779049741) |
-| 🏷️ | `buildcache` | Dec 16, 2026 | [`1779049473`](https://github.com/users/diegonmarcos/packages/container/caddy/1779049473) |
+| 🟢 | `2f2356302cab` `latest` | Dec 18, 2026 | [`1794748186`](https://github.com/users/diegonmarcos/packages/container/caddy/1794748186) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794382513`](https://github.com/users/diegonmarcos/packages/container/caddy/1794382513) |
+| 🔹 | `3e5ead634893` | Dec 18, 2026 | [`1794383307`](https://github.com/users/diegonmarcos/packages/container/caddy/1794383307) |
+| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779049741`](https://github.com/users/diegonmarcos/packages/container/caddy/1779049741) |
 | 🔹 | `d107b6a51e72` | Dec 16, 2026 | [`1778772561`](https://github.com/users/diegonmarcos/packages/container/caddy/1778772561) |
-| 🔹 | `9f1b6d58baec` | Dec 16, 2026 | [`1777656688`](https://github.com/users/diegonmarcos/packages/container/caddy/1777656688) |
-| 🔹 | `ddc7fb1035f0` | Dec 16, 2026 | [`1776897268`](https://github.com/users/diegonmarcos/packages/container/caddy/1776897268) |
-| | *… +230 more SHA builds* | | |
-| ⚪ | *446 untagged image layers* | | |
+| | *… +232 more SHA builds* | | |
+| ⚪ | *454 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy-binaries"><b>caddy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 192 tags · linux/arm64 · 38.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy-binaries"><b>caddy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 194 tags · linux/arm64 · 38.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/caddy-binaries:latest
@@ -1234,12 +1234,12 @@ docker pull ghcr.io/diegonmarcos/caddy-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `9127fe40d9d5` `latest` | Dec 16, 2026 | [`1779050295`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1779050295) |
+| 🟢 | `2f2356302cab` `latest` | Dec 18, 2026 | [`1794748569`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1794748569) |
+| 🔹 | `3e5ead634893` | Dec 18, 2026 | [`1794383610`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1794383610) |
+| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779050295`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1779050295) |
 | 🔹 | `d107b6a51e72` | Dec 16, 2026 | [`1778773209`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1778773209) |
-| 🔹 | `9f1b6d58baec` | Dec 16, 2026 | [`1777656936`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1777656936) |
-| 🔹 | `ddc7fb1035f0` | Dec 16, 2026 | [`1776897491`](https://github.com/users/diegonmarcos/packages/container/caddy-binaries/1776897491) |
-| | *… +188 more SHA builds* | | |
-| ⚪ | *245 untagged image layers* | | |
+| | *… +190 more SHA builds* | | |
+| ⚪ | *252 untagged image layers* | | |
 
 </details>
 
@@ -1311,7 +1311,7 @@ docker pull ghcr.io/diegonmarcos/caddy-l4-public-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy-public"><b>caddy-public</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 140 tags · linux/amd64 · 45.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy-public"><b>caddy-public</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 141 tags · linux/amd64 · 45.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/caddy-public:latest
@@ -1319,18 +1319,18 @@ docker pull ghcr.io/diegonmarcos/caddy-public:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `8af1ca504971` `latest` | Dec 17, 2026 | [`1786510215`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1786510215) |
+| 🟢 | `5a6f427c5502` `latest` | Dec 18, 2026 | [`1792488595`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1792488595) |
 | 🏷️ | `buildcache` | Dec 12, 2026 | [`1754769250`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1754769250) |
+| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786510215`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1786510215) |
 | 🔹 | `2cf3c9d97225` | Dec 15, 2026 | [`1774578934`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1774578934) |
 | 🔹 | `5a6c1b1dfc59` | Dec 12, 2026 | [`1754769335`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1754769335) |
-| 🔹 | `9816ffaf23b5` | Dec 12, 2026 | [`1754743377`](https://github.com/users/diegonmarcos/packages/container/caddy-public/1754743377) |
-| | *… +135 more SHA builds* | | |
-| ⚪ | *159 untagged image layers* | | |
+| | *… +136 more SHA builds* | | |
+| ⚪ | *161 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy-public-binaries"><b>caddy-public-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/amd64 · 45.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/caddy-public-binaries"><b>caddy-public-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 140 tags · linux/amd64 · 45.5 MB · port 2019, 443, 443/udp, 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/caddy-public-binaries:latest
@@ -1338,12 +1338,12 @@ docker pull ghcr.io/diegonmarcos/caddy-public-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `8af1ca504971` `latest` | Dec 17, 2026 | [`1786510660`](https://github.com/users/diegonmarcos/packages/container/caddy-public-binaries/1786510660) |
+| 🟢 | `5a6f427c5502` `latest` | Dec 18, 2026 | [`1792488883`](https://github.com/users/diegonmarcos/packages/container/caddy-public-binaries/1792488883) |
+| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786510660`](https://github.com/users/diegonmarcos/packages/container/caddy-public-binaries/1786510660) |
 | 🔹 | `2cf3c9d97225` | Dec 15, 2026 | [`1774579515`](https://github.com/users/diegonmarcos/packages/container/caddy-public-binaries/1774579515) |
 | 🔹 | `5a6c1b1dfc59` | Dec 12, 2026 | [`1754769501`](https://github.com/users/diegonmarcos/packages/container/caddy-public-binaries/1754769501) |
-| 🔹 | `9816ffaf23b5` | Dec 12, 2026 | [`1754743525`](https://github.com/users/diegonmarcos/packages/container/caddy-public-binaries/1754743525) |
-| | *… +135 more SHA builds* | | |
-| ⚪ | *131 untagged image layers* | | |
+| | *… +136 more SHA builds* | | |
+| ⚪ | *133 untagged image layers* | | |
 
 </details>
 
@@ -1356,13 +1356,13 @@ docker pull ghcr.io/diegonmarcos/caddy-public-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1786508053`](https://github.com/users/diegonmarcos/packages/container/caddy-public-configs/1786508053) |
-| ⚪ | *311 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1792487082`](https://github.com/users/diegonmarcos/packages/container/caddy-public-configs/1792487082) |
+| ⚪ | *314 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/calendar-radicale"><b>calendar-radicale</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/calendar-radicale"><b>calendar-radicale</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 146 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/calendar-radicale:latest
@@ -1370,17 +1370,17 @@ docker pull ghcr.io/diegonmarcos/calendar-radicale:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787485144`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1787485144) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787380815`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1787380815) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787375966`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1787375966) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777050787`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1777050787) |
-| | *… +135 more SHA builds* | | |
-| ⚪ | *196 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795769521`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1795769521) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795598583`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1795598583) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795587010`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1795587010) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795488594`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale/1795488594) |
+| | *… +142 more SHA builds* | | |
+| ⚪ | *211 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/calendar-radicale-binaries"><b>calendar-radicale-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/calendar-radicale-binaries"><b>calendar-radicale-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 146 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/calendar-radicale-binaries:latest
@@ -1388,12 +1388,12 @@ docker pull ghcr.io/diegonmarcos/calendar-radicale-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787485462`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1787485462) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787381520`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1787381520) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787376468`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1787376468) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777050961`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1777050961) |
-| | *… +135 more SHA builds* | | |
-| ⚪ | *196 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795769934`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1795769934) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795598905`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1795598905) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795587411`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1795587411) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795489001`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-binaries/1795489001) |
+| | *… +142 more SHA builds* | | |
+| ⚪ | *211 untagged image layers* | | |
 
 </details>
 
@@ -1406,13 +1406,13 @@ docker pull ghcr.io/diegonmarcos/calendar-radicale-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787483434`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-configs/1787483434) |
-| ⚪ | *212 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795768414`](https://github.com/users/diegonmarcos/packages/container/calendar-radicale-configs/1795768414) |
+| ⚪ | *220 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api"><b>capital-stack-finterm-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 69 tags · linux/arm64 · 35.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api"><b>capital-stack-finterm-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 76 tags · linux/arm64 · 35.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-finterm-api:latest
@@ -1420,18 +1420,18 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterm-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787481711`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1787481711) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787481475`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1787481475) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787374678`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1787374678) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787371038`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1787371038) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777047823`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1777047823) |
-| | *… +64 more SHA builds* | | |
-| ⚪ | *218 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795766746`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1795766746) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795378490`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1795378490) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795594423`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1795594423) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795584029`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1795584029) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795482337`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api/1795482337) |
+| | *… +71 more SHA builds* | | |
+| ⚪ | *239 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api-binaries"><b>capital-stack-finterm-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 68 tags · linux/arm64 · 35.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterm-api-binaries"><b>capital-stack-finterm-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 75 tags · linux/arm64 · 35.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-finterm-api-binaries:latest
@@ -1439,12 +1439,12 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterm-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787482046`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1787482046) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787375095`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1787375095) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787371649`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1787371649) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777047996`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1777047996) |
-| | *… +64 more SHA builds* | | |
-| ⚪ | *154 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795767110`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1795767110) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795594791`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1795594791) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795584281`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1795584281) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795482713`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-binaries/1795482713) |
+| | *… +71 more SHA builds* | | |
+| ⚪ | *169 untagged image layers* | | |
 
 </details>
 
@@ -1457,8 +1457,8 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterm-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787479973`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1787479973) |
-| ⚪ | *91 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795765213`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterm-api-configs/1795765213) |
+| ⚪ | *99 untagged image layers* | | |
 
 </details>
 
@@ -1514,7 +1514,7 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-api-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal-web-binaries"><b>capital-stack-finterminal-web-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 21.4 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal-web-binaries"><b>capital-stack-finterminal-web-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 72 tags · linux/arm64 · 21.4 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-web-binaries:latest
@@ -1522,18 +1522,18 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-web-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787481901`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1787481901) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795766894`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1795766894) |
 | 🏷️ | `buildcache` | Nov 13, 2026 | [`1556817848`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1556817848) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787376073`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1787376073) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787371896`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1787371896) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777048142`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1777048142) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *124 untagged image layers* | | |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795595276`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1795595276) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795584139`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1795584139) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795482392`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries/1795482392) |
+| | *… +67 more SHA builds* | | |
+| ⚪ | *139 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal-web-binaries-binaries"><b>capital-stack-finterminal-web-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 64 tags · linux/arm64 · 21.4 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal-web-binaries-binaries"><b>capital-stack-finterminal-web-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 71 tags · linux/arm64 · 21.4 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-web-binaries-binaries:latest
@@ -1541,12 +1541,12 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-web-binaries-binaries
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787482258`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1787482258) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787376543`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1787376543) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787372300`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1787372300) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777048299`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1777048299) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *117 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795767275`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1795767275) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795595528`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1795595528) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795584417`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1795584417) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795482776`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-binaries-binaries/1795482776) |
+| | *… +67 more SHA builds* | | |
+| ⚪ | *132 untagged image layers* | | |
 
 </details>
 
@@ -1559,13 +1559,13 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-web-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787480163`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-configs/1787480163) |
-| ⚪ | *79 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795765204`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal-web-configs/1795765204) |
+| ⚪ | *87 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-api"><b>capital-stack-news-gdelt-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 58 tags · linux/arm64 · 200.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-api"><b>capital-stack-news-gdelt-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 200.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-api:latest
@@ -1573,18 +1573,18 @@ docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787483882`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1787483882) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787483512`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1787483512) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787378569`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1787378569) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787374901`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1787374901) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777049366`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1777049366) |
-| | *… +53 more SHA builds* | | |
-| ⚪ | *132 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795769524`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1795769524) |
+| 🏷️ | `buildcache` | Dec 12, 2026 | [`1753870420`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1753870420) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795597991`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1795597991) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795586899`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1795586899) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795485622`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api/1795485622) |
+| | *… +60 more SHA builds* | | |
+| ⚪ | *150 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-api-binaries"><b>capital-stack-news-gdelt-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 57 tags · linux/arm64 · 200.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-api-binaries"><b>capital-stack-news-gdelt-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 64 tags · linux/arm64 · 200.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-api-binaries:latest
@@ -1592,12 +1592,12 @@ docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787484383`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1787484383) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787379055`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1787379055) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787375542`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1787375542) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777049511`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1777049511) |
-| | *… +53 more SHA builds* | | |
-| ⚪ | *101 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795769959`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1795769959) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795598382`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1795598382) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795587327`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1795587327) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795485946`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-binaries/1795485946) |
+| | *… +60 more SHA builds* | | |
+| ⚪ | *116 untagged image layers* | | |
 
 </details>
 
@@ -1610,13 +1610,13 @@ docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787482035`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-configs/1787482035) |
-| ⚪ | *66 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795768059`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-api-configs/1795768059) |
+| ⚪ | *74 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-go-api"><b>capital-stack-news-gdelt-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 11 tags · linux/arm64 · 4.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-go-api"><b>capital-stack-news-gdelt-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 12 tags · linux/arm64 · 4.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-go-api:latest
@@ -1624,18 +1624,18 @@ docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-go-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777049582`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1777049582) |
-| 🏷️ | `buildcache` | Dec 16, 2026 | [`1777048961`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1777048961) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794190255`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1794190255) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794190175`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1794190175) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777049582`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1777049582) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776962195`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1776962195) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760846053`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1760846053) |
-| 🔹 | `7204b0a70814` | Dec 11, 2026 | [`1744954653`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api/1744954653) |
-| | *… +6 more SHA builds* | | |
-| ⚪ | *34 untagged image layers* | | |
+| | *… +7 more SHA builds* | | |
+| ⚪ | *37 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-go-api-binaries"><b>capital-stack-news-gdelt-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 10 tags · linux/arm64 · 4.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-go-api-binaries"><b>capital-stack-news-gdelt-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 11 tags · linux/arm64 · 4.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-go-api-binaries:latest
@@ -1643,17 +1643,17 @@ docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-go-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777049740`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-binaries/1777049740) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794190412`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-binaries/1794190412) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777049740`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-binaries/1777049740) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776962437`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-binaries/1776962437) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760846343`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-binaries/1760846343) |
-| 🔹 | `7204b0a70814` | Dec 11, 2026 | [`1744954865`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-binaries/1744954865) |
-| | *… +6 more SHA builds* | | |
-| ⚪ | *24 untagged image layers* | | |
+| | *… +7 more SHA builds* | | |
+| ⚪ | *26 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-go-api-configs"><b>capital-stack-news-gdelt-go-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-news-gdelt-go-api-configs"><b>capital-stack-news-gdelt-go-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-go-api-configs:latest
@@ -1661,8 +1661,8 @@ docker pull ghcr.io/diegonmarcos/capital-stack-news-gdelt-go-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777048893`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-configs/1777048893) |
-| ⚪ | *11 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794189374`](https://github.com/users/diegonmarcos/packages/container/capital-stack-news-gdelt-go-api-configs/1794189374) |
+| ⚪ | *12 untagged image layers* | | |
 
 </details>
 
@@ -1781,7 +1781,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-unix:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-desk"><b>cgc-db-cloudy-h-webapps-desk</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 18 days ago · 1 tags · linux/amd64 · 55.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-desk"><b>cgc-db-cloudy-h-webapps-desk</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 19 days ago · 1 tags · linux/amd64 · 55.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps-desk:latest
@@ -1795,7 +1795,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps-desk:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-mob"><b>cgc-db-cloudy-h-webapps-mob</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 18 days ago · 1 tags · linux/amd64 · 30.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-mob"><b>cgc-db-cloudy-h-webapps-mob</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 19 days ago · 1 tags · linux/amd64 · 30.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps-mob:latest
@@ -1851,7 +1851,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-front-diegonmarcos:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-z-archived_projects-labtools"><b>cgc-db-z-archived_projects-labtools</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 25 days ago · 1 tags · linux/amd64 · 2.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-z-archived_projects-labtools"><b>cgc-db-z-archived_projects-labtools</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 26 days ago · 1 tags · linux/amd64 · 2.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-z-archived_projects-labtools:latest
@@ -1865,7 +1865,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-z-archived_projects-labtools:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost"><b>chat-mattermost</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 362 tags · linux/arm64 · 671.1 MB · port 8065, 8067, 8074, 8075</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost"><b>chat-mattermost</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 391 tags · linux/arm64 · 671.1 MB · port 8065, 8067, 8074, 8075</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/chat-mattermost:latest
@@ -1873,18 +1873,18 @@ docker pull ghcr.io/diegonmarcos/chat-mattermost:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787774283`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1787774283) |
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796128557`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1796128557) |
 | 🏷️ | `buildcache` | Dec 17, 2026 | [`1786005764`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1786005764) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787474373`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1787474373) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787359958`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1787359958) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787359306`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1787359306) |
-| | *… +357 more SHA builds* | | |
-| ⚪ | *480 untagged image layers* | | |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795986702`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1795986702) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795879737`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1795879737) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795759589`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost/1795759589) |
+| | *… +386 more SHA builds* | | |
+| ⚪ | *562 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost-binaries"><b>chat-mattermost-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 361 tags · linux/arm64 · 671.1 MB · port 8065, 8067, 8074, 8075</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost-binaries"><b>chat-mattermost-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 390 tags · linux/arm64 · 671.1 MB · port 8065, 8067, 8074, 8075</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/chat-mattermost-binaries:latest
@@ -1892,12 +1892,12 @@ docker pull ghcr.io/diegonmarcos/chat-mattermost-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787774825`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1787774825) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787474773`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1787474773) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787360377`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1787360377) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787359797`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1787359797) |
-| | *… +357 more SHA builds* | | |
-| ⚪ | *447 untagged image layers* | | |
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796128804`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1796128804) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795987119`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1795987119) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795880114`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1795880114) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795759976`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-binaries/1795759976) |
+| | *… +386 more SHA builds* | | |
+| ⚪ | *528 untagged image layers* | | |
 
 </details>
 
@@ -1910,13 +1910,13 @@ docker pull ghcr.io/diegonmarcos/chat-mattermost-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787772372`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-configs/1787772372) |
-| ⚪ | *574 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795984838`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-configs/1795984838) |
+| ⚪ | *612 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost-go"><b>chat-mattermost-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 26 tags · linux/arm64 · 3.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost-go"><b>chat-mattermost-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 28 tags · linux/arm64 · 3.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/chat-mattermost-go:latest
@@ -1924,18 +1924,18 @@ docker pull ghcr.io/diegonmarcos/chat-mattermost-go:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1786007754`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1786007754) |
-| 🟢 | `a9c97a97c07f` `latest` | Dec 17, 2026 | [`1786007492`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1786007492) |
+| 🟢 | `3da20d9b5b16` `latest` | Dec 18, 2026 | [`1794626601`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1794626601) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794626536`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1794626536) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794171414`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1794171414) |
+| 🔹 | `a9c97a97c07f` | Dec 17, 2026 | [`1786007492`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1786007492) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760840185`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1760840185) |
-| 🔹 | `0378d499f11a` | Dec 14, 2026 | [`1760562581`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1760562581) |
-| 🔹 | `1d457bc8939b` | Dec 14, 2026 | [`1760542050`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go/1760542050) |
-| | *… +21 more SHA builds* | | |
-| ⚪ | *104 untagged image layers* | | |
+| | *… +23 more SHA builds* | | |
+| ⚪ | *117 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost-go-binaries"><b>chat-mattermost-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 25 tags · linux/arm64 · 3.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/chat-mattermost-go-binaries"><b>chat-mattermost-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 27 tags · linux/arm64 · 3.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/chat-mattermost-go-binaries:latest
@@ -1943,12 +1943,12 @@ docker pull ghcr.io/diegonmarcos/chat-mattermost-go-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `a9c97a97c07f` `latest` | Dec 17, 2026 | [`1786007819`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1786007819) |
+| 🟢 | `3da20d9b5b16` `latest` | Dec 18, 2026 | [`1794626849`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1794626849) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794171655`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1794171655) |
+| 🔹 | `a9c97a97c07f` | Dec 17, 2026 | [`1786007819`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1786007819) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760840382`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1760840382) |
-| 🔹 | `0378d499f11a` | Dec 14, 2026 | [`1760562769`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1760562769) |
-| 🔹 | `1d457bc8939b` | Dec 14, 2026 | [`1760542347`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-binaries/1760542347) |
-| | *… +21 more SHA builds* | | |
-| ⚪ | *74 untagged image layers* | | |
+| | *… +23 more SHA builds* | | |
+| ⚪ | *83 untagged image layers* | | |
 
 </details>
 
@@ -1961,8 +1961,8 @@ docker pull ghcr.io/diegonmarcos/chat-mattermost-go-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1786004273`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-configs/1786004273) |
-| ⚪ | *35 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794625228`](https://github.com/users/diegonmarcos/packages/container/chat-mattermost-go-configs/1794625228) |
+| ⚪ | *39 untagged image layers* | | |
 
 </details>
 
@@ -1995,7 +1995,7 @@ docker pull ghcr.io/diegonmarcos/claude-openai-bridge-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/claude-superset-api"><b>claude-superset-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 222 tags · linux/arm64 · 593.7 MB · port 11436, 3117, 8788, 8789</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/claude-superset-api"><b>claude-superset-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 230 tags · linux/arm64 · 593.7 MB · port 11436, 3117, 8788, 8789</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/claude-superset-api:latest
@@ -2003,18 +2003,18 @@ docker pull ghcr.io/diegonmarcos/claude-superset-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787469915`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1787469915) |
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787469797`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1787469797) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787353498`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1787353498) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787352151`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1787352151) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779050594`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1779050594) |
-| | *… +217 more SHA builds* | | |
-| ⚪ | *377 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795753196`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1795753196) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795753114`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1795753114) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795579714`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1795579714) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795568985`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1795568985) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795465361`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api/1795465361) |
+| | *… +225 more SHA builds* | | |
+| ⚪ | *403 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/claude-superset-api-binaries"><b>claude-superset-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 222 tags · linux/arm64 · 593.7 MB · port 11436, 3117, 8788, 8789</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/claude-superset-api-binaries"><b>claude-superset-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 230 tags · linux/arm64 · 593.7 MB · port 11436, 3117, 8788, 8789</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/claude-superset-api-binaries:latest
@@ -2022,12 +2022,12 @@ docker pull ghcr.io/diegonmarcos/claude-superset-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787470325`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1787470325) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787353924`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1787353924) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787352705`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1787352705) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779051075`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1779051075) |
-| | *… +218 more SHA builds* | | |
-| ⚪ | *277 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795753694`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1795753694) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795580048`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1795580048) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795569458`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1795569458) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795465975`](https://github.com/users/diegonmarcos/packages/container/claude-superset-api-binaries/1795465975) |
+| | *… +226 more SHA builds* | | |
+| ⚪ | *297 untagged image layers* | | |
 
 </details>
 
@@ -2107,7 +2107,7 @@ docker pull ghcr.io/diegonmarcos/cloud-cgc-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp"><b>cloud-cgc-pub-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 451 tags · linux/arm64 · 373.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp"><b>cloud-cgc-pub-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 479 tags · linux/arm64 · 374.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-cgc-pub-mcp:latest
@@ -2115,18 +2115,18 @@ docker pull ghcr.io/diegonmarcos/cloud-cgc-pub-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1788009941`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1788009941) |
-| 🟢 | `f9c2e9d97819` `latest` | Dec 17, 2026 | [`1788009251`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1788009251) |
-| 🔹 | `d55e6b3a2205` | Dec 17, 2026 | [`1787779061`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1787779061) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787466227`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1787466227) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787353960`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1787353960) |
-| | *… +446 more SHA builds* | | |
-| ⚪ | *919 untagged image layers* | | |
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796125825`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1796125825) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795983093`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1795983093) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795983199`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1795983199) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795883811`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1795883811) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795755525`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp/1795755525) |
+| | *… +474 more SHA builds* | | |
+| ⚪ | *1026 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-binaries"><b>cloud-cgc-pub-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 450 tags · linux/arm64 · 373.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-cgc-pub-mcp-binaries"><b>cloud-cgc-pub-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 478 tags · linux/arm64 · 374.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-cgc-pub-mcp-binaries:latest
@@ -2134,12 +2134,12 @@ docker pull ghcr.io/diegonmarcos/cloud-cgc-pub-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `f9c2e9d97819` `latest` | Dec 17, 2026 | [`1788009852`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1788009852) |
-| 🔹 | `d55e6b3a2205` | Dec 17, 2026 | [`1787779891`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1787779891) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787466573`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1787466573) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787354550`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1787354550) |
-| | *… +446 more SHA builds* | | |
-| ⚪ | *672 untagged image layers* | | |
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796126505`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1796126505) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795983602`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1795983602) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795884235`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1795884235) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795756053`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-binaries/1795756053) |
+| | *… +474 more SHA builds* | | |
+| ⚪ | *746 untagged image layers* | | |
 
 </details>
 
@@ -2152,13 +2152,13 @@ docker pull ghcr.io/diegonmarcos/cloud-cgc-pub-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788000116`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-configs/1788000116) |
-| ⚪ | *616 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1796123743`](https://github.com/users/diegonmarcos/packages/container/cloud-cgc-pub-mcp-configs/1796123743) |
+| ⚪ | *650 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-data-reports"><b>cloud-data-reports</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1416 tags · linux/amd64, linux/arm64 · 220.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-data-reports"><b>cloud-data-reports</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1509 tags · linux/amd64, linux/arm64 · 220.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-data-reports:latest
@@ -2166,9 +2166,102 @@ docker pull ghcr.io/diegonmarcos/cloud-data-reports:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `src-318189f` `3d2926c` `latest` | Dec 17, 2026 | [`1788336961`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788336961) |
-| 🏷️ | `3d2926c-amd64` `amd64` | Dec 17, 2026 | [`1788318892`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788318892) |
-| 🏷️ | `3d2926c-arm64` `arm64` | Dec 17, 2026 | [`1788298887`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788298887) |
+| 🟢 | `src-d7422b0` `3454794` `latest` | Dec 18, 2026 | [`1796100141`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1796100141) |
+| 🏷️ | `3454794-amd64` `amd64` | Dec 18, 2026 | [`1796095109`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1796095109) |
+| 🏷️ | `3454794-arm64` `arm64` | Dec 18, 2026 | [`1796093952`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1796093952) |
+| 🏷️ | `src-1ced289` | Dec 18, 2026 | [`1795958320`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795958320) |
+| 🏷️ | `src-e34dac7` `bbb6c39` | Dec 18, 2026 | [`1795867415`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795867415) |
+| 🏷️ | `bbb6c39-amd64` | Dec 18, 2026 | [`1795860897`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795860897) |
+| 🏷️ | `bbb6c39-arm64` | Dec 18, 2026 | [`1795844803`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795844803) |
+| 🏷️ | `src-6d1d8fd` | Dec 18, 2026 | [`1795775913`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795775913) |
+| 🏷️ | `src-8b09d14` `e19d59c` | Dec 18, 2026 | [`1795681836`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795681836) |
+| 🏷️ | `e19d59c-amd64` | Dec 18, 2026 | [`1795653549`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795653549) |
+| 🏷️ | `e19d59c-arm64` | Dec 18, 2026 | [`1795585146`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795585146) |
+| 🏷️ | `src-3625266` `0e04b69` | Dec 18, 2026 | [`1795419490`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795419490) |
+| 🏷️ | `0e04b69-amd64` | Dec 18, 2026 | [`1795415729`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795415729) |
+| 🏷️ | `0e04b69-arm64` | Dec 18, 2026 | [`1795408649`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795408649) |
+| 🏷️ | `src-b41ce97` `fd3e56d` | Dec 18, 2026 | [`1795376282`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795376282) |
+| 🏷️ | `fd3e56d-amd64` | Dec 18, 2026 | [`1795371976`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795371976) |
+| 🏷️ | `fd3e56d-arm64` | Dec 18, 2026 | [`1795364761`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795364761) |
+| 🏷️ | `src-fb49d47` `627d60c` | Dec 18, 2026 | [`1795326499`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795326499) |
+| 🏷️ | `627d60c-amd64` | Dec 18, 2026 | [`1795314398`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795314398) |
+| 🏷️ | `627d60c-arm64` | Dec 18, 2026 | [`1795304790`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795304790) |
+| 🏷️ | `src-ffb012b` `bee3c11` | Dec 18, 2026 | [`1795260303`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795260303) |
+| 🏷️ | `bee3c11-amd64` | Dec 18, 2026 | [`1795256523`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795256523) |
+| 🏷️ | `bee3c11-arm64` | Dec 18, 2026 | [`1795249651`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795249651) |
+| 🏷️ | `src-6fa11bd` `0c57b49` | Dec 18, 2026 | [`1795176598`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795176598) |
+| 🏷️ | `0c57b49-amd64` | Dec 18, 2026 | [`1795172572`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795172572) |
+| 🏷️ | `0c57b49-arm64` | Dec 18, 2026 | [`1795162538`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795162538) |
+| 🏷️ | `src-5f47f68` `a65bb6f` | Dec 18, 2026 | [`1795067676`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795067676) |
+| 🏷️ | `a65bb6f-amd64` | Dec 18, 2026 | [`1795063585`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795063585) |
+| 🏷️ | `a65bb6f-arm64` | Dec 18, 2026 | [`1795049085`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795049085) |
+| 🏷️ | `src-f8964a2` | Dec 18, 2026 | [`1795021783`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1795021783) |
+| 🏷️ | `src-84f44ce` | Dec 18, 2026 | [`1794973628`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794973628) |
+| 🏷️ | `src-3323c51` `2f23563` | Dec 18, 2026 | [`1794924478`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794924478) |
+| 🏷️ | `2f23563-amd64` | Dec 18, 2026 | [`1794918111`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794918111) |
+| 🏷️ | `2f23563-arm64` | Dec 18, 2026 | [`1794916774`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794916774) |
+| 🏷️ | `src-f9e417f` | Dec 18, 2026 | [`1794800929`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794800929) |
+| 🏷️ | `src-60763bc` `08d7cbe` | Dec 18, 2026 | [`1794689009`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794689009) |
+| 🏷️ | `08d7cbe-arm64` | Dec 18, 2026 | [`1794684661`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794684661) |
+| 🏷️ | `08d7cbe-amd64` | Dec 18, 2026 | [`1794682922`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794682922) |
+| 🏷️ | `src-b5f40a4` `3da20d9` | Dec 18, 2026 | [`1794649765`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794649765) |
+| 🏷️ | `3da20d9-arm64` | Dec 18, 2026 | [`1794645255`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794645255) |
+| 🏷️ | `3da20d9-amd64` | Dec 18, 2026 | [`1794643279`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794643279) |
+| 🏷️ | `src-6b5e874` `47a4fcd` | Dec 18, 2026 | [`1794564101`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794564101) |
+| 🏷️ | `47a4fcd-amd64` | Dec 18, 2026 | [`1794559554`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794559554) |
+| 🏷️ | `47a4fcd-arm64` | Dec 18, 2026 | [`1794538668`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794538668) |
+| 🏷️ | `src-ba6af3d` `6606956` | Dec 18, 2026 | [`1794452878`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794452878) |
+| 🏷️ | `6606956-amd64` | Dec 18, 2026 | [`1794449470`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794449470) |
+| 🏷️ | `6606956-arm64` | Dec 18, 2026 | [`1794440662`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794440662) |
+| 🏷️ | `3e5ead6-amd64` | Dec 18, 2026 | [`1794394237`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794394237) |
+| 🏷️ | `src-58dd739` `3e5ead6` | Dec 18, 2026 | [`1794365700`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794365700) |
+| 🏷️ | `3e5ead6-arm64` | Dec 18, 2026 | [`1794354481`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794354481) |
+| 🏷️ | `src-4bdbe0a` `ff807c5` | Dec 18, 2026 | [`1794322833`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794322833) |
+| 🏷️ | `ff807c5-amd64` | Dec 18, 2026 | [`1794306789`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794306789) |
+| 🏷️ | `ff807c5-arm64` | Dec 18, 2026 | [`1794298810`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794298810) |
+| 🏷️ | `src-f81cca3` `610d787` | Dec 18, 2026 | [`1794214324`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794214324) |
+| 🏷️ | `610d787-amd64` | Dec 18, 2026 | [`1794200129`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794200129) |
+| 🏷️ | `610d787-arm64` | Dec 18, 2026 | [`1794190981`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794190981) |
+| 🏷️ | `src-fa2dfcd` `5eba3ba` | Dec 18, 2026 | [`1794166025`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794166025) |
+| 🏷️ | `5eba3ba-amd64` | Dec 18, 2026 | [`1794148434`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794148434) |
+| 🏷️ | `5eba3ba-arm64` | Dec 18, 2026 | [`1794127151`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794127151) |
+| 🏷️ | `src-0be9fa6` `5a0f7b5` | Dec 18, 2026 | [`1794054012`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794054012) |
+| 🏷️ | `5a0f7b5-amd64` | Dec 18, 2026 | [`1794040949`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794040949) |
+| 🏷️ | `5a0f7b5-arm64` | Dec 18, 2026 | [`1794008844`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1794008844) |
+| 🏷️ | `src-09c099c` `37928a6` | Dec 18, 2026 | [`1793959666`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1793959666) |
+| 🏷️ | `37928a6-amd64` | Dec 18, 2026 | [`1793952898`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1793952898) |
+| 🏷️ | `37928a6-arm64` | Dec 18, 2026 | [`1793943918`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1793943918) |
+| 🏷️ | `src-b855a88` `ffb4391` | Dec 17, 2026 | [`1790428750`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1790428750) |
+| 🏷️ | `ffb4391-amd64` | Dec 17, 2026 | [`1790424273`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1790424273) |
+| 🏷️ | `ffb4391-arm64` | Dec 17, 2026 | [`1790421813`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1790421813) |
+| 🏷️ | `src-5872288` `53feac5` | Dec 17, 2026 | [`1789850394`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789850394) |
+| 🏷️ | `53feac5-amd64` | Dec 17, 2026 | [`1789846175`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789846175) |
+| 🏷️ | `53feac5-arm64` | Dec 17, 2026 | [`1789842188`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789842188) |
+| 🏷️ | `src-7939eaa` `d25dcd6` | Dec 17, 2026 | [`1789528166`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789528166) |
+| 🏷️ | `d25dcd6-amd64` | Dec 17, 2026 | [`1789493363`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789493363) |
+| 🏷️ | `d25dcd6-arm64` | Dec 17, 2026 | [`1789483529`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789483529) |
+| 🏷️ | `src-5f662dc` `14baa56` | Dec 17, 2026 | [`1789051053`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789051053) |
+| 🏷️ | `14baa56-amd64` | Dec 17, 2026 | [`1789044305`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789044305) |
+| 🏷️ | `14baa56-arm64` | Dec 17, 2026 | [`1789034566`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1789034566) |
+| 🏷️ | `src-80795f3` `3408e03` | Dec 17, 2026 | [`1788903811`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788903811) |
+| 🏷️ | `3408e03-amd64` | Dec 17, 2026 | [`1788898473`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788898473) |
+| 🏷️ | `3408e03-arm64` | Dec 17, 2026 | [`1788886640`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788886640) |
+| 🏷️ | `src-7c096e9` | Dec 17, 2026 | [`1788842971`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788842971) |
+| 🏷️ | `src-8ad9fbc` `471bc67` | Dec 17, 2026 | [`1788743088`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788743088) |
+| 🏷️ | `471bc67-amd64` | Dec 17, 2026 | [`1788738283`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788738283) |
+| 🏷️ | `471bc67-arm64` | Dec 17, 2026 | [`1788728001`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788728001) |
+| 🏷️ | `src-90845dc` `cf4319f` | Dec 17, 2026 | [`1788689043`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788689043) |
+| 🏷️ | `cf4319f-amd64` | Dec 17, 2026 | [`1788683968`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788683968) |
+| 🏷️ | `cf4319f-arm64` | Dec 17, 2026 | [`1788682041`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788682041) |
+| 🏷️ | `src-d9d5955` `e1cba2c` | Dec 17, 2026 | [`1788479515`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788479515) |
+| 🏷️ | `e1cba2c-amd64` | Dec 17, 2026 | [`1788472223`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788472223) |
+| 🏷️ | `e1cba2c-arm64` | Dec 17, 2026 | [`1788463647`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788463647) |
+| 🏷️ | `src-5272d3f` `30d29b6` | Dec 17, 2026 | [`1788394824`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788394824) |
+| 🏷️ | `30d29b6-amd64` | Dec 17, 2026 | [`1788388362`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788388362) |
+| 🏷️ | `30d29b6-arm64` | Dec 17, 2026 | [`1788376824`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788376824) |
+| 🏷️ | `src-318189f` `3d2926c` | Dec 17, 2026 | [`1788336961`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788336961) |
+| 🏷️ | `3d2926c-amd64` | Dec 17, 2026 | [`1788318892`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788318892) |
+| 🏷️ | `3d2926c-arm64` | Dec 17, 2026 | [`1788298887`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788298887) |
 | 🏷️ | `src-0d38c5a` `ef75bd7` | Dec 17, 2026 | [`1788244240`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788244240) |
 | 🏷️ | `ef75bd7-amd64` | Dec 17, 2026 | [`1788204158`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788204158) |
 | 🏷️ | `ef75bd7-arm64` | Dec 17, 2026 | [`1788192234`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1788192234) |
@@ -3582,12 +3675,12 @@ docker pull ghcr.io/diegonmarcos/cloud-data-reports:latest
 | 🏷️ | `src-dc0fc5e` `24130e3` | Oct 17, 2026 | [`1401962378`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1401962378) |
 | 🏷️ | `24130e3-amd64` | Oct 17, 2026 | [`1401960654`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1401960654) |
 | 🏷️ | `24130e3-arm64` | Oct 17, 2026 | [`1401958471`](https://github.com/users/diegonmarcos/packages/container/cloud-data-reports/1401958471) |
-| ⚪ | *1036 untagged image layers* | | |
+| ⚪ | *1136 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp"><b>cloud-drive-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 181 tags · linux/arm64 · 304.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp"><b>cloud-drive-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 181 tags · linux/arm64 · 304.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-drive-mcp:latest
@@ -3606,7 +3699,7 @@ docker pull ghcr.io/diegonmarcos/cloud-drive-mcp:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp-binaries"><b>cloud-drive-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 180 tags · linux/arm64 · 304.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp-binaries"><b>cloud-drive-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 180 tags · linux/arm64 · 304.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-drive-mcp-binaries:latest
@@ -3624,7 +3717,7 @@ docker pull ghcr.io/diegonmarcos/cloud-drive-mcp-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp-configs"><b>cloud-drive-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive-mcp-configs"><b>cloud-drive-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-drive-mcp-configs:latest
@@ -3638,7 +3731,7 @@ docker pull ghcr.io/diegonmarcos/cloud-drive-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-infra-mcp"><b>cloud-infra-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 377 tags · linux/arm64 · 532.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-infra-mcp"><b>cloud-infra-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 399 tags · linux/arm64 · 532.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-infra-mcp:latest
@@ -3646,18 +3739,18 @@ docker pull ghcr.io/diegonmarcos/cloud-infra-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1788012937`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1788012937) |
-| 🟢 | `f9c2e9d97819` `latest` | Dec 17, 2026 | [`1788012435`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1788012435) |
-| 🔹 | `d55e6b3a2205` | Dec 17, 2026 | [`1787769302`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1787769302) |
-| 🔹 | `f5b7d99e81a2` | Dec 17, 2026 | [`1787694145`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1787694145) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787681325`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1787681325) |
-| | *… +372 more SHA builds* | | |
-| ⚪ | *911 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795879393`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1795879393) |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795879339`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1795879339) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795875356`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1795875356) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795729944`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1795729944) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795541338`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp/1795541338) |
+| | *… +394 more SHA builds* | | |
+| ⚪ | *992 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-infra-mcp-binaries"><b>cloud-infra-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 376 tags · linux/arm64 · 532.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-infra-mcp-binaries"><b>cloud-infra-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 398 tags · linux/arm64 · 532.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-infra-mcp-binaries:latest
@@ -3665,12 +3758,12 @@ docker pull ghcr.io/diegonmarcos/cloud-infra-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `f9c2e9d97819` `latest` | Dec 17, 2026 | [`1788012951`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1788012951) |
-| 🔹 | `d55e6b3a2205` | Dec 17, 2026 | [`1787770079`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1787770079) |
-| 🔹 | `f5b7d99e81a2` | Dec 17, 2026 | [`1787694667`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1787694667) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787681755`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1787681755) |
-| | *… +372 more SHA builds* | | |
-| ⚪ | *637 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795879726`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1795879726) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795875736`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1795875736) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795730377`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1795730377) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795541633`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-binaries/1795541633) |
+| | *… +394 more SHA builds* | | |
+| ⚪ | *691 untagged image layers* | | |
 
 </details>
 
@@ -3683,13 +3776,13 @@ docker pull ghcr.io/diegonmarcos/cloud-infra-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787999946`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-configs/1787999946) |
-| ⚪ | *542 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795864762`](https://github.com/users/diegonmarcos/packages/container/cloud-infra-mcp-configs/1795864762) |
+| ⚪ | *567 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mail-mcp"><b>cloud-mail-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 313 tags · linux/arm64 · 134.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mail-mcp"><b>cloud-mail-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 313 tags · linux/arm64 · 134.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-mail-mcp:latest
@@ -3708,7 +3801,7 @@ docker pull ghcr.io/diegonmarcos/cloud-mail-mcp:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mail-mcp-binaries"><b>cloud-mail-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 312 tags · linux/arm64 · 134.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mail-mcp-binaries"><b>cloud-mail-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 312 tags · linux/arm64 · 134.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-mail-mcp-binaries:latest
@@ -3726,7 +3819,7 @@ docker pull ghcr.io/diegonmarcos/cloud-mail-mcp-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mail-mcp-configs"><b>cloud-mail-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mail-mcp-configs"><b>cloud-mail-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-mail-mcp-configs:latest
@@ -3740,7 +3833,7 @@ docker pull ghcr.io/diegonmarcos/cloud-mail-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mattermost-mcp"><b>cloud-mattermost-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 22 days ago · 256 tags · linux/arm64 · 105.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mattermost-mcp"><b>cloud-mattermost-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 23 days ago · 256 tags · linux/arm64 · 105.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-mattermost-mcp:latest
@@ -3759,7 +3852,7 @@ docker pull ghcr.io/diegonmarcos/cloud-mattermost-mcp:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mattermost-mcp-binaries"><b>cloud-mattermost-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 22 days ago · 255 tags · linux/arm64 · 105.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mattermost-mcp-binaries"><b>cloud-mattermost-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 23 days ago · 255 tags · linux/arm64 · 105.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-mattermost-mcp-binaries:latest
@@ -3777,7 +3870,7 @@ docker pull ghcr.io/diegonmarcos/cloud-mattermost-mcp-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mattermost-mcp-configs"><b>cloud-mattermost-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 22 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-mattermost-mcp-configs"><b>cloud-mattermost-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 23 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-mattermost-mcp-configs:latest
@@ -3791,7 +3884,7 @@ docker pull ghcr.io/diegonmarcos/cloud-mattermost-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-api"><b>cloud-me-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 138 tags · linux/amd64 · 110.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-api"><b>cloud-me-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 144 tags · linux/amd64 · 110.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me-api:latest
@@ -3799,18 +3892,18 @@ docker pull ghcr.io/diegonmarcos/cloud-me-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787430411`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1787430411) |
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787430247`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1787430247) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783441031`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1783441031) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777073422`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1777073422) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947742`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1776947742) |
-| | *… +133 more SHA builds* | | |
-| ⚪ | *413 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795620432`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1795620432) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795620413`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1795620413) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555259`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1795555259) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795526557`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1795526557) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795321364`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api/1795321364) |
+| | *… +139 more SHA builds* | | |
+| ⚪ | *435 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-api-binaries"><b>cloud-me-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 137 tags · linux/amd64 · 110.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-api-binaries"><b>cloud-me-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 143 tags · linux/amd64 · 110.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me-api-binaries:latest
@@ -3818,12 +3911,12 @@ docker pull ghcr.io/diegonmarcos/cloud-me-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787430811`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1787430811) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783441418`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1783441418) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777073591`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1777073591) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947947`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1776947947) |
-| | *… +133 more SHA builds* | | |
-| ⚪ | *278 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795620891`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1795620891) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555719`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1795555719) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795526868`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1795526868) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795321917`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-binaries/1795321917) |
+| | *… +139 more SHA builds* | | |
+| ⚪ | *293 untagged image layers* | | |
 
 </details>
 
@@ -3836,13 +3929,13 @@ docker pull ghcr.io/diegonmarcos/cloud-me-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787426355`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-configs/1787426355) |
-| ⚪ | *406 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795617690`](https://github.com/users/diegonmarcos/packages/container/cloud-me-api-configs/1795617690) |
+| ⚪ | *430 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-cgc-pvt-graph-api"><b>cloud-me-cgc-pvt-graph-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 57 tags · linux/arm64 · 28.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-cgc-pvt-graph-api"><b>cloud-me-cgc-pvt-graph-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 67 tags · linux/arm64 · 28.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me-cgc-pvt-graph-api:latest
@@ -3850,17 +3943,17 @@ docker pull ghcr.io/diegonmarcos/cloud-me-cgc-pvt-graph-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787469603`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1787469603) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787349537`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1787349537) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787347798`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1787347798) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777041541`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1777041541) |
-| | *… +53 more SHA builds* | | |
-| ⚪ | *104 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795752863`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1795752863) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795578234`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1795578234) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795565268`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1795565268) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795462231`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api/1795462231) |
+| | *… +63 more SHA builds* | | |
+| ⚪ | *125 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-cgc-pvt-graph-api-binaries"><b>cloud-me-cgc-pvt-graph-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 57 tags · linux/arm64 · 28.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-cgc-pvt-graph-api-binaries"><b>cloud-me-cgc-pvt-graph-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 67 tags · linux/arm64 · 28.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me-cgc-pvt-graph-api-binaries:latest
@@ -3868,12 +3961,12 @@ docker pull ghcr.io/diegonmarcos/cloud-me-cgc-pvt-graph-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787470084`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1787470084) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787349945`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1787349945) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787348278`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1787348278) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777041721`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1777041721) |
-| | *… +53 more SHA builds* | | |
-| ⚪ | *104 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795753329`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1795753329) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795578643`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1795578643) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795565646`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1795565646) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795462663`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-binaries/1795462663) |
+| | *… +63 more SHA builds* | | |
+| ⚪ | *125 untagged image layers* | | |
 
 </details>
 
@@ -3886,13 +3979,13 @@ docker pull ghcr.io/diegonmarcos/cloud-me-cgc-pvt-graph-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787467599`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-configs/1787467599) |
-| ⚪ | *66 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795751089`](https://github.com/users/diegonmarcos/packages/container/cloud-me-cgc-pvt-graph-api-configs/1795751089) |
+| ⚪ | *77 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-go-api"><b>cloud-me-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 16 tags · linux/amd64 · 63.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-go-api"><b>cloud-me-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 19 tags · linux/amd64 · 63.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me-go-api:latest
@@ -3900,18 +3993,18 @@ docker pull ghcr.io/diegonmarcos/cloud-me-go-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787734973`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1787734973) |
-| 🟢 | `6c1a6643f09b` `latest` | Dec 17, 2026 | [`1787734741`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1787734741) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783440850`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1783440850) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777073396`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1777073396) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947633`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1776947633) |
-| | *… +11 more SHA builds* | | |
-| ⚪ | *48 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795864966`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1795864966) |
+| 🟢 | `bbb6c39702e1` `latest` | Dec 18, 2026 | [`1795864615`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1795864615) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795322436`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1795322436) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794160791`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1794160791) |
+| 🔹 | `6c1a6643f09b` | Dec 17, 2026 | [`1787734741`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api/1787734741) |
+| | *… +14 more SHA builds* | | |
+| ⚪ | *57 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-go-api-binaries"><b>cloud-me-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 15 tags · linux/amd64 · 63.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me-go-api-binaries"><b>cloud-me-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 18 tags · linux/amd64 · 63.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me-go-api-binaries:latest
@@ -3919,12 +4012,12 @@ docker pull ghcr.io/diegonmarcos/cloud-me-go-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `6c1a6643f09b` `latest` | Dec 17, 2026 | [`1787735164`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1787735164) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783441271`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1783441271) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777073569`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1777073569) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947903`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1776947903) |
-| | *… +11 more SHA builds* | | |
-| ⚪ | *34 untagged image layers* | | |
+| 🟢 | `bbb6c39702e1` `latest` | Dec 18, 2026 | [`1795865004`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1795865004) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795323014`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1795323014) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794161118`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1794161118) |
+| 🔹 | `6c1a6643f09b` | Dec 17, 2026 | [`1787735164`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-binaries/1787735164) |
+| | *… +14 more SHA builds* | | |
+| ⚪ | *40 untagged image layers* | | |
 
 </details>
 
@@ -3937,13 +4030,13 @@ docker pull ghcr.io/diegonmarcos/cloud-me-go-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787730214`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-configs/1787730214) |
-| ⚪ | *50 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795860196`](https://github.com/users/diegonmarcos/packages/container/cloud-me-go-api-configs/1795860196) |
+| ⚪ | *59 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync-binaries"><b>cloud-notes-sync-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 145 tags · linux/arm64 · 88.0 MB · port 1234</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync-binaries"><b>cloud-notes-sync-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 167 tags · linux/arm64 · 88.0 MB · port 1234</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-notes-sync-binaries:latest
@@ -3951,17 +4044,17 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-sync-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787782975`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1787782975) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787689861`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1787689861) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787682653`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1787682653) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787485285`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1787485285) |
-| | *… +141 more SHA builds* | | |
-| ⚪ | *279 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795889296`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1795889296) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795886736`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1795886736) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795770034`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1795770034) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795599630`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries/1795599630) |
+| | *… +163 more SHA builds* | | |
+| ⚪ | *329 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync-binaries-binaries"><b>cloud-notes-sync-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 145 tags · linux/arm64 · 88.0 MB · port 1234</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync-binaries-binaries"><b>cloud-notes-sync-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 167 tags · linux/arm64 · 88.0 MB · port 1234</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-notes-sync-binaries-binaries:latest
@@ -3969,12 +4062,12 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-sync-binaries-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787783674`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1787783674) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787690341`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1787690341) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787682992`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1787682992) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787485614`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1787485614) |
-| | *… +141 more SHA builds* | | |
-| ⚪ | *279 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795889625`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1795889625) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795887359`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1795887359) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795770441`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1795770441) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795600012`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-binaries-binaries/1795600012) |
+| | *… +163 more SHA builds* | | |
+| ⚪ | *329 untagged image layers* | | |
 
 </details>
 
@@ -3987,13 +4080,13 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-sync-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787781027`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-configs/1787781027) |
-| ⚪ | *190 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795887809`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync-configs/1795887809) |
+| ⚪ | *216 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web-binaries"><b>cloud-notes-web-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 146 tags · linux/arm64 · 105.0 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web-binaries"><b>cloud-notes-web-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 168 tags · linux/arm64 · 105.0 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-notes-web-binaries:latest
@@ -4001,17 +4094,17 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-web-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787783494`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1787783494) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787690079`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1787690079) |
-| 🔹 | `f5b7d99e81a2` | Dec 17, 2026 | [`1787687618`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1787687618) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787685367`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1787685367) |
-| | *… +142 more SHA builds* | | |
-| ⚪ | *279 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795891067`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1795891067) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795887194`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1795887194) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795773113`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1795773113) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795601020`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries/1795601020) |
+| | *… +164 more SHA builds* | | |
+| ⚪ | *329 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web-binaries-binaries"><b>cloud-notes-web-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 146 tags · linux/arm64 · 105.0 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web-binaries-binaries"><b>cloud-notes-web-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 168 tags · linux/arm64 · 105.0 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-notes-web-binaries-binaries:latest
@@ -4019,12 +4112,12 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-web-binaries-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787783890`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1787783890) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787690577`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1787690577) |
-| 🔹 | `f5b7d99e81a2` | Dec 17, 2026 | [`1787687966`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1787687966) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787685775`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1787685775) |
-| | *… +142 more SHA builds* | | |
-| ⚪ | *279 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795891431`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1795891431) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795887573`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1795887573) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795773730`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1795773730) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795601431`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-binaries-binaries/1795601431) |
+| | *… +164 more SHA builds* | | |
+| ⚪ | *329 untagged image layers* | | |
 
 </details>
 
@@ -4037,13 +4130,13 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-web-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787781924`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-configs/1787781924) |
-| ⚪ | *188 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795889661`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web-configs/1795889661) |
+| ⚪ | *214 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-services-mcp"><b>cloud-services-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 222 tags · linux/arm64 · 134.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-services-mcp"><b>cloud-services-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 229 tags · linux/arm64 · 134.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-services-mcp:latest
@@ -4051,18 +4144,18 @@ docker pull ghcr.io/diegonmarcos/cloud-services-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787439314`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1787439314) |
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787439224`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1787439224) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787298860`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1787298860) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783443734`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1783443734) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777019867`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1777019867) |
-| | *… +217 more SHA builds* | | |
-| ⚪ | *470 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795721689`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1795721689) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795721570`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1795721570) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795541279`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1795541279) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795520858`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1795520858) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795418658`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp/1795418658) |
+| | *… +224 more SHA builds* | | |
+| ⚪ | *490 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-services-mcp-binaries"><b>cloud-services-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 221 tags · linux/arm64 · 134.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-services-mcp-binaries"><b>cloud-services-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 228 tags · linux/arm64 · 134.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-services-mcp-binaries:latest
@@ -4070,12 +4163,12 @@ docker pull ghcr.io/diegonmarcos/cloud-services-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787439853`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1787439853) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787299390`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1787299390) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783444330`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1783444330) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777020105`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1777020105) |
-| | *… +217 more SHA builds* | | |
-| ⚪ | *308 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795722152`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1795722152) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795541619`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1795541619) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795521309`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1795521309) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795418945`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-binaries/1795418945) |
+| | *… +224 more SHA builds* | | |
+| ⚪ | *321 untagged image layers* | | |
 
 </details>
 
@@ -4088,13 +4181,13 @@ docker pull ghcr.io/diegonmarcos/cloud-services-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787437072`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-configs/1787437072) |
-| ⚪ | *273 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795719910`](https://github.com/users/diegonmarcos/packages/container/cloud-services-mcp-configs/1795719910) |
+| ⚪ | *280 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-spec"><b>cloud-spec</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 93 tags · linux/arm64 · 1.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-spec"><b>cloud-spec</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 115 tags · linux/arm64 · 1.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-spec:latest
@@ -4102,17 +4195,17 @@ docker pull ghcr.io/diegonmarcos/cloud-spec:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787766904`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1787766904) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787683125`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1787683125) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787675240`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1787675240) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787321304`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1787321304) |
-| | *… +89 more SHA builds* | | |
-| ⚪ | *194 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795879355`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1795879355) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795876528`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1795876528) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795737961`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1795737961) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555772`](https://github.com/users/diegonmarcos/packages/container/cloud-spec/1795555772) |
+| | *… +111 more SHA builds* | | |
+| ⚪ | *241 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-binaries"><b>cloud-spec-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 92 tags · linux/arm64 · 1.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-spec-binaries"><b>cloud-spec-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 114 tags · linux/arm64 · 1.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-spec-binaries:latest
@@ -4120,12 +4213,12 @@ docker pull ghcr.io/diegonmarcos/cloud-spec-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787767371`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1787767371) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787683608`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1787683608) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787675647`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1787675647) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787321685`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1787321685) |
-| | *… +88 more SHA builds* | | |
-| ⚪ | *138 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795879747`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1795879747) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795877054`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1795877054) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795738304`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1795738304) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795556163`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-binaries/1795556163) |
+| | *… +110 more SHA builds* | | |
+| ⚪ | *185 untagged image layers* | | |
 
 </details>
 
@@ -4138,13 +4231,13 @@ docker pull ghcr.io/diegonmarcos/cloud-spec-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787765346`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-configs/1787765346) |
-| ⚪ | *219 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795877939`](https://github.com/users/diegonmarcos/packages/container/cloud-spec-configs/1795877939) |
+| ⚪ | *244 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp"><b>cloud-superapp-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 217 tags · linux/arm64 · 100.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp"><b>cloud-superapp-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 224 tags · linux/arm64 · 100.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-superapp-mcp:latest
@@ -4152,18 +4245,18 @@ docker pull ghcr.io/diegonmarcos/cloud-superapp-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787443382`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1787443382) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787443191`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1787443191) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787304899`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1787304899) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787301209`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1787301209) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783443677`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1783443677) |
-| | *… +212 more SHA builds* | | |
-| ⚪ | *460 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795722347`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1795722347) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795722187`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1795722187) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795541394`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1795541394) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795524224`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1795524224) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795421928`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp/1795421928) |
+| | *… +219 more SHA builds* | | |
+| ⚪ | *480 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp-binaries"><b>cloud-superapp-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 216 tags · linux/arm64 · 100.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp-mcp-binaries"><b>cloud-superapp-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 223 tags · linux/arm64 · 100.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-superapp-mcp-binaries:latest
@@ -4171,12 +4264,12 @@ docker pull ghcr.io/diegonmarcos/cloud-superapp-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787444015`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1787444015) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787305211`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1787305211) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787301705`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1787301705) |
-| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783444230`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1783444230) |
-| | *… +212 more SHA builds* | | |
-| ⚪ | *296 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795722752`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1795722752) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795541721`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1795541721) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795524707`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1795524707) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795422665`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-binaries/1795422665) |
+| | *… +219 more SHA builds* | | |
+| ⚪ | *309 untagged image layers* | | |
 
 </details>
 
@@ -4189,13 +4282,13 @@ docker pull ghcr.io/diegonmarcos/cloud-superapp-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787441640`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-configs/1787441640) |
-| ⚪ | *256 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795720685`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp-mcp-configs/1795720685) |
+| ⚪ | *263 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault-mcp"><b>cloud-vault-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 23 days ago · 169 tags · linux/arm64 · 110.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault-mcp"><b>cloud-vault-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 24 days ago · 169 tags · linux/arm64 · 110.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-vault-mcp:latest
@@ -4214,7 +4307,7 @@ docker pull ghcr.io/diegonmarcos/cloud-vault-mcp:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault-mcp-binaries"><b>cloud-vault-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 23 days ago · 168 tags · linux/arm64 · 110.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault-mcp-binaries"><b>cloud-vault-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 24 days ago · 168 tags · linux/arm64 · 110.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-vault-mcp-binaries:latest
@@ -4232,7 +4325,7 @@ docker pull ghcr.io/diegonmarcos/cloud-vault-mcp-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault-mcp-configs"><b>cloud-vault-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 23 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault-mcp-configs"><b>cloud-vault-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 24 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-vault-mcp-configs:latest
@@ -4246,7 +4339,7 @@ docker pull ghcr.io/diegonmarcos/cloud-vault-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-webmail-binaries"><b>cloud-webmail-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 125 tags · linux/arm64 · 94.6 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-webmail-binaries"><b>cloud-webmail-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 126 tags · linux/arm64 · 94.4 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-webmail-binaries:latest
@@ -4254,18 +4347,18 @@ docker pull ghcr.io/diegonmarcos/cloud-webmail-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777044081`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1777044081) |
-| 🏷️ | `buildcache` | Dec 16, 2026 | [`1777043978`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1777043978) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794188842`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1794188842) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794185630`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1794185630) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777044081`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1777044081) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776955252`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1776955252) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760842748`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1760842748) |
-| 🔹 | `7204b0a70814` | Dec 11, 2026 | [`1744950510`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries/1744950510) |
-| | *… +120 more SHA builds* | | |
-| ⚪ | *209 untagged image layers* | | |
+| | *… +121 more SHA builds* | | |
+| ⚪ | *212 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-webmail-binaries-binaries"><b>cloud-webmail-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 124 tags · linux/arm64 · 94.6 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-webmail-binaries-binaries"><b>cloud-webmail-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 125 tags · linux/arm64 · 94.4 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-webmail-binaries-binaries:latest
@@ -4273,17 +4366,17 @@ docker pull ghcr.io/diegonmarcos/cloud-webmail-binaries-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777044299`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries-binaries/1777044299) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794185851`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries-binaries/1794185851) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777044299`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries-binaries/1777044299) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776955469`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries-binaries/1776955469) |
 | 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760842949`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries-binaries/1760842949) |
-| 🔹 | `7204b0a70814` | Dec 11, 2026 | [`1744950742`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-binaries-binaries/1744950742) |
-| | *… +120 more SHA builds* | | |
-| ⚪ | *122 untagged image layers* | | |
+| | *… +121 more SHA builds* | | |
+| ⚪ | *124 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-webmail-configs"><b>cloud-webmail-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 5.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-webmail-configs"><b>cloud-webmail-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 5.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-webmail-configs:latest
@@ -4291,13 +4384,13 @@ docker pull ghcr.io/diegonmarcos/cloud-webmail-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777043218`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-configs/1777043218) |
-| ⚪ | *154 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794172227`](https://github.com/users/diegonmarcos/packages/container/cloud-webmail-configs/1794172227) |
+| ⚪ | *155 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudflared-configs"><b>cloudflared-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudflared-configs"><b>cloudflared-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudflared-configs:latest
@@ -4305,13 +4398,13 @@ docker pull ghcr.io/diegonmarcos/cloudflared-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777028172`](https://github.com/users/diegonmarcos/packages/container/cloudflared-configs/1777028172) |
-| ⚪ | *106 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794147599`](https://github.com/users/diegonmarcos/packages/container/cloudflared-configs/1794147599) |
+| ⚪ | *107 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-agents-api"><b>cloudy-ai-agents-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 38 tags · linux/arm64 · 670.8 MB · port 12436, 3217, 8890</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-agents-api"><b>cloudy-ai-agents-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 45 tags · linux/arm64 · 670.8 MB · port 12436, 3217, 8890</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-agents-api:latest
@@ -4319,18 +4412,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-agents-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787349954`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1787349954) |
-| 🏷️ | `buildcache` | Dec 14, 2026 | [`1760963421`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1760963421) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787349834`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1787349834) |
-| 🔹 | `ec4f7c8785ac` | Dec 16, 2026 | [`1779363433`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1779363433) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779049065`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1779049065) |
-| | *… +33 more SHA builds* | | |
-| ⚪ | *112 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795578859`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1795578859) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795578640`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1795578640) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795566064`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1795566064) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795463730`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1795463730) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795363303`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api/1795363303) |
+| | *… +40 more SHA builds* | | |
+| ⚪ | *142 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-agents-api-binaries"><b>cloudy-ai-agents-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 37 tags · linux/arm64 · 670.8 MB · port 12436, 3217, 8890</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-agents-api-binaries"><b>cloudy-ai-agents-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 44 tags · linux/arm64 · 670.8 MB · port 12436, 3217, 8890</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-agents-api-binaries:latest
@@ -4338,12 +4431,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-agents-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787350400`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1787350400) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787350386`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1787350386) |
-| 🔹 | `ec4f7c8785ac` | Dec 16, 2026 | [`1779363826`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1779363826) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779049547`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1779049547) |
-| | *… +33 more SHA builds* | | |
-| ⚪ | *85 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795579103`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1795579103) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795566388`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1795566388) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795464081`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1795464081) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795363627`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-binaries/1795363627) |
+| | *… +40 more SHA builds* | | |
+| ⚪ | *109 untagged image layers* | | |
 
 </details>
 
@@ -4356,13 +4449,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-agents-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787348304`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-configs/1787348304) |
-| ⚪ | *48 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795577376`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-agents-api-configs/1795577376) |
+| ⚪ | *60 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-api"><b>cloudy-ai-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 77 tags · linux/arm64 · 76.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-api"><b>cloudy-ai-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 84 tags · linux/arm64 · 76.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-api:latest
@@ -4370,18 +4463,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787434583`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1787434583) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787434074`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1787434074) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787287534`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1787287534) |
-| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778599372`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1778599372) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777015696`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1777015696) |
-| | *… +72 more SHA builds* | | |
-| ⚪ | *222 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795717675`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1795717675) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795717638`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1795717638) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795537815`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1795537815) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795516526`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1795516526) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795413816`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api/1795413816) |
+| | *… +79 more SHA builds* | | |
+| ⚪ | *242 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-api-binaries"><b>cloudy-ai-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 76 tags · linux/arm64 · 76.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-api-binaries"><b>cloudy-ai-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 83 tags · linux/arm64 · 76.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-api-binaries:latest
@@ -4389,12 +4482,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787435212`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1787435212) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787288094`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1787288094) |
-| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778599609`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1778599609) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777015890`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1777015890) |
-| | *… +72 more SHA builds* | | |
-| ⚪ | *153 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795718112`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1795718112) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795538273`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1795538273) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795516980`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1795516980) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795414177`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-binaries/1795414177) |
+| | *… +79 more SHA builds* | | |
+| ⚪ | *166 untagged image layers* | | |
 
 </details>
 
@@ -4407,8 +4500,8 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787431253`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-configs/1787431253) |
-| ⚪ | *90 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795715800`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-api-configs/1795715800) |
+| ⚪ | *97 untagged image layers* | | |
 
 </details>
 
@@ -4421,13 +4514,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-claude-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787467770`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-claude-api-configs/1787467770) |
-| ⚪ | *80 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795751653`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-claude-api-configs/1795751653) |
+| ⚪ | *90 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-embeddings-api"><b>cloudy-ai-embeddings-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 44 tags · linux/arm64 · 310.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-embeddings-api"><b>cloudy-ai-embeddings-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 49 tags · linux/arm64 · 310.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-embeddings-api:latest
@@ -4435,18 +4528,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-embeddings-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795516175`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1795516175) |
 | 🏷️ | `buildcache` | Dec 17, 2026 | [`1787434050`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1787434050) |
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787433997`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1787433997) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787295998`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1787295998) |
-| 🔹 | `b6996f3ff415` | Dec 16, 2026 | [`1777476134`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1777476134) |
-| 🔹 | `37ee3bc7e70a` | Dec 16, 2026 | [`1777358666`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1777358666) |
-| | *… +39 more SHA builds* | | |
-| ⚪ | *117 untagged image layers* | | |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795413435`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1795413435) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795312940`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1795312940) |
+| 🔹 | `6606956b8d42` | Dec 18, 2026 | [`1794457629`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api/1794457629) |
+| | *… +44 more SHA builds* | | |
+| ⚪ | *128 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-embeddings-api-binaries"><b>cloudy-ai-embeddings-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 43 tags · linux/arm64 · 310.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-embeddings-api-binaries"><b>cloudy-ai-embeddings-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 48 tags · linux/arm64 · 310.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-embeddings-api-binaries:latest
@@ -4454,12 +4547,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-embeddings-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787434831`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1787434831) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787296548`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1787296548) |
-| 🔹 | `b6996f3ff415` | Dec 16, 2026 | [`1777476348`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1777476348) |
-| 🔹 | `37ee3bc7e70a` | Dec 16, 2026 | [`1777358886`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1777358886) |
-| | *… +39 more SHA builds* | | |
-| ⚪ | *90 untagged image layers* | | |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795516626`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1795516626) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795413786`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1795413786) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795313532`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1795313532) |
+| 🔹 | `6606956b8d42` | Dec 18, 2026 | [`1794457961`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-binaries/1794457961) |
+| | *… +44 more SHA builds* | | |
+| ⚪ | *100 untagged image layers* | | |
 
 </details>
 
@@ -4472,13 +4565,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-embeddings-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787431362`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-configs/1787431362) |
-| ⚪ | *55 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795513932`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-embeddings-api-configs/1795513932) |
+| ⚪ | *60 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-memory-api"><b>cloudy-ai-memory-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 62 tags · linux/arm64 · 117.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-memory-api"><b>cloudy-ai-memory-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 69 tags · linux/arm64 · 117.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-memory-api:latest
@@ -4486,18 +4579,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-memory-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787470845`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1787470845) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787470524`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1787470524) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787355581`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1787355581) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787355324`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1787355324) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777042400`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1777042400) |
-| | *… +57 more SHA builds* | | |
-| ⚪ | *137 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795756305`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1795756305) |
+| 🏷️ | `buildcache` | Dec 11, 2026 | [`1744746193`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1744746193) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795581223`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1795581223) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795570925`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1795570925) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795467926`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api/1795467926) |
+| | *… +64 more SHA builds* | | |
+| ⚪ | *155 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-memory-api-binaries"><b>cloudy-ai-memory-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 61 tags · linux/arm64 · 117.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-memory-api-binaries"><b>cloudy-ai-memory-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 68 tags · linux/arm64 · 117.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-memory-api-binaries:latest
@@ -4505,12 +4598,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-memory-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787471288`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1787471288) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787355952`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1787355952) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787355697`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1787355697) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777042543`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1777042543) |
-| | *… +57 more SHA builds* | | |
-| ⚪ | *108 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795756755`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1795756755) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795581589`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1795581589) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795571273`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1795571273) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795468221`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-binaries/1795468221) |
+| | *… +64 more SHA builds* | | |
+| ⚪ | *123 untagged image layers* | | |
 
 </details>
 
@@ -4523,13 +4616,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-memory-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787468813`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-configs/1787468813) |
-| ⚪ | *71 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795754839`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-memory-api-configs/1795754839) |
+| ⚪ | *79 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api"><b>cloudy-ai-tokens-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 66 tags · linux/arm64 · 53.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api"><b>cloudy-ai-tokens-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 73 tags · linux/arm64 · 53.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-tokens-api:latest
@@ -4537,18 +4630,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-tokens-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787465909`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1787465909) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787465657`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1787465657) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787337975`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1787337975) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787337811`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1787337811) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777037977`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1777037977) |
-| | *… +61 more SHA builds* | | |
-| ⚪ | *199 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795749467`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1795749467) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795568546`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1795568546) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795568713`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1795568713) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795555830`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1795555830) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795454277`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api/1795454277) |
+| | *… +68 more SHA builds* | | |
+| ⚪ | *221 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api-binaries"><b>cloudy-ai-tokens-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 53.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-ai-tokens-api-binaries"><b>cloudy-ai-tokens-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 72 tags · linux/arm64 · 53.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-ai-tokens-api-binaries:latest
@@ -4556,12 +4649,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-tokens-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787466429`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1787466429) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787338535`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1787338535) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787338284`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1787338284) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777038161`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1777038161) |
-| | *… +61 more SHA builds* | | |
-| ⚪ | *129 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795749873`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1795749873) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795569059`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1795569059) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795556254`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1795556254) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795454680`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-binaries/1795454680) |
+| | *… +68 more SHA builds* | | |
+| ⚪ | *144 untagged image layers* | | |
 
 </details>
 
@@ -4574,13 +4667,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-ai-tokens-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787464113`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-configs/1787464113) |
-| ⚪ | *74 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795747590`](https://github.com/users/diegonmarcos/packages/container/cloudy-ai-tokens-api-configs/1795747590) |
+| ⚪ | *82 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api"><b>cloudy-all-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 72 tags · linux/arm64 · 102.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api"><b>cloudy-all-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/arm64 · 102.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-api:latest
@@ -4588,18 +4681,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787679539`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1787679539) |
-| 🟢 | `2ec24db3b472` `latest` | Dec 17, 2026 | [`1787679431`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1787679431) |
-| 🔹 | `5d2abbb6c1f2` | Dec 14, 2026 | [`1761137527`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1761137527) |
-| 🔹 | `18f9a4f40c5f` | Dec 14, 2026 | [`1761118994`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1761118994) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760826089`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1760826089) |
-| | *… +67 more SHA builds* | | |
-| ⚪ | *256 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795724910`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1795724910) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795724699`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1795724699) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795544324`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1795544324) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795524862`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1795524862) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795423033`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api/1795423033) |
+| | *… +76 more SHA builds* | | |
+| ⚪ | *281 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-binaries"><b>cloudy-all-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 71 tags · linux/arm64 · 102.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-api-binaries"><b>cloudy-all-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 80 tags · linux/arm64 · 102.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-api-binaries:latest
@@ -4607,12 +4700,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ec24db3b472` `latest` | Dec 17, 2026 | [`1787679988`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1787679988) |
-| 🔹 | `5d2abbb6c1f2` | Dec 14, 2026 | [`1761137717`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1761137717) |
-| 🔹 | `18f9a4f40c5f` | Dec 14, 2026 | [`1761119347`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1761119347) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760826294`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1760826294) |
-| | *… +67 more SHA builds* | | |
-| ⚪ | *167 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795725388`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1795725388) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795544702`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1795544702) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795525310`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1795525310) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795423422`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-binaries/1795423422) |
+| | *… +76 more SHA builds* | | |
+| ⚪ | *183 untagged image layers* | | |
 
 </details>
 
@@ -4625,13 +4718,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787677031`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-configs/1787677031) |
-| ⚪ | *90 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795723602`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-api-configs/1795723602) |
+| ⚪ | *99 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api"><b>cloudy-all-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 13 tags · linux/arm64 · 3.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api"><b>cloudy-all-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 14 tags · linux/arm64 · 3.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-go-api:latest
@@ -4639,18 +4732,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-go-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 16, 2026 | [`1783444267`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1783444267) |
-| 🟢 | `7477d3918737` `latest` | Dec 16, 2026 | [`1783443543`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1783443543) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794137277`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1794137277) |
+| 🏷️ | `buildcache` | Dec 16, 2026 | [`1777020741`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1777020741) |
+| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783443543`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1783443543) |
 | 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777021424`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1777021424) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776928236`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1776928236) |
-| 🔹 | `76602572b6eb` | Dec 16, 2026 | [`1776424214`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api/1776424214) |
-| | *… +8 more SHA builds* | | |
-| ⚪ | *38 untagged image layers* | | |
+| | *… +9 more SHA builds* | | |
+| ⚪ | *40 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api-binaries"><b>cloudy-all-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 12 tags · linux/arm64 · 3.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-api-binaries"><b>cloudy-all-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 13 tags · linux/arm64 · 3.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-go-api-binaries:latest
@@ -4658,12 +4751,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-go-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `7477d3918737` `latest` | Dec 16, 2026 | [`1783444099`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-binaries/1783444099) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794137469`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-binaries/1794137469) |
+| 🔹 | `7477d3918737` | Dec 16, 2026 | [`1783444099`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-binaries/1783444099) |
 | 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777021637`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-binaries/1777021637) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776928384`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-binaries/1776928384) |
-| 🔹 | `76602572b6eb` | Dec 16, 2026 | [`1776424322`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-binaries/1776424322) |
-| | *… +8 more SHA builds* | | |
-| ⚪ | *28 untagged image layers* | | |
+| | *… +9 more SHA builds* | | |
+| ⚪ | *30 untagged image layers* | | |
 
 </details>
 
@@ -4676,13 +4769,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-go-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1783441082`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-configs/1783441082) |
-| ⚪ | *13 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794136294`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-api-configs/1794136294) |
+| ⚪ | *14 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp"><b>cloudy-all-go-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 31 tags · linux/arm64 · 3.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp"><b>cloudy-all-go-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 32 tags · linux/arm64 · 3.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-go-mcp:latest
@@ -4690,18 +4783,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-go-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788296559`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1788296559) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787993763`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1787993763) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794138701`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1794138701) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794138582`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1794138582) |
+| 🔹 | `ef75bd75081c` | Dec 17, 2026 | [`1788296559`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1788296559) |
 | 🔹 | `b4645737d0c7` | Dec 17, 2026 | [`1787993118`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1787993118) |
 | 🔹 | `206307209a7c` | Dec 16, 2026 | [`1778116630`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1778116630) |
-| 🔹 | `5e0e9a23f706` | Dec 16, 2026 | [`1777982331`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp/1777982331) |
-| | *… +26 more SHA builds* | | |
-| ⚪ | *117 untagged image layers* | | |
+| | *… +27 more SHA builds* | | |
+| ⚪ | *120 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp-binaries"><b>cloudy-all-go-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 30 tags · linux/arm64 · 3.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-go-mcp-binaries"><b>cloudy-all-go-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 31 tags · linux/arm64 · 3.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-go-mcp-binaries:latest
@@ -4709,12 +4802,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-go-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788297048`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-binaries/1788297048) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794138944`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-binaries/1794138944) |
+| 🔹 | `ef75bd75081c` | Dec 17, 2026 | [`1788297048`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-binaries/1788297048) |
 | 🔹 | `b4645737d0c7` | Dec 17, 2026 | [`1787994011`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-binaries/1787994011) |
 | 🔹 | `206307209a7c` | Dec 16, 2026 | [`1778116984`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-binaries/1778116984) |
-| 🔹 | `5e0e9a23f706` | Dec 16, 2026 | [`1777982571`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-binaries/1777982571) |
-| | *… +26 more SHA builds* | | |
-| ⚪ | *84 untagged image layers* | | |
+| | *… +27 more SHA builds* | | |
+| ⚪ | *86 untagged image layers* | | |
 
 </details>
 
@@ -4727,13 +4820,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-go-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788293125`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-configs/1788293125) |
-| ⚪ | *40 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794137679`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-go-mcp-configs/1794137679) |
+| ⚪ | *41 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp"><b>cloudy-all-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 112.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp"><b>cloudy-all-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 72 tags · linux/arm64 · 112.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-mcp:latest
@@ -4741,18 +4834,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788296579`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1788296579) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787993288`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1787993288) |
-| 🔹 | `b4645737d0c7` | Dec 17, 2026 | [`1787993338`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1787993338) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787444104`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1787444104) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787306251`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1787306251) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *240 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795725784`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1795725784) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795725673`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1795725673) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795544497`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1795544497) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795532937`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1795532937) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795427099`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp/1795427099) |
+| | *… +67 more SHA builds* | | |
+| ⚪ | *263 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-binaries"><b>cloudy-all-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 64 tags · linux/arm64 · 112.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-all-mcp-binaries"><b>cloudy-all-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 71 tags · linux/arm64 · 112.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-all-mcp-binaries:latest
@@ -4760,12 +4853,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ef75bd75081c` `latest` | Dec 17, 2026 | [`1788297153`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1788297153) |
-| 🔹 | `b4645737d0c7` | Dec 17, 2026 | [`1787993982`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1787993982) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787444631`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1787444631) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787306694`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1787306694) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *165 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795726168`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1795726168) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795544894`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1795544894) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795533250`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1795533250) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795427520`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-binaries/1795427520) |
+| | *… +67 more SHA builds* | | |
+| ⚪ | *180 untagged image layers* | | |
 
 </details>
 
@@ -4778,13 +4871,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-all-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788293100`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-configs/1788293100) |
-| ⚪ | *82 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795724229`](https://github.com/users/diegonmarcos/packages/container/cloudy-all-mcp-configs/1795724229) |
+| ⚪ | *90 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp"><b>cloudy-apps-communication-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 55 tags · linux/arm64 · 131.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp"><b>cloudy-apps-communication-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 62 tags · linux/arm64 · 131.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-apps-communication-mcp:latest
@@ -4792,18 +4885,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-apps-communication-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787444248`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1787444248) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787444039`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1787444039) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787308421`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1787308421) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787306209`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1787306209) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785836004`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1785836004) |
-| | *… +50 more SHA builds* | | |
-| ⚪ | *182 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795728168`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1795728168) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795728073`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1795728073) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795544728`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1795544728) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795532903`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1795532903) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795427468`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp/1795427468) |
+| | *… +57 more SHA builds* | | |
+| ⚪ | *205 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp-binaries"><b>cloudy-apps-communication-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 54 tags · linux/arm64 · 131.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-communication-mcp-binaries"><b>cloudy-apps-communication-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 61 tags · linux/arm64 · 131.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-apps-communication-mcp-binaries:latest
@@ -4811,12 +4904,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-apps-communication-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787444684`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1787444684) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787308767`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1787308767) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787306920`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1787306920) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785836274`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1785836274) |
-| | *… +50 more SHA builds* | | |
-| ⚪ | *122 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795728554`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1795728554) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795545292`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1795545292) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795533262`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1795533262) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795427847`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-binaries/1795427847) |
+| | *… +57 more SHA builds* | | |
+| ⚪ | *137 untagged image layers* | | |
 
 </details>
 
@@ -4829,13 +4922,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-apps-communication-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787442300`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-configs/1787442300) |
-| ⚪ | *64 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795726942`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-communication-mcp-configs/1795726942) |
+| ⚪ | *72 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-drive-mcp"><b>cloudy-apps-drive-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 44 tags · linux/arm64 · 304.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-drive-mcp"><b>cloudy-apps-drive-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 51 tags · linux/arm64 · 304.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-apps-drive-mcp:latest
@@ -4843,18 +4936,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-apps-drive-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787447884`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1787447884) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787447626`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1787447626) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787309178`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1787309178) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787308342`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1787308342) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785835872`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1785835872) |
-| | *… +39 more SHA builds* | | |
-| ⚪ | *142 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795728784`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1795728784) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795728598`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1795728598) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795547510`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1795547510) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795532899`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1795532899) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795429954`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp/1795429954) |
+| | *… +46 more SHA builds* | | |
+| ⚪ | *165 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-drive-mcp-binaries"><b>cloudy-apps-drive-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 43 tags · linux/arm64 · 304.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-apps-drive-mcp-binaries"><b>cloudy-apps-drive-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 50 tags · linux/arm64 · 304.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-apps-drive-mcp-binaries:latest
@@ -4862,12 +4955,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-apps-drive-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787448320`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1787448320) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787309523`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1787309523) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787308940`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1787308940) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785836192`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1785836192) |
-| | *… +39 more SHA builds* | | |
-| ⚪ | *94 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795729503`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1795729503) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795547919`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1795547919) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795533195`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1795533195) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795430315`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-binaries/1795430315) |
+| | *… +46 more SHA builds* | | |
+| ⚪ | *109 untagged image layers* | | |
 
 </details>
 
@@ -4880,13 +4973,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-apps-drive-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787446202`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-configs/1787446202) |
-| ⚪ | *49 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795727326`](https://github.com/users/diegonmarcos/packages/container/cloudy-apps-drive-mcp-configs/1795727326) |
+| ⚪ | *57 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-headless"><b>cloudy-browser-headless</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 1.04 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-headless"><b>cloudy-browser-headless</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 72 tags · linux/arm64 · 1.04 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-browser-headless:latest
@@ -4894,18 +4987,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-browser-headless:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787478221`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1787478221) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795763558`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1795763558) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1776382181`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1776382181) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787370770`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1787370770) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787368177`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1787368177) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777046499`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1777046499) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *134 untagged image layers* | | |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795591582`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1795591582) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795581095`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1795581095) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795478656`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless/1795478656) |
+| | *… +67 more SHA builds* | | |
+| ⚪ | *149 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-headless-binaries"><b>cloudy-browser-headless-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 64 tags · linux/arm64 · 1.04 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-headless-binaries"><b>cloudy-browser-headless-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 71 tags · linux/arm64 · 1.04 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-browser-headless-binaries:latest
@@ -4913,12 +5006,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-browser-headless-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787478620`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1787478620) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787371209`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1787371209) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787368629`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1787368629) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777046656`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1777046656) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *121 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795763943`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1795763943) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795591953`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1795591953) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795581358`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1795581358) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795479092`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-binaries/1795479092) |
+| | *… +67 more SHA builds* | | |
+| ⚪ | *136 untagged image layers* | | |
 
 </details>
 
@@ -4931,13 +5024,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-browser-headless-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787476390`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-configs/1787476390) |
-| ⚪ | *76 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795762108`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-headless-configs/1795762108) |
+| ⚪ | *84 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api"><b>cloudy-browser-scrapper-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 68 tags · linux/arm64 · 260.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api"><b>cloudy-browser-scrapper-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 75 tags · linux/arm64 · 260.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-browser-scrapper-api:latest
@@ -4945,18 +5038,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-browser-scrapper-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787480414`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1787480414) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787480211`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1787480211) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787372729`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1787372729) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787369179`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1787369179) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777047630`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1777047630) |
-| | *… +63 more SHA builds* | | |
-| ⚪ | *157 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795766452`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1795766452) |
+| 🏷️ | `buildcache` | Dec 16, 2026 | [`1776374822`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1776374822) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795592839`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1795592839) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795582337`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1795582337) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795478808`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api/1795478808) |
+| | *… +70 more SHA builds* | | |
+| ⚪ | *175 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api-binaries"><b>cloudy-browser-scrapper-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 67 tags · linux/arm64 · 260.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-browser-scrapper-api-binaries"><b>cloudy-browser-scrapper-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 74 tags · linux/arm64 · 260.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-browser-scrapper-api-binaries:latest
@@ -4964,12 +5057,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-browser-scrapper-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787480845`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1787480845) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787373213`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1787373213) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787369712`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1787369712) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777047808`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1777047808) |
-| | *… +63 more SHA builds* | | |
-| ⚪ | *121 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795766946`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1795766946) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795593173`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1795593173) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795582641`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1795582641) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795479142`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-binaries/1795479142) |
+| | *… +70 more SHA builds* | | |
+| ⚪ | *136 untagged image layers* | | |
 
 </details>
 
@@ -4982,13 +5075,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-browser-scrapper-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787478571`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-configs/1787478571) |
-| ⚪ | *78 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795764983`](https://github.com/users/diegonmarcos/packages/container/cloudy-browser-scrapper-api-configs/1795764983) |
+| ⚪ | *86 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api"><b>cloudy-c3-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 244.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api"><b>cloudy-c3-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 161 tags · linux/arm64 · 244.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-c3-api:latest
@@ -4996,18 +5089,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-c3-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1788004356`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1788004356) |
-| 🟢 | `f9c2e9d97819` `latest` | Dec 17, 2026 | [`1788004199`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1788004199) |
-| 🔹 | `d55e6b3a2205` | Dec 17, 2026 | [`1787761891`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1787761891) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787679782`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1787679782) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787670691`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1787670691) |
-| | *… +134 more SHA builds* | | |
-| ⚪ | *539 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1796103557`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1796103557) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1796103487`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1796103487) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795868143`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1795868143) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795733022`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1795733022) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795547721`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api/1795547721) |
+| | *… +156 more SHA builds* | | |
+| ⚪ | *628 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries"><b>cloudy-c3-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 138 tags · linux/arm64 · 244.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-c3-api-binaries"><b>cloudy-c3-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 160 tags · linux/arm64 · 244.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-c3-api-binaries:latest
@@ -5015,12 +5108,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-c3-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `f9c2e9d97819` `latest` | Dec 17, 2026 | [`1788004767`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1788004767) |
-| 🔹 | `d55e6b3a2205` | Dec 17, 2026 | [`1787762407`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1787762407) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787680131`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1787680131) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787671546`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1787671546) |
-| | *… +134 more SHA builds* | | |
-| ⚪ | *364 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1796103927`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1796103927) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795868640`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1795868640) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795733664`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1795733664) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795548113`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-binaries/1795548113) |
+| | *… +156 more SHA builds* | | |
+| ⚪ | *424 untagged image layers* | | |
 
 </details>
 
@@ -5033,13 +5126,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-c3-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787999936`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-configs/1787999936) |
-| ⚪ | *177 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1796101833`](https://github.com/users/diegonmarcos/packages/container/cloudy-c3-api-configs/1796101833) |
+| ⚪ | *206 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api"><b>cloudy-cgc-pub-graph-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 42 tags · linux/arm64 · 28.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api"><b>cloudy-cgc-pub-graph-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 52 tags · linux/arm64 · 28.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-cgc-pub-graph-api:latest
@@ -5047,17 +5140,17 @@ docker pull ghcr.io/diegonmarcos/cloudy-cgc-pub-graph-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787473197`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1787473197) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787357609`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1787357609) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787356241`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1787356241) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777042454`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1777042454) |
-| | *… +38 more SHA builds* | | |
-| ⚪ | *70 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795756662`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1795756662) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795582528`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1795582528) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795572643`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1795572643) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795468638`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api/1795468638) |
+| | *… +48 more SHA builds* | | |
+| ⚪ | *91 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api-binaries"><b>cloudy-cgc-pub-graph-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 42 tags · linux/arm64 · 28.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-cgc-pub-graph-api-binaries"><b>cloudy-cgc-pub-graph-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 52 tags · linux/arm64 · 28.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-cgc-pub-graph-api-binaries:latest
@@ -5065,12 +5158,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-cgc-pub-graph-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787473546`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1787473546) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787358047`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1787358047) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787356707`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1787356707) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777042638`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1777042638) |
-| | *… +38 more SHA builds* | | |
-| ⚪ | *70 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795757068`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1795757068) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795582825`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1795582825) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795573072`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1795573072) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795469004`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-binaries/1795469004) |
+| | *… +48 more SHA builds* | | |
+| ⚪ | *91 untagged image layers* | | |
 
 </details>
 
@@ -5083,13 +5176,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-cgc-pub-graph-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787471548`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-configs/1787471548) |
-| ⚪ | *50 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795755023`](https://github.com/users/diegonmarcos/packages/container/cloudy-cgc-pub-graph-api-configs/1795755023) |
+| ⚪ | *61 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-api"><b>cloudy-drive-git-proxy-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 67 tags · linux/amd64 · 79.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-api"><b>cloudy-drive-git-proxy-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 74 tags · linux/amd64 · 79.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-api:latest
@@ -5097,18 +5190,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787429835`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1787429835) |
-| 🏷️ | `buildcache` | Dec 12, 2026 | [`1753883602`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1753883602) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785841374`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1785841374) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777073451`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1777073451) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947748`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1776947748) |
-| | *… +62 more SHA builds* | | |
-| ⚪ | *195 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795620507`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1795620507) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795620382`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1795620382) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555435`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1795555435) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795518167`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1795518167) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795321221`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api/1795321221) |
+| | *… +69 more SHA builds* | | |
+| ⚪ | *216 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-api-binaries"><b>cloudy-drive-git-proxy-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 66 tags · linux/amd64 · 79.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-api-binaries"><b>cloudy-drive-git-proxy-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 73 tags · linux/amd64 · 79.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-api-binaries:latest
@@ -5116,12 +5209,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787430515`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1787430515) |
-| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785841652`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1785841652) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777073632`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1777073632) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947993`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1776947993) |
-| | *… +62 more SHA builds* | | |
-| ⚪ | *141 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795620821`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1795620821) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555872`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1795555872) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795518567`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1795518567) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795321847`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-binaries/1795321847) |
+| | *… +69 more SHA builds* | | |
+| ⚪ | *156 untagged image layers* | | |
 
 </details>
 
@@ -5134,13 +5227,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787426972`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-configs/1787426972) |
-| ⚪ | *270 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795617667`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-api-configs/1795617667) |
+| ⚪ | *294 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-go-api"><b>cloudy-drive-git-proxy-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 10 tags · linux/amd64 · 3.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-go-api"><b>cloudy-drive-git-proxy-go-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 13 tags · linux/amd64 · 3.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-go-api:latest
@@ -5148,18 +5241,18 @@ docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-go-api:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ee53e4cacac1` `latest` | Dec 17, 2026 | [`1785841394`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1785841394) |
-| 🏷️ | `buildcache` | Nov 25, 2026 | [`1635763328`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1635763328) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777075281`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1777075281) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776949626`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1776949626) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760909486`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1760909486) |
-| | *… +5 more SHA builds* | | |
-| ⚪ | *27 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795449554`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1795449554) |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795448968`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1795448968) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795326951`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1795326951) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794162885`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1794162885) |
+| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785841394`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api/1785841394) |
+| | *… +8 more SHA builds* | | |
+| ⚪ | *35 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-go-api-binaries"><b>cloudy-drive-git-proxy-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 9 tags · linux/amd64 · 3.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-drive-git-proxy-go-api-binaries"><b>cloudy-drive-git-proxy-go-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 12 tags · linux/amd64 · 3.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-go-api-binaries:latest
@@ -5167,12 +5260,12 @@ docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-go-api-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `ee53e4cacac1` `latest` | Dec 17, 2026 | [`1785841690`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1785841690) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777075511`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1777075511) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776949821`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1776949821) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760909650`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1760909650) |
-| | *… +5 more SHA builds* | | |
-| ⚪ | *23 untagged image layers* | | |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795449473`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1795449473) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795327560`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1795327560) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794163102`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1794163102) |
+| 🔹 | `ee53e4cacac1` | Dec 17, 2026 | [`1785841690`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-binaries/1785841690) |
+| | *… +8 more SHA builds* | | |
+| ⚪ | *29 untagged image layers* | | |
 
 </details>
 
@@ -5185,13 +5278,13 @@ docker pull ghcr.io/diegonmarcos/cloudy-drive-git-proxy-go-api-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1785839937`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-configs/1785839937) |
-| ⚪ | *32 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795446183`](https://github.com/users/diegonmarcos/packages/container/cloudy-drive-git-proxy-go-api-configs/1795446183) |
+| ⚪ | *41 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api"><b>cloudy-mail-http-to-smtp-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 12 days ago · 70 tags · linux/amd64 · 32.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api"><b>cloudy-mail-http-to-smtp-api</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 13 days ago · 70 tags · linux/amd64 · 32.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-mail-http-to-smtp-api:latest
@@ -5210,7 +5303,7 @@ docker pull ghcr.io/diegonmarcos/cloudy-mail-http-to-smtp-api:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api-binaries"><b>cloudy-mail-http-to-smtp-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 12 days ago · 69 tags · linux/amd64 · 32.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api-binaries"><b>cloudy-mail-http-to-smtp-api-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 13 days ago · 69 tags · linux/amd64 · 32.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-mail-http-to-smtp-api-binaries:latest
@@ -5228,7 +5321,7 @@ docker pull ghcr.io/diegonmarcos/cloudy-mail-http-to-smtp-api-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api-configs"><b>cloudy-mail-http-to-smtp-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 12 days ago · 1 tags · linux/amd64 · 2.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloudy-mail-http-to-smtp-api-configs"><b>cloudy-mail-http-to-smtp-api-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 13 days ago · 1 tags · linux/amd64 · 2.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloudy-mail-http-to-smtp-api-configs:latest
@@ -5242,7 +5335,7 @@ docker pull ghcr.io/diegonmarcos/cloudy-mail-http-to-smtp-api-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/code-server"><b>code-server</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 85 tags · linux/arm64 · 292.3 MB · port 8443</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/code-server"><b>code-server</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 91 tags · linux/arm64 · 292.3 MB · port 8443</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/code-server:latest
@@ -5250,17 +5343,17 @@ docker pull ghcr.io/diegonmarcos/code-server:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787385205`](https://github.com/users/diegonmarcos/packages/container/code-server/1787385205) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787381752`](https://github.com/users/diegonmarcos/packages/container/code-server/1787381752) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777052402`](https://github.com/users/diegonmarcos/packages/container/code-server/1777052402) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776964017`](https://github.com/users/diegonmarcos/packages/container/code-server/1776964017) |
-| | *… +81 more SHA builds* | | |
-| ⚪ | *172 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795601622`](https://github.com/users/diegonmarcos/packages/container/code-server/1795601622) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795590575`](https://github.com/users/diegonmarcos/packages/container/code-server/1795590575) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795491968`](https://github.com/users/diegonmarcos/packages/container/code-server/1795491968) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795384846`](https://github.com/users/diegonmarcos/packages/container/code-server/1795384846) |
+| | *… +87 more SHA builds* | | |
+| ⚪ | *187 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/code-server-binaries"><b>code-server-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 85 tags · linux/arm64 · 292.3 MB · port 8443</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/code-server-binaries"><b>code-server-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 91 tags · linux/arm64 · 292.3 MB · port 8443</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/code-server-binaries:latest
@@ -5268,12 +5361,12 @@ docker pull ghcr.io/diegonmarcos/code-server-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787385620`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1787385620) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787382326`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1787382326) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777052584`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1777052584) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776964250`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1776964250) |
-| | *… +81 more SHA builds* | | |
-| ⚪ | *111 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795601872`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1795601872) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795591042`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1795591042) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795492579`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1795492579) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795385128`](https://github.com/users/diegonmarcos/packages/container/code-server-binaries/1795385128) |
+| | *… +87 more SHA builds* | | |
+| ⚪ | *126 untagged image layers* | | |
 
 </details>
 
@@ -5286,13 +5379,13 @@ docker pull ghcr.io/diegonmarcos/code-server-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787383431`](https://github.com/users/diegonmarcos/packages/container/code-server-configs/1787383431) |
-| ⚪ | *173 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795600215`](https://github.com/users/diegonmarcos/packages/container/code-server-configs/1795600215) |
+| ⚪ | *181 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/configs-sync"><b>configs-sync</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 4 tags · linux/arm64 · 43.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/configs-sync"><b>configs-sync</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 6 tags · linux/arm64 · 43.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/configs-sync:latest
@@ -5300,16 +5393,18 @@ docker pull ghcr.io/diegonmarcos/configs-sync:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787320962`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1787320962) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787320748`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1787320748) |
+| 🟢 | `6606956b8d42` `latest` | Dec 18, 2026 | [`1794478337`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1794478337) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1794478104`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1794478104) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794151783`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1794151783) |
+| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787320962`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1787320962) |
 | 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787320388`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1787320388) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779049006`](https://github.com/users/diegonmarcos/packages/container/configs-sync/1779049006) |
-| ⚪ | *11 untagged image layers* | | |
+| | *… +1 more SHA builds* | | |
+| ⚪ | *17 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/configs-sync-binaries"><b>configs-sync-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 3 tags · linux/arm64 · 43.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/configs-sync-binaries"><b>configs-sync-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 5 tags · linux/arm64 · 43.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/configs-sync-binaries:latest
@@ -5317,10 +5412,12 @@ docker pull ghcr.io/diegonmarcos/configs-sync-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787321305`](https://github.com/users/diegonmarcos/packages/container/configs-sync-binaries/1787321305) |
+| 🟢 | `6606956b8d42` `latest` | Dec 18, 2026 | [`1794478615`](https://github.com/users/diegonmarcos/packages/container/configs-sync-binaries/1794478615) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794152058`](https://github.com/users/diegonmarcos/packages/container/configs-sync-binaries/1794152058) |
+| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787321305`](https://github.com/users/diegonmarcos/packages/container/configs-sync-binaries/1787321305) |
 | 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787320983`](https://github.com/users/diegonmarcos/packages/container/configs-sync-binaries/1787320983) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779049468`](https://github.com/users/diegonmarcos/packages/container/configs-sync-binaries/1779049468) |
-| ⚪ | *8 untagged image layers* | | |
+| | *… +1 more SHA builds* | | |
+| ⚪ | *12 untagged image layers* | | |
 
 </details>
 
@@ -5333,13 +5430,13 @@ docker pull ghcr.io/diegonmarcos/configs-sync-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787319112`](https://github.com/users/diegonmarcos/packages/container/configs-sync-configs/1787319112) |
-| ⚪ | *3 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794477023`](https://github.com/users/diegonmarcos/packages/container/configs-sync-configs/1794477023) |
+| ⚪ | *5 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale"><b>contacts-radicale</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 138 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale"><b>contacts-radicale</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 145 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/contacts-radicale:latest
@@ -5347,17 +5444,17 @@ docker pull ghcr.io/diegonmarcos/contacts-radicale:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787488385`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1787488385) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787385491`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1787385491) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787381731`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1787381731) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777052671`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1777052671) |
-| | *… +134 more SHA builds* | | |
-| ⚪ | *196 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795773344`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1795773344) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795602512`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1795602512) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795591200`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1795591200) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795492015`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale/1795492015) |
+| | *… +141 more SHA builds* | | |
+| ⚪ | *213 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale-binaries"><b>contacts-radicale-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 138 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/contacts-radicale-binaries"><b>contacts-radicale-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 145 tags · linux/arm64 · 42.3 MB · port 5232</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/contacts-radicale-binaries:latest
@@ -5365,12 +5462,12 @@ docker pull ghcr.io/diegonmarcos/contacts-radicale-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787488803`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1787488803) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787386094`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1787386094) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787382208`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1787382208) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777052861`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1777052861) |
-| | *… +134 more SHA builds* | | |
-| ⚪ | *196 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795773855`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1795773855) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795602855`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1795602855) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795591671`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1795591671) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795492470`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-binaries/1795492470) |
+| | *… +141 more SHA builds* | | |
+| ⚪ | *213 untagged image layers* | | |
 
 </details>
 
@@ -5383,8 +5480,8 @@ docker pull ghcr.io/diegonmarcos/contacts-radicale-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787486545`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-configs/1787486545) |
-| ⚪ | *211 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795771745`](https://github.com/users/diegonmarcos/packages/container/contacts-radicale-configs/1795771745) |
+| ⚪ | *220 untagged image layers* | | |
 
 </details>
 
@@ -5501,7 +5598,7 @@ docker pull ghcr.io/diegonmarcos/crawlee-redis:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/crowdsec"><b>crowdsec</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 75 tags · linux/arm64 · 126.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/crowdsec"><b>crowdsec</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/arm64 · 126.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/crowdsec:latest
@@ -5509,17 +5606,17 @@ docker pull ghcr.io/diegonmarcos/crowdsec:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787337216`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1787337216) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787337090`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1787337090) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777038621`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1777038621) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947086`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1776947086) |
-| | *… +71 more SHA builds* | | |
-| ⚪ | *106 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795569495`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1795569495) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795556610`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1795556610) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795453774`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1795453774) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795353775`](https://github.com/users/diegonmarcos/packages/container/crowdsec/1795353775) |
+| | *… +77 more SHA builds* | | |
+| ⚪ | *119 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/crowdsec-binaries"><b>crowdsec-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 75 tags · linux/arm64 · 126.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/crowdsec-binaries"><b>crowdsec-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/arm64 · 126.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/crowdsec-binaries:latest
@@ -5527,12 +5624,12 @@ docker pull ghcr.io/diegonmarcos/crowdsec-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e5f9b90cf54e` `latest` | Dec 17, 2026 | [`1787337669`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1787337669) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787337615`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1787337615) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777038848`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1777038848) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947404`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1776947404) |
-| | *… +71 more SHA builds* | | |
-| ⚪ | *106 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795569807`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1795569807) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795556944`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1795556944) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795454104`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1795454104) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795354408`](https://github.com/users/diegonmarcos/packages/container/crowdsec-binaries/1795354408) |
+| | *… +77 more SHA builds* | | |
+| ⚪ | *119 untagged image layers* | | |
 
 </details>
 
@@ -5545,8 +5642,8 @@ docker pull ghcr.io/diegonmarcos/crowdsec-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787335332`](https://github.com/users/diegonmarcos/packages/container/crowdsec-configs/1787335332) |
-| ⚪ | *161 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795567844`](https://github.com/users/diegonmarcos/packages/container/crowdsec-configs/1795567844) |
+| ⚪ | *168 untagged image layers* | | |
 
 </details>
 
@@ -5596,7 +5693,7 @@ docker pull ghcr.io/diegonmarcos/cypht-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dagu"><b>dagu</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 289 tags · linux/arm64 · 67.7 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dagu"><b>dagu</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 296 tags · linux/arm64 · 67.7 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/dagu:latest
@@ -5604,18 +5701,18 @@ docker pull ghcr.io/diegonmarcos/dagu:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787456521`](https://github.com/users/diegonmarcos/packages/container/dagu/1787456521) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787456143`](https://github.com/users/diegonmarcos/packages/container/dagu/1787456143) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787323739`](https://github.com/users/diegonmarcos/packages/container/dagu/1787323739) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787323239`](https://github.com/users/diegonmarcos/packages/container/dagu/1787323239) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779046027`](https://github.com/users/diegonmarcos/packages/container/dagu/1779046027) |
-| | *… +284 more SHA builds* | | |
-| ⚪ | *476 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795740783`](https://github.com/users/diegonmarcos/packages/container/dagu/1795740783) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795740644`](https://github.com/users/diegonmarcos/packages/container/dagu/1795740644) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795557969`](https://github.com/users/diegonmarcos/packages/container/dagu/1795557969) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795544952`](https://github.com/users/diegonmarcos/packages/container/dagu/1795544952) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795443001`](https://github.com/users/diegonmarcos/packages/container/dagu/1795443001) |
+| | *… +291 more SHA builds* | | |
+| ⚪ | *499 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dagu-binaries"><b>dagu-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 227 tags · linux/arm64 · 67.7 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dagu-binaries"><b>dagu-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 234 tags · linux/arm64 · 67.7 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/dagu-binaries:latest
@@ -5623,12 +5720,12 @@ docker pull ghcr.io/diegonmarcos/dagu-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787457087`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1787457087) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787323998`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1787323998) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787323659`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1787323659) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779046497`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1779046497) |
-| | *… +223 more SHA builds* | | |
-| ⚪ | *328 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795741403`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1795741403) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795558332`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1795558332) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795545264`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1795545264) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795443497`](https://github.com/users/diegonmarcos/packages/container/dagu-binaries/1795443497) |
+| | *… +230 more SHA builds* | | |
+| ⚪ | *343 untagged image layers* | | |
 
 </details>
 
@@ -5641,13 +5738,13 @@ docker pull ghcr.io/diegonmarcos/dagu-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787454511`](https://github.com/users/diegonmarcos/packages/container/dagu-configs/1787454511) |
-| ⚪ | *444 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795739143`](https://github.com/users/diegonmarcos/packages/container/dagu-configs/1795739143) |
+| ⚪ | *452 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dbgate"><b>dbgate</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 190 tags · linux/arm64 · 171.1 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dbgate"><b>dbgate</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 212 tags · linux/arm64 · 171.2 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/dbgate:latest
@@ -5655,18 +5752,18 @@ docker pull ghcr.io/diegonmarcos/dbgate:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787771294`](https://github.com/users/diegonmarcos/packages/container/dbgate/1787771294) |
-| 🏷️ | `buildcache` | Dec 16, 2026 | [`1777029601`](https://github.com/users/diegonmarcos/packages/container/dbgate/1777029601) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787683491`](https://github.com/users/diegonmarcos/packages/container/dbgate/1787683491) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787675224`](https://github.com/users/diegonmarcos/packages/container/dbgate/1787675224) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787457212`](https://github.com/users/diegonmarcos/packages/container/dbgate/1787457212) |
-| | *… +185 more SHA builds* | | |
-| ⚪ | *270 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795881968`](https://github.com/users/diegonmarcos/packages/container/dbgate/1795881968) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795881812`](https://github.com/users/diegonmarcos/packages/container/dbgate/1795881812) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795877074`](https://github.com/users/diegonmarcos/packages/container/dbgate/1795877074) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795741288`](https://github.com/users/diegonmarcos/packages/container/dbgate/1795741288) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795558273`](https://github.com/users/diegonmarcos/packages/container/dbgate/1795558273) |
+| | *… +207 more SHA builds* | | |
+| ⚪ | *325 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dbgate-binaries"><b>dbgate-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 188 tags · linux/arm64 · 171.1 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/dbgate-binaries"><b>dbgate-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 210 tags · linux/arm64 · 171.2 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/dbgate-binaries:latest
@@ -5674,12 +5771,12 @@ docker pull ghcr.io/diegonmarcos/dbgate-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787771843`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1787771843) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787683899`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1787683899) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787675711`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1787675711) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787457766`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1787457766) |
-| | *… +184 more SHA builds* | | |
-| ⚪ | *219 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795882283`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1795882283) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795877430`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1795877430) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795741780`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1795741780) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795558852`](https://github.com/users/diegonmarcos/packages/container/dbgate-binaries/1795558852) |
+| | *… +206 more SHA builds* | | |
+| ⚪ | *266 untagged image layers* | | |
 
 </details>
 
@@ -5692,13 +5789,13 @@ docker pull ghcr.io/diegonmarcos/dbgate-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787769333`](https://github.com/users/diegonmarcos/packages/container/dbgate-configs/1787769333) |
-| ⚪ | *271 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795880718`](https://github.com/users/diegonmarcos/packages/container/dbgate-configs/1795880718) |
+| ⚪ | *296 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/disk-janitor"><b>disk-janitor</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 128 tags · linux/arm64 · 18.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/disk-janitor"><b>disk-janitor</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 134 tags · linux/arm64 · 18.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/disk-janitor:latest
@@ -5706,18 +5803,18 @@ docker pull ghcr.io/diegonmarcos/disk-janitor:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787332967`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1787332967) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787332693`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1787332693) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787332417`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1787332417) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777036871`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1777036871) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776945079`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1776945079) |
-| | *… +123 more SHA builds* | | |
-| ⚪ | *226 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795565877`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1795565877) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795565701`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1795565701) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795552788`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1795552788) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795450382`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1795450382) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795350930`](https://github.com/users/diegonmarcos/packages/container/disk-janitor/1795350930) |
+| | *… +129 more SHA builds* | | |
+| ⚪ | *246 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/disk-janitor-binaries"><b>disk-janitor-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 127 tags · linux/arm64 · 18.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/disk-janitor-binaries"><b>disk-janitor-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 133 tags · linux/arm64 · 18.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/disk-janitor-binaries:latest
@@ -5725,12 +5822,12 @@ docker pull ghcr.io/diegonmarcos/disk-janitor-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787333491`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1787333491) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787332936`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1787332936) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777037065`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1777037065) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776945297`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1776945297) |
-| | *… +123 more SHA builds* | | |
-| ⚪ | *134 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795566423`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1795566423) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795553241`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1795553241) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795450838`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1795450838) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795351237`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-binaries/1795351237) |
+| | *… +129 more SHA builds* | | |
+| ⚪ | *147 untagged image layers* | | |
 
 </details>
 
@@ -5743,8 +5840,8 @@ docker pull ghcr.io/diegonmarcos/disk-janitor-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787331033`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-configs/1787331033) |
-| ⚪ | *147 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795551054`](https://github.com/users/diegonmarcos/packages/container/disk-janitor-configs/1795551054) |
+| ⚪ | *153 untagged image layers* | | |
 
 </details>
 
@@ -5814,7 +5911,7 @@ docker pull ghcr.io/diegonmarcos/embeddings-api-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/etherpad"><b>etherpad</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/arm64 · 181.6 MB · port 9001</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/etherpad"><b>etherpad</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 87 tags · linux/arm64 · 181.6 MB · port 9001</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/etherpad:latest
@@ -5822,17 +5919,17 @@ docker pull ghcr.io/diegonmarcos/etherpad:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787387697`](https://github.com/users/diegonmarcos/packages/container/etherpad/1787387697) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787383566`](https://github.com/users/diegonmarcos/packages/container/etherpad/1787383566) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777053196`](https://github.com/users/diegonmarcos/packages/container/etherpad/1777053196) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776966384`](https://github.com/users/diegonmarcos/packages/container/etherpad/1776966384) |
-| | *… +77 more SHA builds* | | |
-| ⚪ | *185 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795604063`](https://github.com/users/diegonmarcos/packages/container/etherpad/1795604063) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795593531`](https://github.com/users/diegonmarcos/packages/container/etherpad/1795593531) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795492288`](https://github.com/users/diegonmarcos/packages/container/etherpad/1795492288) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795387462`](https://github.com/users/diegonmarcos/packages/container/etherpad/1795387462) |
+| | *… +83 more SHA builds* | | |
+| ⚪ | *200 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/etherpad-binaries"><b>etherpad-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/arm64 · 181.6 MB · port 9001</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/etherpad-binaries"><b>etherpad-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 87 tags · linux/arm64 · 181.6 MB · port 9001</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/etherpad-binaries:latest
@@ -5840,12 +5937,12 @@ docker pull ghcr.io/diegonmarcos/etherpad-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787388110`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1787388110) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787383952`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1787383952) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777053330`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1777053330) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776966623`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1776966623) |
-| | *… +77 more SHA builds* | | |
-| ⚪ | *113 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795604421`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1795604421) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795594110`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1795594110) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795492833`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1795492833) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795387886`](https://github.com/users/diegonmarcos/packages/container/etherpad-binaries/1795387886) |
+| | *… +83 more SHA builds* | | |
+| ⚪ | *128 untagged image layers* | | |
 
 </details>
 
@@ -5858,8 +5955,8 @@ docker pull ghcr.io/diegonmarcos/etherpad-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787385622`](https://github.com/users/diegonmarcos/packages/container/etherpad-configs/1787385622) |
-| ⚪ | *173 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795602776`](https://github.com/users/diegonmarcos/packages/container/etherpad-configs/1795602776) |
+| ⚪ | *181 untagged image layers* | | |
 
 </details>
 
@@ -5878,7 +5975,7 @@ docker pull ghcr.io/diegonmarcos/etherpad-db:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/filebrowser"><b>filebrowser</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 112 tags · linux/arm64 · 15.2 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/filebrowser"><b>filebrowser</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 119 tags · linux/arm64 · 15.2 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/filebrowser:latest
@@ -5886,17 +5983,17 @@ docker pull ghcr.io/diegonmarcos/filebrowser:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787488565`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1787488565) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787389425`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1787389425) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787387511`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1787387511) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777053902`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1777053902) |
-| | *… +108 more SHA builds* | | |
-| ⚪ | *246 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795773545`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1795773545) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795604443`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1795604443) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795593887`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1795593887) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795495537`](https://github.com/users/diegonmarcos/packages/container/filebrowser/1795495537) |
+| | *… +115 more SHA builds* | | |
+| ⚪ | *263 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/filebrowser-binaries"><b>filebrowser-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 112 tags · linux/arm64 · 15.2 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/filebrowser-binaries"><b>filebrowser-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 119 tags · linux/arm64 · 15.2 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/filebrowser-binaries:latest
@@ -5904,12 +6001,12 @@ docker pull ghcr.io/diegonmarcos/filebrowser-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787488923`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1787488923) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787390011`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1787390011) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787388862`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1787388862) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777054067`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1777054067) |
-| | *… +108 more SHA builds* | | |
-| ⚪ | *177 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795773994`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1795773994) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795604700`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1795604700) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795594298`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1795594298) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795496063`](https://github.com/users/diegonmarcos/packages/container/filebrowser-binaries/1795496063) |
+| | *… +115 more SHA builds* | | |
+| ⚪ | *194 untagged image layers* | | |
 
 </details>
 
@@ -5922,8 +6019,8 @@ docker pull ghcr.io/diegonmarcos/filebrowser-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787486654`](https://github.com/users/diegonmarcos/packages/container/filebrowser-configs/1787486654) |
-| ⚪ | *220 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795772017`](https://github.com/users/diegonmarcos/packages/container/filebrowser-configs/1795772017) |
+| ⚪ | *229 untagged image layers* | | |
 
 </details>
 
@@ -5993,7 +6090,7 @@ docker pull ghcr.io/diegonmarcos/fluent-bit-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner"><b>gha-runner</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 75 tags · linux/arm64 · 4.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner"><b>gha-runner</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 82 tags · linux/arm64 · 4.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/gha-runner:latest
@@ -6001,17 +6098,17 @@ docker pull ghcr.io/diegonmarcos/gha-runner:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `30d29b670712` `latest` | Dec 17, 2026 | [`1788343790`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1788343790) |
-| 🔹 | `3d2926c8c680` | Dec 17, 2026 | [`1788331354`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1788331354) |
-| 🔹 | `ef75bd75081c` | Dec 17, 2026 | [`1788295934`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1788295934) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777025649`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1777025649) |
-| | *… +71 more SHA builds* | | |
-| ⚪ | *106 untagged image layers* | | |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794143979`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1794143979) |
+| 🔹 | `341ca842c685` | Dec 17, 2026 | [`1789897380`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1789897380) |
+| 🔹 | `53feac56c12d` | Dec 17, 2026 | [`1789877981`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1789877981) |
+| 🔹 | `fc8e35a96ee2` | Dec 17, 2026 | [`1789179748`](https://github.com/users/diegonmarcos/packages/container/gha-runner/1789179748) |
+| | *… +78 more SHA builds* | | |
+| ⚪ | *121 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner-binaries"><b>gha-runner-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 75 tags · linux/arm64 · 4.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner-binaries"><b>gha-runner-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 82 tags · linux/arm64 · 4.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/gha-runner-binaries:latest
@@ -6019,17 +6116,17 @@ docker pull ghcr.io/diegonmarcos/gha-runner-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `30d29b670712` `latest` | Dec 17, 2026 | [`1788344167`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1788344167) |
-| 🔹 | `3d2926c8c680` | Dec 17, 2026 | [`1788331777`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1788331777) |
-| 🔹 | `ef75bd75081c` | Dec 17, 2026 | [`1788296766`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1788296766) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777025834`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1777025834) |
-| | *… +71 more SHA builds* | | |
-| ⚪ | *106 untagged image layers* | | |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794144228`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1794144228) |
+| 🔹 | `341ca842c685` | Dec 17, 2026 | [`1789897725`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1789897725) |
+| 🔹 | `53feac56c12d` | Dec 17, 2026 | [`1789878481`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1789878481) |
+| 🔹 | `fc8e35a96ee2` | Dec 17, 2026 | [`1789180202`](https://github.com/users/diegonmarcos/packages/container/gha-runner-binaries/1789180202) |
+| | *… +78 more SHA builds* | | |
+| ⚪ | *121 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner-configs"><b>gha-runner-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner-configs"><b>gha-runner-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/gha-runner-configs:latest
@@ -6037,8 +6134,22 @@ docker pull ghcr.io/diegonmarcos/gha-runner-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788293192`](https://github.com/users/diegonmarcos/packages/container/gha-runner-configs/1788293192) |
-| ⚪ | *135 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794142966`](https://github.com/users/diegonmarcos/packages/container/gha-runner-configs/1794142966) |
+| ⚪ | *145 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gha-runner-ship"><b>gha-runner-ship</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 735.4 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/gha-runner-ship:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `latest` | Dec 18, 2026 | [`1794149867`](https://github.com/users/diegonmarcos/packages/container/gha-runner-ship/1794149867) |
+| ⚪ | *5 untagged image layers* | | |
 
 </details>
 
@@ -6094,7 +6205,7 @@ docker pull ghcr.io/diegonmarcos/git-proxy-api-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gitea"><b>gitea</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 113 tags · linux/arm64 · 66.2 MB · port 22, 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gitea"><b>gitea</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 122 tags · linux/arm64 · 69.6 MB · port 22, 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/gitea:latest
@@ -6102,17 +6213,17 @@ docker pull ghcr.io/diegonmarcos/gitea:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787452295`](https://github.com/users/diegonmarcos/packages/container/gitea/1787452295) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787317082`](https://github.com/users/diegonmarcos/packages/container/gitea/1787317082) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787315668`](https://github.com/users/diegonmarcos/packages/container/gitea/1787315668) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779046138`](https://github.com/users/diegonmarcos/packages/container/gitea/1779046138) |
-| | *… +109 more SHA builds* | | |
-| ⚪ | *270 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795733976`](https://github.com/users/diegonmarcos/packages/container/gitea/1795733976) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795551525`](https://github.com/users/diegonmarcos/packages/container/gitea/1795551525) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795539500`](https://github.com/users/diegonmarcos/packages/container/gitea/1795539500) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795436082`](https://github.com/users/diegonmarcos/packages/container/gitea/1795436082) |
+| | *… +118 more SHA builds* | | |
+| ⚪ | *288 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gitea-binaries"><b>gitea-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 112 tags · linux/arm64 · 66.2 MB · port 22, 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/gitea-binaries"><b>gitea-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 121 tags · linux/arm64 · 69.6 MB · port 22, 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/gitea-binaries:latest
@@ -6120,12 +6231,12 @@ docker pull ghcr.io/diegonmarcos/gitea-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787452689`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1787452689) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787317452`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1787317452) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787316297`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1787316297) |
-| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779046664`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1779046664) |
-| | *… +108 more SHA builds* | | |
-| ⚪ | *209 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795734386`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1795734386) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795551910`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1795551910) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795539801`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1795539801) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795436549`](https://github.com/users/diegonmarcos/packages/container/gitea-binaries/1795436549) |
+| | *… +117 more SHA builds* | | |
+| ⚪ | *227 untagged image layers* | | |
 
 </details>
 
@@ -6138,13 +6249,13 @@ docker pull ghcr.io/diegonmarcos/gitea-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787450335`](https://github.com/users/diegonmarcos/packages/container/gitea-configs/1787450335) |
-| ⚪ | *266 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795732380`](https://github.com/users/diegonmarcos/packages/container/gitea-configs/1795732380) |
+| ⚪ | *276 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp"><b>google-personal-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 405 tags · linux/arm64 · 135.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp"><b>google-personal-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 430 tags · linux/arm64 · 135.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/google-personal-mcp:latest
@@ -6152,18 +6263,18 @@ docker pull ghcr.io/diegonmarcos/google-personal-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787767683`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1787767683) |
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787767677`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1787767677) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787448819`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1787448819) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787313118`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1787313118) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787311501`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1787311501) |
-| | *… +400 more SHA builds* | | |
-| ⚪ | *940 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795983401`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1795983401) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795983183`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1795983183) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795873565`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1795873565) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795733778`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1795733778) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795548100`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp/1795548100) |
+| | *… +425 more SHA builds* | | |
+| ⚪ | *1044 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries"><b>google-personal-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 397 tags · linux/arm64 · 135.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-personal-mcp-binaries"><b>google-personal-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 422 tags · linux/arm64 · 135.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/google-personal-mcp-binaries:latest
@@ -6171,12 +6282,12 @@ docker pull ghcr.io/diegonmarcos/google-personal-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787768340`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1787768340) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787449231`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1787449231) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787313582`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1787313582) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787311988`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1787311988) |
-| | *… +393 more SHA builds* | | |
-| ⚪ | *634 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795983936`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1795983936) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795874181`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1795874181) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795734190`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1795734190) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795548526`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-binaries/1795548526) |
+| | *… +418 more SHA builds* | | |
+| ⚪ | *704 untagged image layers* | | |
 
 </details>
 
@@ -6189,13 +6300,13 @@ docker pull ghcr.io/diegonmarcos/google-personal-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787764485`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-configs/1787764485) |
-| ⚪ | *636 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795980891`](https://github.com/users/diegonmarcos/packages/container/google-personal-mcp-configs/1795980891) |
+| ⚪ | *671 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp"><b>google-workspace-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 381 tags · linux/arm64 · 134.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp"><b>google-workspace-mcp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 382 tags · linux/arm64 · 134.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/google-workspace-mcp:latest
@@ -6203,18 +6314,18 @@ docker pull ghcr.io/diegonmarcos/google-workspace-mcp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `9127fe40d9d5` `latest` | Dec 16, 2026 | [`1779046364`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1779046364) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794143463`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1794143463) |
 | 🏷️ | `buildcache` | Dec 14, 2026 | [`1760725939`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1760725939) |
+| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779046364`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1779046364) |
 | 🔹 | `d107b6a51e72` | Dec 16, 2026 | [`1778768231`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1778768231) |
 | 🔹 | `9f1b6d58baec` | Dec 16, 2026 | [`1777656849`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1777656849) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777025575`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp/1777025575) |
-| | *… +376 more SHA builds* | | |
-| ⚪ | *699 untagged image layers* | | |
+| | *… +377 more SHA builds* | | |
+| ⚪ | *701 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp-binaries"><b>google-workspace-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 174 tags · linux/arm64 · 134.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp-binaries"><b>google-workspace-mcp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 175 tags · linux/arm64 · 134.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/google-workspace-mcp-binaries:latest
@@ -6222,17 +6333,17 @@ docker pull ghcr.io/diegonmarcos/google-workspace-mcp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `9127fe40d9d5` `latest` | Dec 16, 2026 | [`1779046818`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-binaries/1779046818) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794143699`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-binaries/1794143699) |
+| 🔹 | `9127fe40d9d5` | Dec 16, 2026 | [`1779046818`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-binaries/1779046818) |
 | 🔹 | `d107b6a51e72` | Dec 16, 2026 | [`1778768915`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-binaries/1778768915) |
 | 🔹 | `9f1b6d58baec` | Dec 16, 2026 | [`1777657090`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-binaries/1777657090) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777025763`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-binaries/1777025763) |
-| | *… +170 more SHA builds* | | |
-| ⚪ | *220 untagged image layers* | | |
+| | *… +171 more SHA builds* | | |
+| ⚪ | *222 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp-configs"><b>google-workspace-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/google-workspace-mcp-configs"><b>google-workspace-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/google-workspace-mcp-configs:latest
@@ -6240,13 +6351,13 @@ docker pull ghcr.io/diegonmarcos/google-workspace-mcp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1779043832`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-configs/1779043832) |
-| ⚪ | *322 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794142298`](https://github.com/users/diegonmarcos/packages/container/google-workspace-mcp-configs/1794142298) |
+| ⚪ | *323 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/grist"><b>grist</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 132 tags · linux/arm64 · 312.4 MB · port 8484</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/grist"><b>grist</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 312.4 MB · port 8484</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/grist:latest
@@ -6254,17 +6365,17 @@ docker pull ghcr.io/diegonmarcos/grist:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787490880`](https://github.com/users/diegonmarcos/packages/container/grist/1787490880) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787389884`](https://github.com/users/diegonmarcos/packages/container/grist/1787389884) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787387737`](https://github.com/users/diegonmarcos/packages/container/grist/1787387737) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777054112`](https://github.com/users/diegonmarcos/packages/container/grist/1777054112) |
-| | *… +128 more SHA builds* | | |
-| ⚪ | *271 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795776829`](https://github.com/users/diegonmarcos/packages/container/grist/1795776829) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795605225`](https://github.com/users/diegonmarcos/packages/container/grist/1795605225) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795594463`](https://github.com/users/diegonmarcos/packages/container/grist/1795594463) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795495675`](https://github.com/users/diegonmarcos/packages/container/grist/1795495675) |
+| | *… +135 more SHA builds* | | |
+| ⚪ | *288 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/grist-binaries"><b>grist-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 132 tags · linux/arm64 · 312.4 MB · port 8484</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/grist-binaries"><b>grist-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 312.4 MB · port 8484</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/grist-binaries:latest
@@ -6272,12 +6383,12 @@ docker pull ghcr.io/diegonmarcos/grist-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787491209`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1787491209) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787390332`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1787390332) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787389407`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1787389407) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777054270`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1777054270) |
-| | *… +128 more SHA builds* | | |
-| ⚪ | *194 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795777359`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1795777359) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795605508`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1795605508) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795594801`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1795594801) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795496269`](https://github.com/users/diegonmarcos/packages/container/grist-binaries/1795496269) |
+| | *… +135 more SHA builds* | | |
+| ⚪ | *211 untagged image layers* | | |
 
 </details>
 
@@ -6290,13 +6401,13 @@ docker pull ghcr.io/diegonmarcos/grist-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787489283`](https://github.com/users/diegonmarcos/packages/container/grist-configs/1787489283) |
-| ⚪ | *225 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795775280`](https://github.com/users/diegonmarcos/packages/container/grist-configs/1795775280) |
+| ⚪ | *234 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hedgedoc"><b>hedgedoc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 112 tags · linux/arm64 · 189.7 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hedgedoc"><b>hedgedoc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 119 tags · linux/arm64 · 189.7 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hedgedoc:latest
@@ -6304,17 +6415,17 @@ docker pull ghcr.io/diegonmarcos/hedgedoc:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787491879`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1787491879) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787391781`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1787391781) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787388917`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1787388917) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777054704`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1777054704) |
-| | *… +108 more SHA builds* | | |
-| ⚪ | *251 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795776977`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1795776977) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795607092`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1795607092) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795597288`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1795597288) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795496101`](https://github.com/users/diegonmarcos/packages/container/hedgedoc/1795496101) |
+| | *… +115 more SHA builds* | | |
+| ⚪ | *268 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-binaries"><b>hedgedoc-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 112 tags · linux/arm64 · 189.7 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hedgedoc-binaries"><b>hedgedoc-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 119 tags · linux/arm64 · 189.7 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hedgedoc-binaries:latest
@@ -6322,12 +6433,12 @@ docker pull ghcr.io/diegonmarcos/hedgedoc-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787492307`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1787492307) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787392174`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1787392174) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787389622`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1787389622) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777054880`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1777054880) |
-| | *… +108 more SHA builds* | | |
-| ⚪ | *180 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795777471`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1795777471) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795607557`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1795607557) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795597715`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1795597715) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795496584`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-binaries/1795496584) |
+| | *… +115 more SHA builds* | | |
+| ⚪ | *197 untagged image layers* | | |
 
 </details>
 
@@ -6340,8 +6451,8 @@ docker pull ghcr.io/diegonmarcos/hedgedoc-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787489920`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-configs/1787489920) |
-| ⚪ | *226 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795775266`](https://github.com/users/diegonmarcos/packages/container/hedgedoc-configs/1795775266) |
+| ⚪ | *235 untagged image layers* | | |
 
 </details>
 
@@ -6360,7 +6471,7 @@ docker pull ghcr.io/diegonmarcos/hedgedoc-db:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hermes-agent"><b>hermes-agent</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 144 tags · linux/arm64 · 1.18 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hermes-agent"><b>hermes-agent</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 151 tags · linux/arm64 · 1.30 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hermes-agent:latest
@@ -6368,18 +6479,18 @@ docker pull ghcr.io/diegonmarcos/hermes-agent:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787372892`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1787372892) |
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787364224`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1787364224) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787362386`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1787362386) |
-| 🔹 | `ec4f7c8785ac` | Dec 16, 2026 | [`1779367565`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1779367565) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776956410`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1776956410) |
-| | *… +139 more SHA builds* | | |
-| ⚪ | *371 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795587481`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1795587481) |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795587409`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1795587409) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795577298`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1795577298) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795474479`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1795474479) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795372420`](https://github.com/users/diegonmarcos/packages/container/hermes-agent/1795372420) |
+| | *… +146 more SHA builds* | | |
+| ⚪ | *400 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hermes-agent-binaries"><b>hermes-agent-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 143 tags · linux/arm64 · 1.18 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hermes-agent-binaries"><b>hermes-agent-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 150 tags · linux/arm64 · 1.30 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hermes-agent-binaries:latest
@@ -6387,12 +6498,12 @@ docker pull ghcr.io/diegonmarcos/hermes-agent-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787365064`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1787365064) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787362818`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1787362818) |
-| 🔹 | `ec4f7c8785ac` | Dec 16, 2026 | [`1779368000`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1779368000) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776956589`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1776956589) |
-| | *… +139 more SHA builds* | | |
-| ⚪ | *200 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795587856`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1795587856) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795577764`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1795577764) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795474944`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1795474944) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795372805`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-binaries/1795372805) |
+| | *… +146 more SHA builds* | | |
+| ⚪ | *220 untagged image layers* | | |
 
 </details>
 
@@ -6405,13 +6516,13 @@ docker pull ghcr.io/diegonmarcos/hermes-agent-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787357185`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-configs/1787357185) |
-| ⚪ | *205 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795581581`](https://github.com/users/diegonmarcos/packages/container/hermes-agent-configs/1795581581) |
+| ⚪ | *214 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hickory-dns"><b>hickory-dns</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 134 tags · linux/amd64 · 11.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hickory-dns"><b>hickory-dns</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 140 tags · linux/amd64 · 11.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hickory-dns:latest
@@ -6419,17 +6530,17 @@ docker pull ghcr.io/diegonmarcos/hickory-dns:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787429501`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1787429501) |
-| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786510221`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1786510221) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786191241`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1786191241) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777075348`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1777075348) |
-| | *… +130 more SHA builds* | | |
-| ⚪ | *296 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795620429`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1795620429) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555401`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1795555401) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795518177`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1795518177) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795325736`](https://github.com/users/diegonmarcos/packages/container/hickory-dns/1795325736) |
+| | *… +136 more SHA builds* | | |
+| ⚪ | *309 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hickory-dns-binaries"><b>hickory-dns-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 132 tags · linux/amd64 · 11.6 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hickory-dns-binaries"><b>hickory-dns-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 138 tags · linux/amd64 · 11.6 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hickory-dns-binaries:latest
@@ -6437,12 +6548,12 @@ docker pull ghcr.io/diegonmarcos/hickory-dns-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787430344`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1787430344) |
-| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786510698`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1786510698) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786191569`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1786191569) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777075528`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1777075528) |
-| | *… +128 more SHA builds* | | |
-| ⚪ | *255 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795620928`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1795620928) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555836`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1795555836) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795518605`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1795518605) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795326225`](https://github.com/users/diegonmarcos/packages/container/hickory-dns-binaries/1795326225) |
+| | *… +134 more SHA builds* | | |
+| ⚪ | *268 untagged image layers* | | |
 
 </details>
 
@@ -6569,7 +6680,7 @@ docker pull ghcr.io/diegonmarcos/http-to-smtp-proxy-api-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy"><b>introspect-proxy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 430 tags · linux/arm64 · 55.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy"><b>introspect-proxy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 435 tags · linux/arm64 · 55.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/introspect-proxy:latest
@@ -6577,18 +6688,18 @@ docker pull ghcr.io/diegonmarcos/introspect-proxy:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787341099`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1787341099) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787339373`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1787339373) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787339399`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1787339399) |
-| 🔹 | `8bbc655e7213` | Dec 17, 2026 | [`1786342983`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1786342983) |
-| 🔹 | `68fa2a4808b7` | Dec 17, 2026 | [`1786340234`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1786340234) |
-| | *… +425 more SHA builds* | | |
-| ⚪ | *737 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795571997`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1795571997) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795571843`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1795571843) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795558640`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1795558640) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795456172`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1795456172) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795355725`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy/1795355725) |
+| | *… +430 more SHA builds* | | |
+| ⚪ | *750 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-binaries"><b>introspect-proxy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 161 tags · linux/arm64 · 55.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-binaries"><b>introspect-proxy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 166 tags · linux/arm64 · 55.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/introspect-proxy-binaries:latest
@@ -6596,12 +6707,12 @@ docker pull ghcr.io/diegonmarcos/introspect-proxy-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787341669`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1787341669) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787339810`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1787339810) |
-| 🔹 | `8bbc655e7213` | Dec 17, 2026 | [`1786343269`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1786343269) |
-| 🔹 | `68fa2a4808b7` | Dec 17, 2026 | [`1786340604`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1786340604) |
-| | *… +157 more SHA builds* | | |
-| ⚪ | *258 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795572362`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1795572362) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795558971`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1795558971) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795456530`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1795456530) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795356231`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-binaries/1795356231) |
+| | *… +162 more SHA builds* | | |
+| ⚪ | *269 untagged image layers* | | |
 
 </details>
 
@@ -6614,13 +6725,13 @@ docker pull ghcr.io/diegonmarcos/introspect-proxy-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787339499`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-configs/1787339499) |
-| ⚪ | *403 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795570439`](https://github.com/users/diegonmarcos/packages/container/introspect-proxy-configs/1795570439) |
+| ⚪ | *409 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-go"><b>introspect-proxy-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 12 tags · linux/arm64 · 3.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-go"><b>introspect-proxy-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 days ago · 12 tags · linux/arm64 · 3.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/introspect-proxy-go:latest
@@ -6639,7 +6750,7 @@ docker pull ghcr.io/diegonmarcos/introspect-proxy-go:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-go-binaries"><b>introspect-proxy-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 11 tags · linux/arm64 · 3.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-go-binaries"><b>introspect-proxy-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 days ago · 11 tags · linux/arm64 · 3.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/introspect-proxy-go-binaries:latest
@@ -6657,7 +6768,7 @@ docker pull ghcr.io/diegonmarcos/introspect-proxy-go-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-go-configs"><b>introspect-proxy-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/introspect-proxy-go-configs"><b>introspect-proxy-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/introspect-proxy-go-configs:latest
@@ -6671,7 +6782,7 @@ docker pull ghcr.io/diegonmarcos/introspect-proxy-go-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar"><b>jev-sidecar</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 163 tags · linux/arm64 · 41.4 MB · port 3110</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar"><b>jev-sidecar</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 170 tags · linux/arm64 · 41.4 MB · port 3110</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/jev-sidecar:latest
@@ -6679,18 +6790,18 @@ docker pull ghcr.io/diegonmarcos/jev-sidecar:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787434384`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1787434384) |
-| 🏷️ | `buildcache` | Dec 16, 2026 | [`1777015435`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1777015435) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787286825`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1787286825) |
-| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778601426`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1778601426) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777015695`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1777015695) |
-| | *… +158 more SHA builds* | | |
-| ⚪ | *273 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795717768`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1795717768) |
+| 🏷️ | `buildcache` | Dec 14, 2026 | [`1760948277`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1760948277) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795537880`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1795537880) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795516103`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1795516103) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795413422`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar/1795413422) |
+| | *… +165 more SHA builds* | | |
+| ⚪ | *286 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-binaries"><b>jev-sidecar-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 162 tags · linux/arm64 · 41.4 MB · port 3110</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-binaries"><b>jev-sidecar-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 169 tags · linux/arm64 · 41.4 MB · port 3110</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/jev-sidecar-binaries:latest
@@ -6698,12 +6809,12 @@ docker pull ghcr.io/diegonmarcos/jev-sidecar-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787434938`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1787434938) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787287504`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1787287504) |
-| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778601821`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1778601821) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777015934`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1777015934) |
-| | *… +158 more SHA builds* | | |
-| ⚪ | *235 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795718142`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1795718142) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795538395`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1795538395) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795516555`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1795516555) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795413734`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-binaries/1795413734) |
+| | *… +165 more SHA builds* | | |
+| ⚪ | *248 untagged image layers* | | |
 
 </details>
 
@@ -6716,13 +6827,13 @@ docker pull ghcr.io/diegonmarcos/jev-sidecar-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787431605`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-configs/1787431605) |
-| ⚪ | *190 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795715792`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-configs/1795715792) |
+| ⚪ | *197 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go"><b>jev-sidecar-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 30 tags · linux/arm64 · 3.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go"><b>jev-sidecar-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 31 tags · linux/arm64 · 3.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/jev-sidecar-go:latest
@@ -6730,18 +6841,18 @@ docker pull ghcr.io/diegonmarcos/jev-sidecar-go:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `1b1a2d0bb278` `latest` | Dec 16, 2026 | [`1778599316`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1778599316) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794132417`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1794132417) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1776922017`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1776922017) |
+| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778599316`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1778599316) |
 | 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777017490`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1777017490) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776921988`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1776921988) |
-| 🔹 | `fbe4e883486b` | Dec 14, 2026 | [`1761030282`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go/1761030282) |
-| | *… +25 more SHA builds* | | |
-| ⚪ | *89 untagged image layers* | | |
+| | *… +26 more SHA builds* | | |
+| ⚪ | *91 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-binaries"><b>jev-sidecar-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 29 tags · linux/arm64 · 3.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-binaries"><b>jev-sidecar-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 30 tags · linux/arm64 · 3.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/jev-sidecar-go-binaries:latest
@@ -6749,17 +6860,17 @@ docker pull ghcr.io/diegonmarcos/jev-sidecar-go-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `1b1a2d0bb278` `latest` | Dec 16, 2026 | [`1778599558`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-binaries/1778599558) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794132652`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-binaries/1794132652) |
+| 🔹 | `1b1a2d0bb278` | Dec 16, 2026 | [`1778599558`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-binaries/1778599558) |
 | 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777017656`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-binaries/1777017656) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776922226`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-binaries/1776922226) |
-| 🔹 | `fbe4e883486b` | Dec 14, 2026 | [`1761030512`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-binaries/1761030512) |
-| | *… +25 more SHA builds* | | |
-| ⚪ | *66 untagged image layers* | | |
+| | *… +26 more SHA builds* | | |
+| ⚪ | *68 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-configs"><b>jev-sidecar-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/jev-sidecar-go-configs"><b>jev-sidecar-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/jev-sidecar-go-configs:latest
@@ -6767,8 +6878,8 @@ docker pull ghcr.io/diegonmarcos/jev-sidecar-go-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1778597289`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-configs/1778597289) |
-| ⚪ | *33 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794131414`](https://github.com/users/diegonmarcos/packages/container/jev-sidecar-go-configs/1794131414) |
+| ⚪ | *34 untagged image layers* | | |
 
 </details>
 
@@ -6815,7 +6926,7 @@ docker pull ghcr.io/diegonmarcos/kg-graph-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/kg-mcp-configs"><b>kg-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 5 months ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/kg-mcp-configs"><b>kg-mcp-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 6 months ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/kg-mcp-configs:latest
@@ -6929,7 +7040,7 @@ docker pull ghcr.io/diegonmarcos/kg-store-pub-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/languagetool-configs"><b>languagetool-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/languagetool-configs"><b>languagetool-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/languagetool-configs:latest
@@ -6937,8 +7048,8 @@ docker pull ghcr.io/diegonmarcos/languagetool-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777016716`](https://github.com/users/diegonmarcos/packages/container/languagetool-configs/1777016716) |
-| ⚪ | *152 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794131442`](https://github.com/users/diegonmarcos/packages/container/languagetool-configs/1794131442) |
+| ⚪ | *153 untagged image layers* | | |
 
 </details>
 
@@ -7013,7 +7124,7 @@ docker pull ghcr.io/diegonmarcos/lgtm-tempo:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/maddy"><b>maddy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 7 months ago · 3 tags · linux/amd64 · 28.2 MB · port 143, 25, 465, 587, 993</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/maddy"><b>maddy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 8 months ago · 3 tags · linux/amd64 · 28.2 MB · port 143, 25, 465, 587, 993</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/maddy:latest
@@ -7029,7 +7140,7 @@ docker pull ghcr.io/diegonmarcos/maddy:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/maddy-binaries"><b>maddy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 185 tags · linux/amd64 · 34.2 MB · port 143, 25, 465, 587, 993</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/maddy-binaries"><b>maddy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 190 tags · linux/amd64 · 34.2 MB · port 143, 25, 465, 587, 993</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/maddy-binaries:latest
@@ -7037,18 +7148,18 @@ docker pull ghcr.io/diegonmarcos/maddy-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777049665`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1777049665) |
-| 🏷️ | `buildcache` | Dec 12, 2026 | [`1753771738`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1753771738) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776941239`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1776941239) |
-| 🔹 | `6cc96a642611` | Dec 14, 2026 | [`1761327043`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1761327043) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760916275`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1760916275) |
-| | *… +180 more SHA builds* | | |
-| ⚪ | *211 untagged image layers* | | |
+| 🟢 | `bbb6c39702e1` `latest` | Dec 18, 2026 | [`1795818094`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1795818094) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795535446`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1795535446) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795535460`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1795535460) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795408099`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1795408099) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794172354`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries/1794172354) |
+| | *… +185 more SHA builds* | | |
+| ⚪ | *225 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/maddy-binaries-binaries"><b>maddy-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 154 tags · linux/amd64 · 34.2 MB · port 143, 25, 465, 587, 993</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/maddy-binaries-binaries"><b>maddy-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 159 tags · linux/amd64 · 34.2 MB · port 143, 25, 465, 587, 993</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/maddy-binaries-binaries:latest
@@ -7056,12 +7167,12 @@ docker pull ghcr.io/diegonmarcos/maddy-binaries-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777049866`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1777049866) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776941506`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1776941506) |
-| 🔹 | `6cc96a642611` | Dec 14, 2026 | [`1761327298`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1761327298) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760916431`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1760916431) |
-| | *… +150 more SHA builds* | | |
-| ⚪ | *180 untagged image layers* | | |
+| 🟢 | `bbb6c39702e1` `latest` | Dec 18, 2026 | [`1795818554`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1795818554) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795536088`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1795536088) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795408483`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1795408483) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794172585`](https://github.com/users/diegonmarcos/packages/container/maddy-binaries-binaries/1794172585) |
+| | *… +155 more SHA builds* | | |
+| ⚪ | *190 untagged image layers* | | |
 
 </details>
 
@@ -7113,7 +7224,7 @@ docker pull ghcr.io/diegonmarcos/mail-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mail-puller-binaries"><b>mail-puller-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 187 tags · linux/amd64 · 33.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mail-puller-binaries"><b>mail-puller-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 193 tags · linux/amd64 · 33.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/mail-puller-binaries:latest
@@ -7121,18 +7232,18 @@ docker pull ghcr.io/diegonmarcos/mail-puller-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777050724`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1777050724) |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795537581`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1795537581) |
 | 🏷️ | `buildcache` | Nov 30, 2026 | [`1667054508`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1667054508) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776942500`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1776942500) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760917039`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1760917039) |
-| 🔹 | `3f2685a2527d` | Dec 11, 2026 | [`1744701605`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1744701605) |
-| | *… +182 more SHA builds* | | |
-| ⚪ | *191 untagged image layers* | | |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795409730`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1795409730) |
+| 🔹 | `ff807c5ed0ea` | Dec 18, 2026 | [`1794277522`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1794277522) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794164959`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries/1794164959) |
+| | *… +188 more SHA builds* | | |
+| ⚪ | *206 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mail-puller-binaries-binaries"><b>mail-puller-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 128 tags · linux/amd64 · 33.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mail-puller-binaries-binaries"><b>mail-puller-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 134 tags · linux/amd64 · 33.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/mail-puller-binaries-binaries:latest
@@ -7140,17 +7251,17 @@ docker pull ghcr.io/diegonmarcos/mail-puller-binaries-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777050936`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1777050936) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776942712`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1776942712) |
-| 🔹 | `4fab804845db` | Dec 14, 2026 | [`1760917204`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1760917204) |
-| 🔹 | `3f2685a2527d` | Dec 11, 2026 | [`1744701809`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1744701809) |
-| | *… +124 more SHA builds* | | |
-| ⚪ | *214 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795538009`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1795538009) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795410160`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1795410160) |
+| 🔹 | `ff807c5ed0ea` | Dec 18, 2026 | [`1794277883`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1794277883) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794165250`](https://github.com/users/diegonmarcos/packages/container/mail-puller-binaries-binaries/1794165250) |
+| | *… +130 more SHA builds* | | |
+| ⚪ | *229 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matomo"><b>matomo</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 222 tags · linux/arm64 · 226.4 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matomo"><b>matomo</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 231 tags · linux/arm64 · 226.4 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matomo:latest
@@ -7158,18 +7269,18 @@ docker pull ghcr.io/diegonmarcos/matomo:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787457722`](https://github.com/users/diegonmarcos/packages/container/matomo/1787457722) |
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787457637`](https://github.com/users/diegonmarcos/packages/container/matomo/1787457637) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787324868`](https://github.com/users/diegonmarcos/packages/container/matomo/1787324868) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787324453`](https://github.com/users/diegonmarcos/packages/container/matomo/1787324453) |
-| 🔹 | `e7b9ebdf6ec1` | Dec 17, 2026 | [`1786863236`](https://github.com/users/diegonmarcos/packages/container/matomo/1786863236) |
-| | *… +217 more SHA builds* | | |
-| ⚪ | *394 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795741712`](https://github.com/users/diegonmarcos/packages/container/matomo/1795741712) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1792496522`](https://github.com/users/diegonmarcos/packages/container/matomo/1792496522) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795559001`](https://github.com/users/diegonmarcos/packages/container/matomo/1795559001) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795545811`](https://github.com/users/diegonmarcos/packages/container/matomo/1795545811) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795443804`](https://github.com/users/diegonmarcos/packages/container/matomo/1795443804) |
+| | *… +226 more SHA builds* | | |
+| ⚪ | *417 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matomo-binaries"><b>matomo-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 221 tags · linux/arm64 · 226.4 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matomo-binaries"><b>matomo-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 230 tags · linux/arm64 · 226.4 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matomo-binaries:latest
@@ -7177,12 +7288,12 @@ docker pull ghcr.io/diegonmarcos/matomo-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787458138`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1787458138) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787325185`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1787325185) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787324941`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1787324941) |
-| 🔹 | `e7b9ebdf6ec1` | Dec 17, 2026 | [`1786863772`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1786863772) |
-| | *… +217 more SHA builds* | | |
-| ⚪ | *284 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795742134`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1795742134) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795559359`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1795559359) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795546270`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1795546270) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795444237`](https://github.com/users/diegonmarcos/packages/container/matomo-binaries/1795444237) |
+| | *… +226 more SHA builds* | | |
+| ⚪ | *302 untagged image layers* | | |
 
 </details>
 
@@ -7195,13 +7306,13 @@ docker pull ghcr.io/diegonmarcos/matomo-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787455515`](https://github.com/users/diegonmarcos/packages/container/matomo-configs/1787455515) |
-| ⚪ | *403 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795739863`](https://github.com/users/diegonmarcos/packages/container/matomo-configs/1795739863) |
+| ⚪ | *413 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-continuwuity"><b>matrix-continuwuity</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 143 tags · linux/arm64 · 39.5 MB · port 8008</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-continuwuity"><b>matrix-continuwuity</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 164 tags · linux/arm64 · 39.5 MB · port 8008</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matrix-continuwuity:latest
@@ -7209,17 +7320,17 @@ docker pull ghcr.io/diegonmarcos/matrix-continuwuity:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787775377`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1787775377) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787686758`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1787686758) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787679207`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1787679207) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787474546`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1787474546) |
-| | *… +139 more SHA builds* | | |
-| ⚪ | *240 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795885023`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1795885023) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795880191`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1795880191) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795760170`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1795760170) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795585969`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity/1795585969) |
+| | *… +160 more SHA builds* | | |
+| ⚪ | *286 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-continuwuity-binaries"><b>matrix-continuwuity-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 142 tags · linux/arm64 · 39.5 MB · port 8008</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-continuwuity-binaries"><b>matrix-continuwuity-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 163 tags · linux/arm64 · 39.5 MB · port 8008</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matrix-continuwuity-binaries:latest
@@ -7227,12 +7338,12 @@ docker pull ghcr.io/diegonmarcos/matrix-continuwuity-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787775864`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1787775864) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787687151`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1787687151) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787679609`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1787679609) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787474938`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1787474938) |
-| | *… +138 more SHA builds* | | |
-| ⚪ | *241 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795885329`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1795885329) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795880624`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1795880624) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795760649`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1795760649) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795586274`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-binaries/1795586274) |
+| | *… +159 more SHA builds* | | |
+| ⚪ | *287 untagged image layers* | | |
 
 </details>
 
@@ -7245,13 +7356,13 @@ docker pull ghcr.io/diegonmarcos/matrix-continuwuity-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787773627`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-configs/1787773627) |
-| ⚪ | *356 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795883519`](https://github.com/users/diegonmarcos/packages/container/matrix-continuwuity-configs/1795883519) |
+| ⚪ | *380 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-element"><b>matrix-element</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 145 tags · linux/arm64 · 68.6 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-element"><b>matrix-element</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 167 tags · linux/arm64 · 68.6 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matrix-element:latest
@@ -7259,17 +7370,17 @@ docker pull ghcr.io/diegonmarcos/matrix-element:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787778650`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1787778650) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787686700`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1787686700) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787681921`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1787681921) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787476639`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1787476639) |
-| | *… +141 more SHA builds* | | |
-| ⚪ | *235 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795885700`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1795885700) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795882819`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1795882819) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795760422`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1795760422) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795588122`](https://github.com/users/diegonmarcos/packages/container/matrix-element/1795588122) |
+| | *… +163 more SHA builds* | | |
+| ⚪ | *285 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-element-binaries"><b>matrix-element-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 145 tags · linux/arm64 · 68.6 MB · port 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-element-binaries"><b>matrix-element-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 167 tags · linux/arm64 · 68.6 MB · port 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matrix-element-binaries:latest
@@ -7277,12 +7388,12 @@ docker pull ghcr.io/diegonmarcos/matrix-element-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787779478`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1787779478) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787687100`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1787687100) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787682330`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1787682330) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787477073`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1787477073) |
-| | *… +141 more SHA builds* | | |
-| ⚪ | *235 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795886017`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1795886017) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795883538`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1795883538) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795760785`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1795760785) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795588380`](https://github.com/users/diegonmarcos/packages/container/matrix-element-binaries/1795588380) |
+| | *… +163 more SHA builds* | | |
+| ⚪ | *285 untagged image layers* | | |
 
 </details>
 
@@ -7295,13 +7406,13 @@ docker pull ghcr.io/diegonmarcos/matrix-element-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787776990`](https://github.com/users/diegonmarcos/packages/container/matrix-element-configs/1787776990) |
-| ⚪ | *319 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795884381`](https://github.com/users/diegonmarcos/packages/container/matrix-element-configs/1795884381) |
+| ⚪ | *345 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-mautrix-whatsapp"><b>matrix-mautrix-whatsapp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 141 tags · linux/arm64 · 70.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-mautrix-whatsapp"><b>matrix-mautrix-whatsapp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 163 tags · linux/arm64 · 70.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matrix-mautrix-whatsapp:latest
@@ -7309,17 +7420,17 @@ docker pull ghcr.io/diegonmarcos/matrix-mautrix-whatsapp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787779875`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1787779875) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787688429`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1787688429) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787682463`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1787682463) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787478310`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1787478310) |
-| | *… +137 more SHA builds* | | |
-| ⚪ | *250 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795888407`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1795888407) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795883644`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1795883644) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795763005`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1795763005) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795589329`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp/1795589329) |
+| | *… +159 more SHA builds* | | |
+| ⚪ | *300 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-mautrix-whatsapp-binaries"><b>matrix-mautrix-whatsapp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 141 tags · linux/arm64 · 70.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/matrix-mautrix-whatsapp-binaries"><b>matrix-mautrix-whatsapp-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 163 tags · linux/arm64 · 70.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/matrix-mautrix-whatsapp-binaries:latest
@@ -7327,12 +7438,12 @@ docker pull ghcr.io/diegonmarcos/matrix-mautrix-whatsapp-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `d55e6b3a2205` `latest` | Dec 17, 2026 | [`1787780379`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1787780379) |
-| 🔹 | `2ec24db3b472` | Dec 17, 2026 | [`1787688853`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1787688853) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787682926`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1787682926) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787478799`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1787478799) |
-| | *… +137 more SHA builds* | | |
-| ⚪ | *250 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795888800`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1795888800) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795884141`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1795884141) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795763468`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1795763468) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795589956`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-binaries/1795589956) |
+| | *… +159 more SHA builds* | | |
+| ⚪ | *300 untagged image layers* | | |
 
 </details>
 
@@ -7345,8 +7456,8 @@ docker pull ghcr.io/diegonmarcos/matrix-mautrix-whatsapp-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787777648`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-configs/1787777648) |
-| ⚪ | *324 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795887026`](https://github.com/users/diegonmarcos/packages/container/matrix-mautrix-whatsapp-configs/1795887026) |
+| ⚪ | *350 untagged image layers* | | |
 
 </details>
 
@@ -7454,7 +7565,7 @@ docker pull ghcr.io/diegonmarcos/mattermost-mcp-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mcp-oauth"><b>mcp-oauth</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 65 tags · linux/arm64 · 49.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mcp-oauth"><b>mcp-oauth</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 70 tags · linux/arm64 · 49.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/mcp-oauth:latest
@@ -7462,18 +7573,18 @@ docker pull ghcr.io/diegonmarcos/mcp-oauth:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787341250`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1787341250) |
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787341051`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1787341051) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787341004`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1787341004) |
-| 🔹 | `8bbc655e7213` | Dec 17, 2026 | [`1786342974`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1786342974) |
-| 🔹 | `68fa2a4808b7` | Dec 17, 2026 | [`1786340672`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1786340672) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *128 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795572096`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1795572096) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795571863`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1795571863) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795559085`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1795559085) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795457283`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1795457283) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795357098`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth/1795357098) |
+| | *… +65 more SHA builds* | | |
+| ⚪ | *141 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mcp-oauth-binaries"><b>mcp-oauth-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 64 tags · linux/arm64 · 49.5 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mcp-oauth-binaries"><b>mcp-oauth-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 69 tags · linux/arm64 · 49.5 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/mcp-oauth-binaries:latest
@@ -7481,12 +7592,12 @@ docker pull ghcr.io/diegonmarcos/mcp-oauth-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787341699`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1787341699) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787341483`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1787341483) |
-| 🔹 | `8bbc655e7213` | Dec 17, 2026 | [`1786343237`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1786343237) |
-| 🔹 | `68fa2a4808b7` | Dec 17, 2026 | [`1786340999`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1786340999) |
-| | *… +60 more SHA builds* | | |
-| ⚪ | *92 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795572459`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1795572459) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795559468`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1795559468) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795457859`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1795457859) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795357497`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-binaries/1795357497) |
+| | *… +65 more SHA builds* | | |
+| ⚪ | *103 untagged image layers* | | |
 
 </details>
 
@@ -7499,8 +7610,161 @@ docker pull ghcr.io/diegonmarcos/mcp-oauth-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787339629`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-configs/1787339629) |
-| ⚪ | *135 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795570820`](https://github.com/users/diegonmarcos/packages/container/mcp-oauth-configs/1795570820) |
+| ⚪ | *141 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim"><b>mesh-v6-shim</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 7 tags · linux/arm64 · 5.5 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796125751`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim/1796125751) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795983092`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim/1795983092) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795983039`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim/1795983039) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795872649`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim/1795872649) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795554408`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim/1795554408) |
+| | *… +2 more SHA builds* | | |
+| ⚪ | *18 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-analytics"><b>mesh-v6-shim-analytics</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 7 tags · linux/arm64 · 5.5 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-analytics:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796120410`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics/1796120410) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795980831`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics/1795980831) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795981115`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics/1795981115) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795862740`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics/1795862740) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795623982`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics/1795623982) |
+| | *… +2 more SHA builds* | | |
+| ⚪ | *16 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-analytics-binaries"><b>mesh-v6-shim-analytics-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 6 tags · linux/arm64 · 5.5 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-analytics-binaries:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796120806`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics-binaries/1796120806) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795981561`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics-binaries/1795981561) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795863515`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics-binaries/1795863515) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795624334`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics-binaries/1795624334) |
+| | *… +2 more SHA builds* | | |
+| ⚪ | *13 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-analytics-configs"><b>mesh-v6-shim-analytics-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.8 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-analytics-configs:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `latest` | Dec 18, 2026 | [`1796118378`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-analytics-configs/1796118378) |
+| ⚪ | *20 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-binaries"><b>mesh-v6-shim-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 6 tags · linux/arm64 · 5.5 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-binaries:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796126053`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-binaries/1796126053) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795983403`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-binaries/1795983403) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795873144`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-binaries/1795873144) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795554916`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-binaries/1795554916) |
+| | *… +2 more SHA builds* | | |
+| ⚪ | *13 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-configs"><b>mesh-v6-shim-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-configs:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `latest` | Dec 18, 2026 | [`1796123732`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-configs/1796123732) |
+| ⚪ | *6 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-mail"><b>mesh-v6-shim-mail</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 6 tags · linux/arm64 · 5.5 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-mail:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796122856`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail/1796122856) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795978829`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail/1795978829) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795979087`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail/1795979087) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795863806`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail/1795863806) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795596832`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail/1795596832) |
+| | *… +1 more SHA builds* | | |
+| ⚪ | *12 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-mail-binaries"><b>mesh-v6-shim-mail-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 5 tags · linux/arm64 · 5.5 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-mail-binaries:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `04dae1dc8828` `latest` | Dec 18, 2026 | [`1796123211`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail-binaries/1796123211) |
+| 🔹 | `34547945f81f` | Dec 18, 2026 | [`1795979656`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail-binaries/1795979656) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795864233`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail-binaries/1795864233) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795597338`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail-binaries/1795597338) |
+| | *… +1 more SHA builds* | | |
+| ⚪ | *9 untagged image layers* | | |
+
+</details>
+
+<details>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/mesh-v6-shim-mail-configs"><b>mesh-v6-shim-mail-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.8 MB</sub></summary>
+
+```bash
+docker pull ghcr.io/diegonmarcos/mesh-v6-shim-mail-configs:latest
+```
+
+| | Tag | Published | Digest |
+|:---|:---|:---|:---|
+| 🟢 | `latest` | Dec 18, 2026 | [`1796120662`](https://github.com/users/diegonmarcos/packages/container/mesh-v6-shim-mail-configs/1796120662) |
+| ⚪ | *14 untagged image layers* | | |
 
 </details>
 
@@ -7621,7 +7885,7 @@ docker pull ghcr.io/diegonmarcos/news-gdelt-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/nixhm-sudo-gcp-proxy"><b>nixhm-sudo-gcp-proxy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 264 tags · linux/amd64 · 732.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/nixhm-sudo-gcp-proxy"><b>nixhm-sudo-gcp-proxy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 264 tags · linux/amd64 · 732.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/nixhm-sudo-gcp-proxy:latest
@@ -7657,7 +7921,7 @@ docker pull ghcr.io/diegonmarcos/nixhm-sudo-gcp-t4:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/nixhm-sudo-oci-analytics"><b>nixhm-sudo-oci-analytics</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 264 tags · linux/amd64 · 707.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/nixhm-sudo-oci-analytics"><b>nixhm-sudo-oci-analytics</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 264 tags · linux/amd64 · 707.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/nixhm-sudo-oci-analytics:latest
@@ -7675,7 +7939,7 @@ docker pull ghcr.io/diegonmarcos/nixhm-sudo-oci-analytics:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/nixhm-sudo-oci-mail"><b>nixhm-sudo-oci-mail</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 180 tags · linux/amd64 · 708.0 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/nixhm-sudo-oci-mail"><b>nixhm-sudo-oci-mail</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 180 tags · linux/amd64 · 708.0 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/nixhm-sudo-oci-mail:latest
@@ -7735,7 +7999,7 @@ docker pull ghcr.io/diegonmarcos/nocodb-db:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy"><b>ntfy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 34.2 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy"><b>ntfy</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 149 tags · linux/arm64 · 34.2 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/ntfy:latest
@@ -7743,17 +8007,17 @@ docker pull ghcr.io/diegonmarcos/ntfy:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ec24db3b472` `latest` | Dec 17, 2026 | [`1787684988`](https://github.com/users/diegonmarcos/packages/container/ntfy/1787684988) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787678789`](https://github.com/users/diegonmarcos/packages/container/ntfy/1787678789) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787461359`](https://github.com/users/diegonmarcos/packages/container/ntfy/1787461359) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787327907`](https://github.com/users/diegonmarcos/packages/container/ntfy/1787327907) |
-| | *… +135 more SHA builds* | | |
-| ⚪ | *285 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795745054`](https://github.com/users/diegonmarcos/packages/container/ntfy/1795745054) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795561937`](https://github.com/users/diegonmarcos/packages/container/ntfy/1795561937) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795548392`](https://github.com/users/diegonmarcos/packages/container/ntfy/1795548392) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795446864`](https://github.com/users/diegonmarcos/packages/container/ntfy/1795446864) |
+| | *… +145 more SHA builds* | | |
+| ⚪ | *306 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-binaries"><b>ntfy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 139 tags · linux/arm64 · 34.2 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-binaries"><b>ntfy-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 149 tags · linux/arm64 · 34.2 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/ntfy-binaries:latest
@@ -7761,12 +8025,12 @@ docker pull ghcr.io/diegonmarcos/ntfy-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ec24db3b472` `latest` | Dec 17, 2026 | [`1787685471`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1787685471) |
-| 🔹 | `387654d3778c` | Dec 17, 2026 | [`1787679243`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1787679243) |
-| 🔹 | `2ca1ad68a04c` | Dec 17, 2026 | [`1787461969`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1787461969) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787328366`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1787328366) |
-| | *… +135 more SHA builds* | | |
-| ⚪ | *241 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795745617`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1795745617) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795562279`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1795562279) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795548723`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1795548723) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795447200`](https://github.com/users/diegonmarcos/packages/container/ntfy-binaries/1795447200) |
+| | *… +145 more SHA builds* | | |
+| ⚪ | *262 untagged image layers* | | |
 
 </details>
 
@@ -7779,8 +8043,8 @@ docker pull ghcr.io/diegonmarcos/ntfy-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787683421`](https://github.com/users/diegonmarcos/packages/container/ntfy-configs/1787683421) |
-| ⚪ | *276 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795743354`](https://github.com/users/diegonmarcos/packages/container/ntfy-configs/1795743354) |
+| ⚪ | *287 untagged image layers* | | |
 
 </details>
 
@@ -7799,7 +8063,7 @@ docker pull ghcr.io/diegonmarcos/ntfy-github-rss:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-go"><b>ntfy-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 21 tags · linux/arm64 · 4.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-go"><b>ntfy-go</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 23 tags · linux/arm64 · 4.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/ntfy-go:latest
@@ -7807,18 +8071,18 @@ docker pull ghcr.io/diegonmarcos/ntfy-go:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777032452`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1777032452) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794156134`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1794156134) |
 | 🏷️ | `buildcache` | Dec 16, 2026 | [`1777031296`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1777031296) |
+| 🔹 | `5a6f427c5502` | Dec 18, 2026 | [`1793858601`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1793858601) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777032452`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1777032452) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776941047`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1776941047) |
-| 🔹 | `5d2abbb6c1f2` | Dec 14, 2026 | [`1761141741`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1761141741) |
-| 🔹 | `18f9a4f40c5f` | Dec 14, 2026 | [`1761124264`](https://github.com/users/diegonmarcos/packages/container/ntfy-go/1761124264) |
-| | *… +16 more SHA builds* | | |
-| ⚪ | *71 untagged image layers* | | |
+| | *… +18 more SHA builds* | | |
+| ⚪ | *76 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-go-binaries"><b>ntfy-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 20 tags · linux/arm64 · 4.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-go-binaries"><b>ntfy-go-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 22 tags · linux/arm64 · 4.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/ntfy-go-binaries:latest
@@ -7826,17 +8090,17 @@ docker pull ghcr.io/diegonmarcos/ntfy-go-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `b5848f0e387e` `latest` | Dec 16, 2026 | [`1777032699`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1777032699) |
+| 🟢 | `5eba3ba64f42` `latest` | Dec 18, 2026 | [`1794156388`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1794156388) |
+| 🔹 | `5a6f427c5502` | Dec 18, 2026 | [`1793858864`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1793858864) |
+| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777032699`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1777032699) |
 | 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776945274`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1776945274) |
-| 🔹 | `5d2abbb6c1f2` | Dec 14, 2026 | [`1761141922`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1761141922) |
-| 🔹 | `18f9a4f40c5f` | Dec 14, 2026 | [`1761124497`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-binaries/1761124497) |
-| | *… +16 more SHA builds* | | |
-| ⚪ | *51 untagged image layers* | | |
+| | *… +18 more SHA builds* | | |
+| ⚪ | *55 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-go-configs"><b>ntfy-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/ntfy-go-configs"><b>ntfy-go-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/ntfy-go-configs:latest
@@ -7844,8 +8108,8 @@ docker pull ghcr.io/diegonmarcos/ntfy-go-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 16, 2026 | [`1777031577`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-configs/1777031577) |
-| ⚪ | *24 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794154985`](https://github.com/users/diegonmarcos/packages/container/ntfy-go-configs/1794154985) |
+| ⚪ | *26 untagged image layers* | | |
 
 </details>
 
@@ -7969,13 +8233,13 @@ docker pull ghcr.io/diegonmarcos/openclaw-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787471786`](https://github.com/users/diegonmarcos/packages/container/openclaw-configs/1787471786) |
-| ⚪ | *158 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795757899`](https://github.com/users/diegonmarcos/packages/container/openclaw-configs/1795757899) |
+| ⚪ | *162 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/openobserve"><b>openobserve</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 110 tags · linux/arm64 · 74.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/openobserve"><b>openobserve</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 117 tags · linux/arm64 · 74.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/openobserve:latest
@@ -7983,17 +8247,17 @@ docker pull ghcr.io/diegonmarcos/openobserve:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787461699`](https://github.com/users/diegonmarcos/packages/container/openobserve/1787461699) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787328291`](https://github.com/users/diegonmarcos/packages/container/openobserve/1787328291) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787328281`](https://github.com/users/diegonmarcos/packages/container/openobserve/1787328281) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777033045`](https://github.com/users/diegonmarcos/packages/container/openobserve/1777033045) |
-| | *… +106 more SHA builds* | | |
-| ⚪ | *175 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795745346`](https://github.com/users/diegonmarcos/packages/container/openobserve/1795745346) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795561895`](https://github.com/users/diegonmarcos/packages/container/openobserve/1795561895) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795548618`](https://github.com/users/diegonmarcos/packages/container/openobserve/1795548618) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795446874`](https://github.com/users/diegonmarcos/packages/container/openobserve/1795446874) |
+| | *… +113 more SHA builds* | | |
+| ⚪ | *190 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/openobserve-binaries"><b>openobserve-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 110 tags · linux/arm64 · 74.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/openobserve-binaries"><b>openobserve-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 117 tags · linux/arm64 · 74.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/openobserve-binaries:latest
@@ -8001,12 +8265,12 @@ docker pull ghcr.io/diegonmarcos/openobserve-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787462362`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1787462362) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787328852`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1787328852) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787328801`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1787328801) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777033287`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1777033287) |
-| | *… +106 more SHA builds* | | |
-| ⚪ | *175 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795746017`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1795746017) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795562283`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1795562283) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795549012`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1795549012) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795447251`](https://github.com/users/diegonmarcos/packages/container/openobserve-binaries/1795447251) |
+| | *… +113 more SHA builds* | | |
+| ⚪ | *190 untagged image layers* | | |
 
 </details>
 
@@ -8019,8 +8283,8 @@ docker pull ghcr.io/diegonmarcos/openobserve-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787459750`](https://github.com/users/diegonmarcos/packages/container/openobserve-configs/1787459750) |
-| ⚪ | *192 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795743564`](https://github.com/users/diegonmarcos/packages/container/openobserve-configs/1795743564) |
+| ⚪ | *200 untagged image layers* | | |
 
 </details>
 
@@ -8039,7 +8303,7 @@ docker pull ghcr.io/diegonmarcos/paca-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/photoprism"><b>photoprism</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 80 tags · linux/arm64 · 963.1 MB · port 2342, 2442, 2443</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/photoprism"><b>photoprism</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 86 tags · linux/arm64 · 963.1 MB · port 2342, 2442, 2443</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/photoprism:latest
@@ -8047,17 +8311,17 @@ docker pull ghcr.io/diegonmarcos/photoprism:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787376741`](https://github.com/users/diegonmarcos/packages/container/photoprism/1787376741) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787373273`](https://github.com/users/diegonmarcos/packages/container/photoprism/1787373273) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777049270`](https://github.com/users/diegonmarcos/packages/container/photoprism/1777049270) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776960602`](https://github.com/users/diegonmarcos/packages/container/photoprism/1776960602) |
-| | *… +76 more SHA builds* | | |
-| ⚪ | *189 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795596250`](https://github.com/users/diegonmarcos/packages/container/photoprism/1795596250) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795585102`](https://github.com/users/diegonmarcos/packages/container/photoprism/1795585102) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795485569`](https://github.com/users/diegonmarcos/packages/container/photoprism/1795485569) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795380083`](https://github.com/users/diegonmarcos/packages/container/photoprism/1795380083) |
+| | *… +82 more SHA builds* | | |
+| ⚪ | *202 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/photoprism-binaries"><b>photoprism-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 80 tags · linux/arm64 · 963.1 MB · port 2342, 2442, 2443</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/photoprism-binaries"><b>photoprism-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 86 tags · linux/arm64 · 963.1 MB · port 2342, 2442, 2443</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/photoprism-binaries:latest
@@ -8065,12 +8329,12 @@ docker pull ghcr.io/diegonmarcos/photoprism-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787377130`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1787377130) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787373697`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1787373697) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777049413`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1777049413) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776960799`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1776960799) |
-| | *… +76 more SHA builds* | | |
-| ⚪ | *111 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795596518`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1795596518) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795585412`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1795585412) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795485918`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1795485918) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795380384`](https://github.com/users/diegonmarcos/packages/container/photoprism-binaries/1795380384) |
+| | *… +82 more SHA builds* | | |
+| ⚪ | *124 untagged image layers* | | |
 
 </details>
 
@@ -8083,8 +8347,8 @@ docker pull ghcr.io/diegonmarcos/photoprism-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787375250`](https://github.com/users/diegonmarcos/packages/container/photoprism-configs/1787375250) |
-| ⚪ | *196 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795594502`](https://github.com/users/diegonmarcos/packages/container/photoprism-configs/1795594502) |
+| ⚪ | *203 untagged image layers* | | |
 
 </details>
 
@@ -8164,7 +8428,7 @@ docker pull ghcr.io/diegonmarcos/photos-webhook-db:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/postlite"><b>postlite</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 44 tags · linux/arm64 · 35.8 MB · port 5432</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/postlite"><b>postlite</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 days ago · 44 tags · linux/arm64 · 35.8 MB · port 5432</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/postlite:latest
@@ -8183,7 +8447,7 @@ docker pull ghcr.io/diegonmarcos/postlite:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/postlite-binaries"><b>postlite-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 32 tags · linux/arm64 · 35.8 MB · port 5432</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/postlite-binaries"><b>postlite-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 days ago · 32 tags · linux/arm64 · 35.8 MB · port 5432</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/postlite-binaries:latest
@@ -8201,7 +8465,7 @@ docker pull ghcr.io/diegonmarcos/postlite-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/postlite-configs"><b>postlite-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published yesterday · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/postlite-configs"><b>postlite-configs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 days ago · 1 tags · linux/arm64 · 1.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/postlite-configs:latest
@@ -8299,7 +8563,7 @@ docker pull ghcr.io/diegonmarcos/radicale-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/redis"><b>redis</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 133 tags · linux/arm64 · 37.0 MB · port 6379</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/redis"><b>redis</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 140 tags · linux/arm64 · 37.0 MB · port 6379</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/redis:latest
@@ -8307,17 +8571,17 @@ docker pull ghcr.io/diegonmarcos/redis:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787452972`](https://github.com/users/diegonmarcos/packages/container/redis/1787452972) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787317281`](https://github.com/users/diegonmarcos/packages/container/redis/1787317281) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787316049`](https://github.com/users/diegonmarcos/packages/container/redis/1787316049) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786190650`](https://github.com/users/diegonmarcos/packages/container/redis/1786190650) |
-| | *… +129 more SHA builds* | | |
-| ⚪ | *252 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795737377`](https://github.com/users/diegonmarcos/packages/container/redis/1795737377) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795551732`](https://github.com/users/diegonmarcos/packages/container/redis/1795551732) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795539598`](https://github.com/users/diegonmarcos/packages/container/redis/1795539598) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795436224`](https://github.com/users/diegonmarcos/packages/container/redis/1795436224) |
+| | *… +136 more SHA builds* | | |
+| ⚪ | *267 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/redis-binaries"><b>redis-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 127 tags · linux/arm64 · 37.0 MB · port 6379</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/redis-binaries"><b>redis-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 134 tags · linux/arm64 · 37.0 MB · port 6379</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/redis-binaries:latest
@@ -8325,12 +8589,12 @@ docker pull ghcr.io/diegonmarcos/redis-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787453505`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1787453505) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787317600`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1787317600) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787316620`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1787316620) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786190946`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1786190946) |
-| | *… +123 more SHA builds* | | |
-| ⚪ | *224 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795737803`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1795737803) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795552045`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1795552045) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795539899`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1795539899) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795436627`](https://github.com/users/diegonmarcos/packages/container/redis-binaries/1795436627) |
+| | *… +130 more SHA builds* | | |
+| ⚪ | *239 untagged image layers* | | |
 
 </details>
 
@@ -8343,13 +8607,13 @@ docker pull ghcr.io/diegonmarcos/redis-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787450897`](https://github.com/users/diegonmarcos/packages/container/redis-configs/1787450897) |
-| ⚪ | *492 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795735655`](https://github.com/users/diegonmarcos/packages/container/redis-configs/1795735655) |
+| ⚪ | *500 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/revealmd"><b>revealmd</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 111 tags · linux/arm64 · 387.5 MB · port 1948</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/revealmd"><b>revealmd</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 118 tags · linux/arm64 · 387.5 MB · port 1948</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/revealmd:latest
@@ -8357,17 +8621,17 @@ docker pull ghcr.io/diegonmarcos/revealmd:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787491877`](https://github.com/users/diegonmarcos/packages/container/revealmd/1787491877) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787393612`](https://github.com/users/diegonmarcos/packages/container/revealmd/1787393612) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787392554`](https://github.com/users/diegonmarcos/packages/container/revealmd/1787392554) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777055519`](https://github.com/users/diegonmarcos/packages/container/revealmd/1777055519) |
-| | *… +107 more SHA builds* | | |
-| ⚪ | *241 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795777344`](https://github.com/users/diegonmarcos/packages/container/revealmd/1795777344) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795607595`](https://github.com/users/diegonmarcos/packages/container/revealmd/1795607595) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795597505`](https://github.com/users/diegonmarcos/packages/container/revealmd/1795597505) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795499140`](https://github.com/users/diegonmarcos/packages/container/revealmd/1795499140) |
+| | *… +114 more SHA builds* | | |
+| ⚪ | *258 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/revealmd-binaries"><b>revealmd-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 111 tags · linux/arm64 · 387.5 MB · port 1948</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/revealmd-binaries"><b>revealmd-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 118 tags · linux/arm64 · 387.5 MB · port 1948</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/revealmd-binaries:latest
@@ -8375,12 +8639,12 @@ docker pull ghcr.io/diegonmarcos/revealmd-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787492246`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1787492246) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787394135`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1787394135) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787393218`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1787393218) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777055691`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1777055691) |
-| | *… +107 more SHA builds* | | |
-| ⚪ | *176 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795777694`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1795777694) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795607839`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1795607839) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795597921`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1795597921) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795499559`](https://github.com/users/diegonmarcos/packages/container/revealmd-binaries/1795499559) |
+| | *… +114 more SHA builds* | | |
+| ⚪ | *193 untagged image layers* | | |
 
 </details>
 
@@ -8393,8 +8657,8 @@ docker pull ghcr.io/diegonmarcos/revealmd-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787490151`](https://github.com/users/diegonmarcos/packages/container/revealmd-configs/1787490151) |
-| ⚪ | *218 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795775507`](https://github.com/users/diegonmarcos/packages/container/revealmd-configs/1795775507) |
+| ⚪ | *227 untagged image layers* | | |
 
 </details>
 
@@ -8572,7 +8836,7 @@ docker pull ghcr.io/diegonmarcos/scrappers-api-configs:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/send"><b>send</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 111 tags · linux/arm64 · 93.0 MB · port 1443</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/send"><b>send</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 118 tags · linux/arm64 · 93.0 MB · port 1443</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/send:latest
@@ -8580,17 +8844,17 @@ docker pull ghcr.io/diegonmarcos/send:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787494218`](https://github.com/users/diegonmarcos/packages/container/send/1787494218) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787394122`](https://github.com/users/diegonmarcos/packages/container/send/1787394122) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787392967`](https://github.com/users/diegonmarcos/packages/container/send/1787392967) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777055917`](https://github.com/users/diegonmarcos/packages/container/send/1777055917) |
-| | *… +107 more SHA builds* | | |
-| ⚪ | *176 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795780514`](https://github.com/users/diegonmarcos/packages/container/send/1795780514) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795608467`](https://github.com/users/diegonmarcos/packages/container/send/1795608467) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795598010`](https://github.com/users/diegonmarcos/packages/container/send/1795598010) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795499305`](https://github.com/users/diegonmarcos/packages/container/send/1795499305) |
+| | *… +114 more SHA builds* | | |
+| ⚪ | *193 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/send-binaries"><b>send-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 110 tags · linux/arm64 · 93.0 MB · port 1443</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/send-binaries"><b>send-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 117 tags · linux/arm64 · 93.0 MB · port 1443</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/send-binaries:latest
@@ -8598,12 +8862,12 @@ docker pull ghcr.io/diegonmarcos/send-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787494659`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1787494659) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787394647`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1787394647) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787393504`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1787393504) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777056150`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1777056150) |
-| | *… +106 more SHA builds* | | |
-| ⚪ | *177 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795780917`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1795780917) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795608781`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1795608781) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795598466`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1795598466) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795499716`](https://github.com/users/diegonmarcos/packages/container/send-binaries/1795499716) |
+| | *… +113 more SHA builds* | | |
+| ⚪ | *194 untagged image layers* | | |
 
 </details>
 
@@ -8744,7 +9008,7 @@ docker pull ghcr.io/diegonmarcos/stalwart-binaries:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/stalwart-sorter-binaries"><b>stalwart-sorter-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 183 tags · linux/arm64 · 32.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/stalwart-sorter-binaries"><b>stalwart-sorter-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 192 tags · linux/arm64 · 32.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/stalwart-sorter-binaries:latest
@@ -8752,18 +9016,18 @@ docker pull ghcr.io/diegonmarcos/stalwart-sorter-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787368976`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1787368976) |
-| 🏷️ | `buildcache` | Dec 11, 2026 | [`1744753245`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1744753245) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787367086`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1787367086) |
-| 🔹 | `9f1b6d58baec` | Dec 16, 2026 | [`1777486869`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1777486869) |
-| 🔹 | `b6996f3ff415` | Dec 16, 2026 | [`1777476060`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1777476060) |
-| | *… +178 more SHA builds* | | |
-| ⚪ | *275 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795967711`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1795967711) |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795836707`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1795836707) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795836965`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1795836965) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795763514`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1795763514) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795591352`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries/1795591352) |
+| | *… +187 more SHA builds* | | |
+| ⚪ | *300 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/stalwart-sorter-binaries-binaries"><b>stalwart-sorter-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 182 tags · linux/arm64 · 32.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/stalwart-sorter-binaries-binaries"><b>stalwart-sorter-binaries-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 191 tags · linux/arm64 · 32.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/stalwart-sorter-binaries-binaries:latest
@@ -8771,17 +9035,17 @@ docker pull ghcr.io/diegonmarcos/stalwart-sorter-binaries-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787369395`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1787369395) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787367696`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1787367696) |
-| 🔹 | `9f1b6d58baec` | Dec 16, 2026 | [`1777487164`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1777487164) |
-| 🔹 | `b6996f3ff415` | Dec 16, 2026 | [`1777476257`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1777476257) |
-| | *… +178 more SHA builds* | | |
-| ⚪ | *221 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1795968050`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1795968050) |
+| 🔹 | `bbb6c39702e1` | Dec 18, 2026 | [`1795837423`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1795837423) |
+| 🔹 | `4cfff0736d5e` | Dec 18, 2026 | [`1795763863`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1795763863) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795591731`](https://github.com/users/diegonmarcos/packages/container/stalwart-sorter-binaries-binaries/1795591731) |
+| | *… +187 more SHA builds* | | |
+| ⚪ | *239 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/steel-browser"><b>steel-browser</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 34 tags · linux/arm64 · 972.8 MB · port 3000, 9223</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/steel-browser"><b>steel-browser</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 40 tags · linux/arm64 · 972.8 MB · port 3000, 9223</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/steel-browser:latest
@@ -8789,17 +9053,17 @@ docker pull ghcr.io/diegonmarcos/steel-browser:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787341890`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1787341890) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787341668`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1787341668) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777038937`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1777038937) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947153`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1776947153) |
-| | *… +30 more SHA builds* | | |
-| ⚪ | *63 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795572882`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1795572882) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795559698`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1795559698) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795457393`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1795457393) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795357552`](https://github.com/users/diegonmarcos/packages/container/steel-browser/1795357552) |
+| | *… +36 more SHA builds* | | |
+| ⚪ | *76 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/steel-browser-binaries"><b>steel-browser-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 34 tags · linux/arm64 · 972.8 MB · port 3000, 9223</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/steel-browser-binaries"><b>steel-browser-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 40 tags · linux/arm64 · 972.8 MB · port 3000, 9223</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/steel-browser-binaries:latest
@@ -8807,12 +9071,12 @@ docker pull ghcr.io/diegonmarcos/steel-browser-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787342354`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1787342354) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787342244`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1787342244) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777039139`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1777039139) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776947514`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1776947514) |
-| | *… +30 more SHA builds* | | |
-| ⚪ | *63 untagged image layers* | | |
+| 🟢 | `8362a71beeeb` `latest` | Dec 18, 2026 | [`1795573201`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1795573201) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795560006`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1795560006) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795457790`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1795457790) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795357891`](https://github.com/users/diegonmarcos/packages/container/steel-browser-binaries/1795357891) |
+| | *… +36 more SHA builds* | | |
+| ⚪ | *76 untagged image layers* | | |
 
 </details>
 
@@ -8825,8 +9089,8 @@ docker pull ghcr.io/diegonmarcos/steel-browser-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787340065`](https://github.com/users/diegonmarcos/packages/container/steel-browser-configs/1787340065) |
-| ⚪ | *40 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795571315`](https://github.com/users/diegonmarcos/packages/container/steel-browser-configs/1795571315) |
+| ⚪ | *47 untagged image layers* | | |
 
 </details>
 
@@ -8960,13 +9224,13 @@ docker pull ghcr.io/diegonmarcos/tools-stalwart-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787367504`](https://github.com/users/diegonmarcos/packages/container/tools-stalwart-configs/1787367504) |
-| ⚪ | *474 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795966103`](https://github.com/users/diegonmarcos/packages/container/tools-stalwart-configs/1795966103) |
+| ⚪ | *484 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/umami"><b>umami</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 125 tags · linux/arm64 · 226.0 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/umami"><b>umami</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 132 tags · linux/arm64 · 226.0 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/umami:latest
@@ -8974,18 +9238,18 @@ docker pull ghcr.io/diegonmarcos/umami:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `buildcache` | Dec 17, 2026 | [`1787462278`](https://github.com/users/diegonmarcos/packages/container/umami/1787462278) |
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787462093`](https://github.com/users/diegonmarcos/packages/container/umami/1787462093) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787328798`](https://github.com/users/diegonmarcos/packages/container/umami/1787328798) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787328530`](https://github.com/users/diegonmarcos/packages/container/umami/1787328530) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777033429`](https://github.com/users/diegonmarcos/packages/container/umami/1777033429) |
-| | *… +120 more SHA builds* | | |
-| ⚪ | *293 untagged image layers* | | |
+| 🏷️ | `buildcache` | Dec 18, 2026 | [`1795745744`](https://github.com/users/diegonmarcos/packages/container/umami/1795745744) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795745701`](https://github.com/users/diegonmarcos/packages/container/umami/1795745701) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795562655`](https://github.com/users/diegonmarcos/packages/container/umami/1795562655) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795549301`](https://github.com/users/diegonmarcos/packages/container/umami/1795549301) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795447159`](https://github.com/users/diegonmarcos/packages/container/umami/1795447159) |
+| | *… +127 more SHA builds* | | |
+| ⚪ | *316 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/umami-binaries"><b>umami-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 127 tags · linux/arm64 · 226.0 MB · port 3000</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/umami-binaries"><b>umami-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 134 tags · linux/arm64 · 226.0 MB · port 3000</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/umami-binaries:latest
@@ -8993,12 +9257,12 @@ docker pull ghcr.io/diegonmarcos/umami-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787462676`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1787462676) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787329188`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1787329188) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787328944`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1787328944) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777033587`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1777033587) |
-| | *… +123 more SHA builds* | | |
-| ⚪ | *187 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795746069`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1795746069) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795563051`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1795563051) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795549701`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1795549701) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795447522`](https://github.com/users/diegonmarcos/packages/container/umami-binaries/1795447522) |
+| | *… +130 more SHA builds* | | |
+| ⚪ | *202 untagged image layers* | | |
 
 </details>
 
@@ -9011,13 +9275,13 @@ docker pull ghcr.io/diegonmarcos/umami-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787460093`](https://github.com/users/diegonmarcos/packages/container/umami-configs/1787460093) |
-| ⚪ | *280 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795743773`](https://github.com/users/diegonmarcos/packages/container/umami-configs/1795743773) |
+| ⚪ | *287 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/unbound-dns64"><b>unbound-dns64</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/amd64 · 6.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/unbound-dns64"><b>unbound-dns64</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 86 tags · linux/amd64 · 6.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/unbound-dns64:latest
@@ -9025,17 +9289,17 @@ docker pull ghcr.io/diegonmarcos/unbound-dns64:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787434195`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1787434195) |
-| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786510048`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1786510048) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786191249`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1786191249) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777075403`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1777075403) |
-| | *… +77 more SHA builds* | | |
-| ⚪ | *144 untagged image layers* | | |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795521715`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1795521715) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795326633`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1795326633) |
+| 🔹 | `6606956b8d42` | Dec 18, 2026 | [`1794459251`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1794459251) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794163017`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64/1794163017) |
+| | *… +82 more SHA builds* | | |
+| ⚪ | *157 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/unbound-dns64-binaries"><b>unbound-dns64-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 81 tags · linux/amd64 · 6.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/unbound-dns64-binaries"><b>unbound-dns64-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 86 tags · linux/amd64 · 6.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/unbound-dns64-binaries:latest
@@ -9043,12 +9307,12 @@ docker pull ghcr.io/diegonmarcos/unbound-dns64-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787434730`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1787434730) |
-| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786510548`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1786510548) |
-| 🔹 | `17608e098644` | Dec 17, 2026 | [`1786191594`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1786191594) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777075585`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1777075585) |
-| | *… +77 more SHA builds* | | |
-| ⚪ | *144 untagged image layers* | | |
+| 🟢 | `e19d59ca6418` `latest` | Dec 18, 2026 | [`1795522070`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1795522070) |
+| 🔹 | `627d60c35b33` | Dec 18, 2026 | [`1795327370`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1795327370) |
+| 🔹 | `6606956b8d42` | Dec 18, 2026 | [`1794459574`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1794459574) |
+| 🔹 | `5eba3ba64f42` | Dec 18, 2026 | [`1794163205`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-binaries/1794163205) |
+| | *… +82 more SHA builds* | | |
+| ⚪ | *157 untagged image layers* | | |
 
 </details>
 
@@ -9061,13 +9325,13 @@ docker pull ghcr.io/diegonmarcos/unbound-dns64-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787432005`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-configs/1787432005) |
-| ⚪ | *342 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795519859`](https://github.com/users/diegonmarcos/packages/container/unbound-dns64-configs/1795519859) |
+| ⚪ | *360 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/vaultwarden"><b>vaultwarden</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 179 tags · linux/arm64 · 88.7 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/vaultwarden"><b>vaultwarden</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 186 tags · linux/arm64 · 88.7 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/vaultwarden:latest
@@ -9075,18 +9339,18 @@ docker pull ghcr.io/diegonmarcos/vaultwarden:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787495228`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1787495228) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795780369`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1795780369) |
 | 🏷️ | `buildcache` | Nov 6, 2026 | [`1514478566`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1514478566) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787396072`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1787396072) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787393389`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1787393389) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777056587`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1777056587) |
-| | *… +174 more SHA builds* | | |
-| ⚪ | *242 untagged image layers* | | |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795610521`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1795610521) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795600731`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1795600731) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795499815`](https://github.com/users/diegonmarcos/packages/container/vaultwarden/1795499815) |
+| | *… +181 more SHA builds* | | |
+| ⚪ | *259 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/vaultwarden-binaries"><b>vaultwarden-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 178 tags · linux/arm64 · 88.7 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/vaultwarden-binaries"><b>vaultwarden-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 185 tags · linux/arm64 · 88.7 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/vaultwarden-binaries:latest
@@ -9094,12 +9358,12 @@ docker pull ghcr.io/diegonmarcos/vaultwarden-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787495637`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1787495637) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787396588`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1787396588) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787393867`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1787393867) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777056740`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1777056740) |
-| | *… +174 more SHA builds* | | |
-| ⚪ | *198 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795780750`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1795780750) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795610887`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1795610887) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795601035`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1795601035) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795500200`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-binaries/1795500200) |
+| | *… +181 more SHA builds* | | |
+| ⚪ | *215 untagged image layers* | | |
 
 </details>
 
@@ -9112,8 +9376,8 @@ docker pull ghcr.io/diegonmarcos/vaultwarden-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787493395`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-configs/1787493395) |
-| ⚪ | *234 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795778943`](https://github.com/users/diegonmarcos/packages/container/vaultwarden-configs/1795778943) |
+| ⚪ | *242 untagged image layers* | | |
 
 </details>
 
@@ -9174,7 +9438,7 @@ docker pull ghcr.io/diegonmarcos/windmill-db:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh"><b>wireguard-mesh</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 159 tags · linux/arm64 · 20.8 MB · port 80, 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh"><b>wireguard-mesh</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 166 tags · linux/arm64 · 20.8 MB · port 80, 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/wireguard-mesh:latest
@@ -9182,18 +9446,18 @@ docker pull ghcr.io/diegonmarcos/wireguard-mesh:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787453271`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1787453271) |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795737378`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1795737378) |
 | 🏷️ | `buildcache` | Oct 21, 2026 | [`1420805355`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1420805355) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787320202`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1787320202) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787318884`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1787318884) |
-| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786522510`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1786522510) |
-| | *… +154 more SHA builds* | | |
-| ⚪ | *255 untagged image layers* | | |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555073`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1795555073) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795542611`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1795542611) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795439826`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh/1795439826) |
+| | *… +161 more SHA builds* | | |
+| ⚪ | *270 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh-binaries"><b>wireguard-mesh-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 158 tags · linux/arm64 · 20.8 MB · port 80, 8080</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/wireguard-mesh-binaries"><b>wireguard-mesh-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 165 tags · linux/arm64 · 20.8 MB · port 80, 8080</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/wireguard-mesh-binaries:latest
@@ -9201,17 +9465,17 @@ docker pull ghcr.io/diegonmarcos/wireguard-mesh-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `2ca1ad68a04c` `latest` | Dec 17, 2026 | [`1787453822`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1787453822) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787320561`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1787320561) |
-| 🔹 | `19079ccd524f` | Dec 17, 2026 | [`1787319430`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1787319430) |
-| 🔹 | `8af1ca504971` | Dec 17, 2026 | [`1786522859`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1786522859) |
-| | *… +154 more SHA builds* | | |
-| ⚪ | *254 untagged image layers* | | |
+| 🟢 | `4cfff0736d5e` `latest` | Dec 18, 2026 | [`1795738147`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1795738147) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795555480`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1795555480) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795542896`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1795542896) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795440210`](https://github.com/users/diegonmarcos/packages/container/wireguard-mesh-binaries/1795440210) |
+| | *… +161 more SHA builds* | | |
+| ⚪ | *269 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/zap"><b>zap</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 34 tags · linux/arm64 · 1.09 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/zap"><b>zap</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 42 tags · linux/arm64 · 1.09 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/zap:latest
@@ -9219,17 +9483,17 @@ docker pull ghcr.io/diegonmarcos/zap:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787344822`](https://github.com/users/diegonmarcos/packages/container/zap/1787344822) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787343418`](https://github.com/users/diegonmarcos/packages/container/zap/1787343418) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777039784`](https://github.com/users/diegonmarcos/packages/container/zap/1777039784) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776948953`](https://github.com/users/diegonmarcos/packages/container/zap/1776948953) |
-| | *… +30 more SHA builds* | | |
-| ⚪ | *61 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1796103573`](https://github.com/users/diegonmarcos/packages/container/zap/1796103573) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795575512`](https://github.com/users/diegonmarcos/packages/container/zap/1795575512) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795562045`](https://github.com/users/diegonmarcos/packages/container/zap/1795562045) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795459156`](https://github.com/users/diegonmarcos/packages/container/zap/1795459156) |
+| | *… +38 more SHA builds* | | |
+| ⚪ | *80 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/zap-binaries"><b>zap-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 34 tags · linux/arm64 · 1.09 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/zap-binaries"><b>zap-binaries</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 42 tags · linux/arm64 · 1.09 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/zap-binaries:latest
@@ -9237,12 +9501,12 @@ docker pull ghcr.io/diegonmarcos/zap-binaries:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `19079ccd524f` `latest` | Dec 17, 2026 | [`1787345656`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1787345656) |
-| 🔹 | `e5f9b90cf54e` | Dec 17, 2026 | [`1787344016`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1787344016) |
-| 🔹 | `b5848f0e387e` | Dec 16, 2026 | [`1777039999`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1777039999) |
-| 🔹 | `0c5e2b189447` | Dec 16, 2026 | [`1776949180`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1776949180) |
-| | *… +30 more SHA builds* | | |
-| ⚪ | *61 untagged image layers* | | |
+| 🟢 | `34547945f81f` `latest` | Dec 18, 2026 | [`1796103924`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1796103924) |
+| 🔹 | `8362a71beeeb` | Dec 18, 2026 | [`1795575965`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1795575965) |
+| 🔹 | `e19d59ca6418` | Dec 18, 2026 | [`1795562424`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1795562424) |
+| 🔹 | `0e04b693d5ba` | Dec 18, 2026 | [`1795459472`](https://github.com/users/diegonmarcos/packages/container/zap-binaries/1795459472) |
+| | *… +38 more SHA builds* | | |
+| ⚪ | *80 untagged image layers* | | |
 
 </details>
 
@@ -9255,8 +9519,8 @@ docker pull ghcr.io/diegonmarcos/zap-configs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1787343632`](https://github.com/users/diegonmarcos/packages/container/zap-configs/1787343632) |
-| ⚪ | *39 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1796101750`](https://github.com/users/diegonmarcos/packages/container/zap-configs/1796101750) |
+| ⚪ | *49 untagged image layers* | | |
 
 </details>
 
@@ -9265,7 +9529,7 @@ docker pull ghcr.io/diegonmarcos/zap-configs:latest
 ### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-android">cloudy-u-android</a> &nbsp;<sup>94 packages · 193.2 MB</sup>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-morpheus"><b>c3-morpheus</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 799 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-morpheus"><b>c3-morpheus</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 815 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-morpheus:latest
@@ -9273,12 +9537,28 @@ docker pull ghcr.io/diegonmarcos/c3-morpheus:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788169186`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788169186) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795663154`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1795663154) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795663015`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1795663015) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795662930`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1795662930) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795558062`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1795558062) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795557958`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1795557958) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795557813`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1795557813) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794493181`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1794493181) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794487618`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1794487618) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794189689`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1794189689) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794169334`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1794169334) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794043945`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1794043945) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794001993`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1794001993) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790630434`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1790630434) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790571490`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1790571490) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790179607`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1790179607) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790177528`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1790177528) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789544206`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1789544206) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789511955`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1789511955) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789436072`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1789436072) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789358075`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1789358075) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788169087`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788169087) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788168978`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788168978) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788168179`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788168179) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788168075`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788168075) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788167946`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788167946) |
 | 🏷️ | `sha-11a267fa` | Dec 17, 2026 | [`1788052132`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788052132) |
 | 🏷️ | `sha-11a267fa-x86_64` | Dec 17, 2026 | [`1788031403`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1788031403) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787960947`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1787960947) |
@@ -10072,12 +10352,12 @@ docker pull ghcr.io/diegonmarcos/c3-morpheus:latest
 | 🏷️ | `sha-b51a5e73` | Sep 5, 2026 | [`1213658078`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1213658078) |
 | 🏷️ | `sha-b9f27e6d` | Sep 5, 2026 | [`1213637048`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1213637048) |
 | 🏷️ | `sha-b9f27e6d-x86_64` | Sep 5, 2026 | [`1213636746`](https://github.com/users/diegonmarcos/packages/container/c3-morpheus/1213636746) |
-| ⚪ | *1377 untagged image layers* | | |
+| ⚪ | *1407 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-watchdog"><b>c3-watchdog</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 678 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-watchdog"><b>c3-watchdog</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 694 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-watchdog:latest
@@ -10085,12 +10365,28 @@ docker pull ghcr.io/diegonmarcos/c3-watchdog:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788062568`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1788062568) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795703527`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1795703527) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795703452`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1795703452) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795703356`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1795703356) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795561958`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1795561958) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795561830`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1795561830) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795561699`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1795561699) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794506150`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1794506150) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794491303`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1794491303) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794168110`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1794168110) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794166776`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1794166776) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794046566`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1794046566) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794012719`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1794012719) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790557173`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1790557173) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790550029`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1790550029) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790222308`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1790222308) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790187207`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1790187207) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789389128`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1789389128) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789388954`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1789388954) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789275715`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1789275715) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789224026`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1789224026) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788062483`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1788062483) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788062403`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1788062403) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788052707`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1788052707) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788052583`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1788052583) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788052477`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1788052477) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1787990542`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1787990542) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1787990227`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1787990227) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787917756`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1787917756) |
@@ -10763,12 +11059,12 @@ docker pull ghcr.io/diegonmarcos/c3-watchdog:latest
 | 🏷️ | `sha-94a8f68d-x86_64` | Oct 17, 2026 | [`1402863477`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1402863477) |
 | 🏷️ | `sha-2dcea8a2` | Oct 17, 2026 | [`1402856569`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1402856569) |
 | 🏷️ | `sha-2dcea8a2-x86_64` | Oct 17, 2026 | [`1402855018`](https://github.com/users/diegonmarcos/packages/container/c3-watchdog/1402855018) |
-| ⚪ | *1183 untagged image layers* | | |
+| ⚪ | *1214 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-watchtower"><b>c3-watchtower</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 126 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-watchtower"><b>c3-watchtower</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 141 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-watchtower:latest
@@ -10776,12 +11072,27 @@ docker pull ghcr.io/diegonmarcos/c3-watchtower:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788231159`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788231159) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795634074`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1795634074) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795633962`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1795633962) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795633789`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1795633789) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795603868`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1795603868) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795603798`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1795603798) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794539137`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1794539137) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794524270`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1794524270) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794168635`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1794168635) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794164948`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1794164948) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794055524`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1794055524) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1793984075`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1793984075) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790583638`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1790583638) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790569185`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1790569185) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790170533`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1790170533) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790154790`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1790154790) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789503462`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1789503462) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789407921`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1789407921) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789339627`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1789339627) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789314870`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1789314870) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788231060`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788231060) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788230976`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788230976) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788216208`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788216208) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788216077`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788216077) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788215951`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788215951) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788095436`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788095436) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788089131`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1788089131) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787933631`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1787933631) |
@@ -10902,7 +11213,7 @@ docker pull ghcr.io/diegonmarcos/c3-watchtower:latest
 | 🏷️ | `sha-15f5ebfb-x86_64` | Nov 24, 2026 | [`1626804031`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1626804031) |
 | 🏷️ | `sha-15f5ebfb` | Nov 24, 2026 | [`1626760386`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1626760386) |
 | 🏷️ | `sha-3c4cad67-x86_64` | Nov 24, 2026 | [`1626316195`](https://github.com/users/diegonmarcos/packages/container/c3-watchtower/1626316195) |
-| ⚪ | *232 untagged image layers* | | |
+| ⚪ | *263 untagged image layers* | | |
 
 </details>
 
@@ -10928,7 +11239,7 @@ docker pull ghcr.io/diegonmarcos/capital-finterm:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal"><b>capital-stack-finterminal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 541 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal"><b>capital-stack-finterminal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 558 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-finterminal:latest
@@ -10936,12 +11247,29 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterminal:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788189486`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788189486) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795600871`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1795600871) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795600779`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1795600779) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795578093`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1795578093) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795577932`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1795577932) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795577840`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1795577840) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794501985`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1794501985) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794484724`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1794484724) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794183035`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1794183035) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794182145`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1794182145) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794010446`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1794010446) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1793992899`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1793992899) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790620370`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1790620370) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790596169`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1790596169) |
+| 🏷️ | `sha-8aa249bd` | Dec 17, 2026 | [`1790298711`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1790298711) |
+| 🏷️ | `sha-8aa249bd-x86_64` | Dec 17, 2026 | [`1790287475`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1790287475) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790159686`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1790159686) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790156479`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1790156479) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789553654`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1789553654) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789456900`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1789456900) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789362784`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1789362784) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789288674`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1789288674) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788189354`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788189354) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788189211`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788189211) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788124745`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788124745) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788124521`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788124521) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788124432`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788124432) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1788018663`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1788018663) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787993193`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1787993193) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787829291`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1787829291) |
@@ -11477,12 +11805,12 @@ docker pull ghcr.io/diegonmarcos/capital-stack-finterminal:latest
 | 🏷️ | `sha-b528b809-x86_64` | Oct 30, 2026 | [`1476177471`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1476177471) |
 | 🏷️ | `sha-ade60cfd-x86_64` | Oct 30, 2026 | [`1475990594`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1475990594) |
 | 🏷️ | `sha-37a8aec7` | Oct 30, 2026 | [`1475906104`](https://github.com/users/diegonmarcos/packages/container/capital-stack-finterminal/1475906104) |
-| ⚪ | *986 untagged image layers* | | |
+| ⚪ | *1021 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cg-omniverse"><b>cg-omniverse</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 7 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cg-omniverse"><b>cg-omniverse</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 23 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cg-omniverse:latest
@@ -11490,19 +11818,35 @@ docker pull ghcr.io/diegonmarcos/cg-omniverse:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788105259`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1788105259) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795584245`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1795584245) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795584070`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1795584070) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795583980`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1795583980) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795567696`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1795567696) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795567598`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1795567598) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795567432`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1795567432) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794486508`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1794486508) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794479558`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1794479558) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794194628`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1794194628) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794168686`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1794168686) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794031812`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1794031812) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1793984268`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1793984268) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790620118`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1790620118) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790558432`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1790558432) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790151440`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1790151440) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790145691`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1790145691) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789553805`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1789553805) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789533094`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1789533094) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789325187`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1789325187) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789234189`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1789234189) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788105169`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1788105169) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788105064`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1788105064) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788028379`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1788028379) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788028263`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1788028263) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788028132`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1788028132) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787968357`](https://github.com/users/diegonmarcos/packages/container/cg-omniverse/1787968357) |
-| ⚪ | *2 untagged image layers* | | |
+| ⚪ | *33 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-account"><b>cloud-account</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1075 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-account"><b>cloud-account</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1085 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-account:latest
@@ -11510,12 +11854,22 @@ docker pull ghcr.io/diegonmarcos/cloud-account:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1785898714`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785898714) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1790337215`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790337215) |
+| 🏷️ | `sha-6e8a9d5a-x86_64` | Dec 17, 2026 | [`1790337114`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790337114) |
+| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1790337049`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790337049) |
+| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1790273227`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790273227) |
+| 🏷️ | `sha-6e8a9d5a` | Dec 17, 2026 | [`1790272965`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790272965) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790272839`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790272839) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790185119`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790185119) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790164869`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1790164869) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789588696`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1789588696) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789585487`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1789585487) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789377684`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1789377684) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789365646`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1789365646) |
+| 🏷️ | `sha-8bb394ca-x86_64` | Dec 17, 2026 | [`1788363734`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1788363734) |
+| 🏷️ | `sha-8bb394ca` | Dec 17, 2026 | [`1788351229`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1788351229) |
 | 🏷️ | `sha-1712409b` | Dec 17, 2026 | [`1785898659`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785898659) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785898591`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785898591) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1785872409`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785872409) |
 | 🏷️ | `sha-1712409b-x86_64` | Dec 17, 2026 | [`1785872356`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785872356) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1785872288`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785872288) |
 | 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785789915`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785789915) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785682111`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785682111) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785467880`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1785467880) |
@@ -12585,12 +12939,12 @@ docker pull ghcr.io/diegonmarcos/cloud-account:latest
 | 🏷️ | `sha-82d4ba8f-x86_64` | Oct 6, 2026 | [`1341826740`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1341826740) |
 | 🏷️ | `sha-f89b4e58` | Oct 5, 2026 | [`1341357784`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1341357784) |
 | 🏷️ | `sha-f89b4e58-x86_64` | Oct 5, 2026 | [`1341357230`](https://github.com/users/diegonmarcos/packages/container/cloud-account/1341357230) |
-| ⚪ | *1938 untagged image layers* | | |
+| ⚪ | *1958 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-affine"><b>cloud-affine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 2 months ago · 0 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-affine"><b>cloud-affine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 months ago · 0 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-affine:latest
@@ -12769,7 +13123,7 @@ docker pull ghcr.io/diegonmarcos/cloud-agenda:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-browser"><b>cloud-browser</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1244 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-browser"><b>cloud-browser</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1270 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-browser:latest
@@ -12777,12 +13131,38 @@ docker pull ghcr.io/diegonmarcos/cloud-browser:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.2.0-dev-x86_64` | Dec 17, 2026 | [`1785883138`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785883138) |
+| 🏷️ | `v0.2.0-dev-x86_64` | Dec 18, 2026 | [`1795808234`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1795808234) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795808067`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1795808067) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795807994`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1795807994) |
+| 🏷️ | `v0.2.0-dev` | Dec 18, 2026 | [`1795774618`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1795774618) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795774264`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1795774264) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795774125`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1795774125) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794524278`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794524278) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794522894`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794522894) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794287395`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794287395) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794276642`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794276642) |
+| 🏷️ | `sha-068929a5-x86_64` | Dec 18, 2026 | [`1794167973`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794167973) |
+| 🏷️ | `sha-068929a5` | Dec 18, 2026 | [`1794145908`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794145908) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794085876`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794085876) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794046316`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1794046316) |
+| 🏷️ | `sha-c5a191e0-x86_64` | Dec 17, 2026 | [`1790841062`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1790841062) |
+| 🏷️ | `sha-c5a191e0` | Dec 17, 2026 | [`1790815065`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1790815065) |
+| 🏷️ | `sha-0583d257` | Dec 17, 2026 | [`1790718484`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1790718484) |
+| 🏷️ | `sha-0583d257-x86_64` | Dec 17, 2026 | [`1790709998`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1790709998) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790309966`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1790309966) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790305396`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1790305396) |
+| 🏷️ | `sha-125942ef-x86_64` | Dec 17, 2026 | [`1789975912`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1789975912) |
+| 🏷️ | `sha-125942ef` | Dec 17, 2026 | [`1789974195`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1789974195) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789604630`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1789604630) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789536029`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1789536029) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789337321`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1789337321) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789306917`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1789306917) |
+| 🏷️ | `sha-c214305c-x86_64` | Dec 17, 2026 | [`1788609602`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1788609602) |
+| 🏷️ | `sha-c214305c` | Dec 17, 2026 | [`1788605847`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1788605847) |
+| 🏷️ | `sha-c809b7e7` | Dec 17, 2026 | [`1788522485`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1788522485) |
+| 🏷️ | `sha-c809b7e7-x86_64` | Dec 17, 2026 | [`1788422611`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1788422611) |
 | 🏷️ | `sha-05964569-x86_64` | Dec 17, 2026 | [`1785883076`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785883076) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1785882947`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785882947) |
-| 🏷️ | `v0.2.0-dev` | Dec 17, 2026 | [`1785875162`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785875162) |
 | 🏷️ | `sha-05964569` | Dec 17, 2026 | [`1785875073`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785875073) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785874984`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785874984) |
 | 🏷️ | `sha-7f93bd1e` | Dec 17, 2026 | [`1785808385`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785808385) |
 | 🏷️ | `sha-7f93bd1e-x86_64` | Dec 17, 2026 | [`1785798956`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785798956) |
 | 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785712093`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1785712093) |
@@ -14021,12 +14401,12 @@ docker pull ghcr.io/diegonmarcos/cloud-browser:latest
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181914513`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1181914513) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181826138`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1181826138) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181825471`](https://github.com/users/diegonmarcos/packages/container/cloud-browser/1181825471) |
-| ⚪ | *2160 untagged image layers* | | |
+| ⚪ | *2211 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-c3"><b>cloud-c3</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 497 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-c3"><b>cloud-c3</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 507 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-c3:latest
@@ -14034,9 +14414,19 @@ docker pull ghcr.io/diegonmarcos/cloud-c3:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.3.0-dev` | Dec 17, 2026 | [`1787748101`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1787748101) |
+| 🏷️ | `v0.3.0-dev` | Dec 18, 2026 | [`1795689887`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1795689887) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795689804`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1795689804) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795689721`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1795689721) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794538196`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1794538196) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794252644`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1794252644) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790590940`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1790590940) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790230371`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1790230371) |
+| 🏷️ | `sha-125942ef` | Dec 17, 2026 | [`1789996885`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1789996885) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789480376`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1789480376) |
+| 🏷️ | `sha-e4e152df` | Dec 17, 2026 | [`1788644874`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1788644874) |
+| 🏷️ | `sha-c809b7e7` | Dec 17, 2026 | [`1788556029`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1788556029) |
+| 🏷️ | `sha-f73afc46` | Dec 17, 2026 | [`1788461169`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1788461169) |
 | 🏷️ | `sha-d39b5a92` | Dec 17, 2026 | [`1787748001`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1787748001) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1787747922`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1787747922) |
 | 🏷️ | `sha-b9294aa0` | Dec 17, 2026 | [`1787566305`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1787566305) |
 | 🏷️ | `sha-15ce5bc1` | Dec 17, 2026 | [`1787191528`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1787191528) |
 | 🏷️ | `sha-0a602c9e` | Dec 17, 2026 | [`1786782077`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1786782077) |
@@ -14531,12 +14921,12 @@ docker pull ghcr.io/diegonmarcos/cloud-c3:latest
 | 🏷️ | `sha-ea868f63` | Sep 30, 2026 | [`1315733151`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1315733151) |
 | 🏷️ | `sha-5fa6992a` `v0.1.0-dev` | Sep 30, 2026 | [`1315059549`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1315059549) |
 | 🏷️ | `sha-b49dc64b` | Sep 30, 2026 | [`1314792442`](https://github.com/users/diegonmarcos/packages/container/cloud-c3/1314792442) |
-| ⚪ | *2121 untagged image layers* | | |
+| ⚪ | *2170 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-c3-webserver"><b>cloud-c3-webserver</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 785 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-c3-webserver"><b>cloud-c3-webserver</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 803 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-c3-webserver:latest
@@ -14544,12 +14934,30 @@ docker pull ghcr.io/diegonmarcos/cloud-c3-webserver:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.3.0-dev` | Dec 17, 2026 | [`1787699574`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1787699574) |
+| 🏷️ | `v0.3.0-dev-x86_64` | Dec 18, 2026 | [`1794606533`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794606533) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794606461`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794606461) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1794606382`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794606382) |
+| 🏷️ | `v0.3.0-dev` | Dec 18, 2026 | [`1794549595`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794549595) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794549499`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794549499) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794549410`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794549410) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794266856`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794266856) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794221267`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794221267) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794068708`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794068708) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794024893`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1794024893) |
+| 🏷️ | `sha-c5a191e0` | Dec 17, 2026 | [`1790774357`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1790774357) |
+| 🏷️ | `sha-c5a191e0-x86_64` | Dec 17, 2026 | [`1790756248`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1790756248) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790391179`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1790391179) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790349007`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1790349007) |
+| 🏷️ | `sha-2e642587-x86_64` | Dec 17, 2026 | [`1790117586`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1790117586) |
+| 🏷️ | `sha-2e642587` | Dec 17, 2026 | [`1790116880`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1790116880) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789563947`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1789563947) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789493422`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1789493422) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789294719`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1789294719) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789282226`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1789282226) |
+| 🏷️ | `sha-c809b7e7` | Dec 17, 2026 | [`1788516257`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1788516257) |
+| 🏷️ | `sha-c809b7e7-x86_64` | Dec 17, 2026 | [`1788514192`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1788514192) |
 | 🏷️ | `sha-cb5afbed` | Dec 17, 2026 | [`1787699325`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1787699325) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1787699151`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1787699151) |
-| 🏷️ | `v0.3.0-dev-x86_64` | Dec 17, 2026 | [`1787682616`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1787682616) |
 | 🏷️ | `sha-cb5afbed-x86_64` | Dec 17, 2026 | [`1787682504`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1787682504) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1787682364`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1787682364) |
 | 🏷️ | `sha-644e49d6-x86_64` | Dec 17, 2026 | [`1786418435`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1786418435) |
 | 🏷️ | `sha-644e49d6` | Dec 17, 2026 | [`1786411137`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1786411137) |
 | 🏷️ | `sha-08f75f0f` | Dec 17, 2026 | [`1786264749`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1786264749) |
@@ -15329,12 +15737,12 @@ docker pull ghcr.io/diegonmarcos/cloud-c3-webserver:latest
 | 🏷️ | `sha-32c97d5d-x86_64` | Oct 1, 2026 | [`1320465584`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1320465584) |
 | 🏷️ | `sha-e0651588` | Sep 30, 2026 | [`1317286112`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1317286112) |
 | 🏷️ | `sha-e0651588-x86_64` | Sep 30, 2026 | [`1317282246`](https://github.com/users/diegonmarcos/packages/container/cloud-c3-webserver/1317282246) |
-| ⚪ | *1409 untagged image layers* | | |
+| ⚪ | *1443 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-calc"><b>cloud-calc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 731 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-calc"><b>cloud-calc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 746 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-calc:latest
@@ -15342,11 +15750,26 @@ docker pull ghcr.io/diegonmarcos/cloud-calc:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `sha-240cbcd4-x86_64` `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1785794115`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1785794115) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1785794060`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1785794060) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1785737500`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1785737500) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795783235`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1795783235) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795783131`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1795783131) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795783042`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1795783042) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795783005`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1795783005) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795782909`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1795782909) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795782708`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1795782708) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794641272`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1794641272) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794636449`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1794636449) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794310844`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1794310844) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794278521`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1794278521) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790778805`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1790778805) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790750368`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1790750368) |
+| 🏷️ | `sha-6e8a9d5a-x86_64` | Dec 17, 2026 | [`1790557611`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1790557611) |
+| 🏷️ | `sha-6e8a9d5a` | Dec 17, 2026 | [`1790517947`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1790517947) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790365849`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1790365849) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790350379`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1790350379) |
+| 🏷️ | `sha-f16c6b0a-x86_64` | Dec 17, 2026 | [`1789898468`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1789898468) |
+| 🏷️ | `sha-f16c6b0a` | Dec 17, 2026 | [`1789878654`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1789878654) |
+| 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785794115`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1785794115) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785737432`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1785737432) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785737347`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1785737347) |
 | 🏷️ | `sha-8204ff8e-x86_64` | Dec 16, 2026 | [`1781690875`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1781690875) |
 | 🏷️ | `sha-8204ff8e` | Dec 16, 2026 | [`1781678705`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1781678705) |
 | 🏷️ | `sha-a1110a5e` | Dec 16, 2026 | [`1778557164`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1778557164) |
@@ -16073,7 +16496,7 @@ docker pull ghcr.io/diegonmarcos/cloud-calc:latest
 | 🏷️ | `sha-9ae30e81` | Oct 2, 2026 | [`1327068537`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1327068537) |
 | 🏷️ | `sha-183b2349` | Oct 2, 2026 | [`1326590459`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1326590459) |
 | 🏷️ | `sha-183b2349-x86_64` | Oct 2, 2026 | [`1326588380`](https://github.com/users/diegonmarcos/packages/container/cloud-calc/1326588380) |
-| ⚪ | *1330 untagged image layers* | | |
+| ⚪ | *1357 untagged image layers* | | |
 
 </details>
 
@@ -16273,7 +16696,7 @@ docker pull ghcr.io/diegonmarcos/cloud-calendar:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-camera"><b>cloud-camera</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 143 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-camera"><b>cloud-camera</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 151 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-camera:latest
@@ -16281,8 +16704,16 @@ docker pull ghcr.io/diegonmarcos/cloud-camera:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795612378`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1795612378) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795612181`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1795612181) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794534167`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1794534167) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794243443`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1794243443) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794026296`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1794026296) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790643021`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1790643021) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790233305`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1790233305) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789499981`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1789499981) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789316417`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1789316417) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788252855`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1788252855) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788252767`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1788252767) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1788015527`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1788015527) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787791148`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1787791148) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785703960`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1785703960) |
@@ -16424,12 +16855,12 @@ docker pull ghcr.io/diegonmarcos/cloud-camera:latest
 | 🏷️ | `sha-052164f7` | Nov 11, 2026 | [`1545450788`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1545450788) |
 | 🏷️ | `sha-2c12e5ad` | Nov 11, 2026 | [`1543866057`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1543866057) |
 | 🏷️ | `sha-768ceb7f` | Nov 11, 2026 | [`1543605015`](https://github.com/users/diegonmarcos/packages/container/cloud-camera/1543605015) |
-| ⚪ | *141 untagged image layers* | | |
+| ⚪ | *149 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-canvas"><b>cloud-canvas</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 219 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-canvas"><b>cloud-canvas</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 235 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-canvas:latest
@@ -16437,12 +16868,28 @@ docker pull ghcr.io/diegonmarcos/cloud-canvas:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788230928`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788230928) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795649331`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1795649331) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795649229`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1795649229) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795649145`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1795649145) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795622555`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1795622555) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795622471`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1795622471) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795622324`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1795622324) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794488856`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1794488856) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794488454`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1794488454) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794235885`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1794235885) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794225914`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1794225914) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794023842`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1794023842) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1793999495`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1793999495) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790559374`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1790559374) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790557583`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1790557583) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790290516`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1790290516) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790284819`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1790284819) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789506680`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1789506680) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789499049`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1789499049) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789308793`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1789308793) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789257350`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1789257350) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788230810`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788230810) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788230699`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788230699) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788209591`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788209591) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788209447`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788209447) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788209276`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788209276) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788129419`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788129419) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788061065`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1788061065) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787947273`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1787947273) |
@@ -16656,7 +17103,7 @@ docker pull ghcr.io/diegonmarcos/cloud-canvas:latest
 | 🏷️ | `sha-8f9fb1e0` | Nov 17, 2026 | [`1585615595`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1585615595) |
 | 🏷️ | `sha-97544c49` | Nov 17, 2026 | [`1585504546`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1585504546) |
 | 🏷️ | `sha-97544c49-x86_64` | Nov 17, 2026 | [`1585476207`](https://github.com/users/diegonmarcos/packages/container/cloud-canvas/1585476207) |
-| ⚪ | *419 untagged image layers* | | |
+| ⚪ | *450 untagged image layers* | | |
 
 </details>
 
@@ -16669,12 +17116,12 @@ docker pull ghcr.io/diegonmarcos/cloud-code:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| ⚪ | *386 untagged image layers* | | |
+| ⚪ | *395 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-chat"><b>cloud-comms-chat</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 351 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-chat"><b>cloud-comms-chat</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 372 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-comms-chat:latest
@@ -16682,10 +17129,31 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-chat:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-0f79ad48` | Dec 18, 2026 | [`1796029139`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1796029139) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1796029043`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1796029043) |
+| 🏷️ | `sha-0f79ad48-x86_64` | Dec 18, 2026 | [`1796016408`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1796016408) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1796016252`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1796016252) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795771987`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1795771987) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795712582`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1795712582) |
+| 🏷️ | `sha-d269cb33` | Dec 18, 2026 | [`1795607591`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1795607591) |
+| 🏷️ | `sha-d269cb33-x86_64` | Dec 18, 2026 | [`1795595036`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1795595036) |
+| 🏷️ | `sha-d5a5edbb` | Dec 18, 2026 | [`1795183458`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1795183458) |
+| 🏷️ | `sha-d5a5edbb-x86_64` | Dec 18, 2026 | [`1795178956`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1795178956) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794307698`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1794307698) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794303075`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1794303075) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794127364`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1794127364) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794111946`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1794111946) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790712565`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1790712565) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790617738`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1790617738) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790308671`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1790308671) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790296645`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1790296645) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789800125`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1789800125) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789577757`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1789577757) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789398467`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1789398467) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789326967`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1789326967) |
+| 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788343379`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1788343379) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788289301`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1788289301) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788289122`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1788289122) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788137477`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1788137477) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788137354`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1788137354) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787955109`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1787955109) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787911593`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1787911593) |
 | 🏷️ | `sha-763f86a2-x86_64` | Dec 17, 2026 | [`1786060147`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1786060147) |
@@ -17033,12 +17501,12 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-chat:latest
 | 🏷️ | `sha-ab58f494` | Aug 29, 2026 | [`1185594326`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1185594326) |
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181968398`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1181968398) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181921152`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-chat/1181921152) |
-| ⚪ | *344 untagged image layers* | | |
+| ⚪ | *367 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-dialer"><b>cloud-comms-dialer</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 396 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-dialer"><b>cloud-comms-dialer</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 405 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-comms-dialer:latest
@@ -17046,8 +17514,17 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-dialer:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795683517`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1795683517) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795683459`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1795683459) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794575420`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1794575420) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794203487`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1794203487) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794022997`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1794022997) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790570851`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1790570851) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790281991`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1790281991) |
+| 🏷️ | `sha-5ee05b0e` | Dec 17, 2026 | [`1789858591`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1789858591) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789511046`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1789511046) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789339261`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1789339261) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788104122`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1788104122) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788103905`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1788103905) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787769042`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1787769042) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785715518`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1785715518) |
 | 🏷️ | `sha-8204ff8e` | Dec 16, 2026 | [`1781379669`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1781379669) |
@@ -17442,12 +17919,12 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-dialer:latest
 | 🏷️ | `sha-605cb74f` | Aug 29, 2026 | [`1185494308`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1185494308) |
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181918545`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1181918545) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181877195`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-dialer/1181877195) |
-| ⚪ | *394 untagged image layers* | | |
+| ⚪ | *403 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-mail"><b>cloud-comms-mail</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 80 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-mail"><b>cloud-comms-mail</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 87 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-comms-mail:latest
@@ -17455,8 +17932,15 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-mail:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795860119`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1795860119) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795860047`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1795860047) |
+| 🏷️ | `sha-6cde06b5` | Dec 18, 2026 | [`1795577290`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1795577290) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794242813`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1794242813) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790602062`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1790602062) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790266542`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1790266542) |
+| 🏷️ | `sha-125942ef` | Dec 17, 2026 | [`1789997193`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1789997193) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789740574`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1789740574) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788378576`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1788378576) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788378401`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1788378401) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788122602`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1788122602) |
 | 🏷️ | `sha-7f93bd1e` | Dec 17, 2026 | [`1785831675`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1785831675) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785723071`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1785723071) |
@@ -17535,12 +18019,12 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-mail:latest
 | 🏷️ | `sha-ef499beb` | Nov 28, 2026 | [`1653236577`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1653236577) |
 | 🏷️ | `sha-7b27965b` | Nov 28, 2026 | [`1653190853`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1653190853) |
 | 🏷️ | `sha-fbeac78b` | Nov 28, 2026 | [`1652873659`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-mail/1652873659) |
-| ⚪ | *78 untagged image layers* | | |
+| ⚪ | *87 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-matrix"><b>cloud-comms-matrix</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 616 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-comms-matrix"><b>cloud-comms-matrix</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 632 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-comms-matrix:latest
@@ -17548,10 +18032,26 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-matrix:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795811275`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1795811275) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795811185`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1795811185) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795730003`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1795730003) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795729856`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1795729856) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794256994`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1794256994) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794250388`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1794250388) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794069603`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1794069603) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794051594`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1794051594) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790715005`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1790715005) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790713274`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1790713274) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790386058`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1790386058) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790368839`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1790368839) |
+| 🏷️ | `sha-995df536` | Dec 17, 2026 | [`1790104741`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1790104741) |
+| 🏷️ | `sha-995df536-x86_64` | Dec 17, 2026 | [`1790079216`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1790079216) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789715573`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1789715573) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789710339`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1789710339) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789492109`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1789492109) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789442533`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1789442533) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788283345`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1788283345) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788283220`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1788283220) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788276982`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1788276982) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788276843`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1788276843) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787994372`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1787994372) |
 | 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785763660`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1785763660) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785732076`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1785732076) |
@@ -18164,12 +18664,12 @@ docker pull ghcr.io/diegonmarcos/cloud-comms-matrix:latest
 | 🏷️ | `sha-af6767fd-x86_64` | Aug 28, 2026 | [`1181909303`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1181909303) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181869718`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1181869718) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181869316`](https://github.com/users/diegonmarcos/packages/container/cloud-comms-matrix/1181869316) |
-| ⚪ | *579 untagged image layers* | | |
+| ⚪ | *595 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-contacts"><b>cloud-contacts</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1127 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-contacts"><b>cloud-contacts</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1140 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-contacts:latest
@@ -18177,12 +18677,25 @@ docker pull ghcr.io/diegonmarcos/cloud-contacts:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788095732`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788095732) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795652225`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1795652225) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795652119`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1795652119) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795651987`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1795651987) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795615516`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1795615516) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795615429`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1795615429) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794210392`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1794210392) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794210002`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1794210002) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794019830`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1794019830) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794017342`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1794017342) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790590915`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1790590915) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790586161`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1790586161) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790223126`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1790223126) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790205147`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1790205147) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789494045`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1789494045) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789456240`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1789456240) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789337465`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1789337465) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789272948`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1789272948) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788095568`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788095568) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788095456`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788095456) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788087832`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788087832) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788087560`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788087560) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788087417`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788087417) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788020550`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788020550) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788018291`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1788018291) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787768497`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1787768497) |
@@ -19304,12 +19817,12 @@ docker pull ghcr.io/diegonmarcos/cloud-contacts:latest
 | 🏷️ | `sha-af6767fd-x86_64` | Aug 28, 2026 | [`1181914651`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1181914651) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181826522`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1181826522) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181826167`](https://github.com/users/diegonmarcos/packages/container/cloud-contacts/1181826167) |
-| ⚪ | *1925 untagged image layers* | | |
+| ⚪ | *1951 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive"><b>cloud-drive</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1282 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-drive"><b>cloud-drive</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1298 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-drive:latest
@@ -19317,12 +19830,28 @@ docker pull ghcr.io/diegonmarcos/cloud-drive:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.6.0-dev-x86_64` | Dec 17, 2026 | [`1788106215`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788106215) |
+| 🏷️ | `v0.6.0-dev-x86_64` | Dec 18, 2026 | [`1795718554`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1795718554) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795718464`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1795718464) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795718362`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1795718362) |
+| 🏷️ | `v0.6.0-dev` | Dec 18, 2026 | [`1795692443`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1795692443) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795692356`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1795692356) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795692260`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1795692260) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794561309`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1794561309) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794530481`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1794530481) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794263052`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1794263052) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794238630`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1794238630) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790722479`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1790722479) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790695472`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1790695472) |
+| 🏷️ | `sha-6e8a9d5a` | Dec 17, 2026 | [`1790446200`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1790446200) |
+| 🏷️ | `sha-6e8a9d5a-x86_64` | Dec 17, 2026 | [`1790438328`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1790438328) |
+| 🏷️ | `sha-38c659f6` | Dec 17, 2026 | [`1790247183`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1790247183) |
+| 🏷️ | `sha-38c659f6-x86_64` | Dec 17, 2026 | [`1790200863`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1790200863) |
+| 🏷️ | `sha-eb6d0e47` | Dec 17, 2026 | [`1788472972`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788472972) |
+| 🏷️ | `sha-eb6d0e47-x86_64` | Dec 17, 2026 | [`1788424531`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788424531) |
+| 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788347810`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788347810) |
+| 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788340564`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788340564) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788106089`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788106089) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788105961`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788105961) |
-| 🏷️ | `v0.6.0-dev` | Dec 17, 2026 | [`1788062916`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788062916) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788062819`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788062819) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788062702`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1788062702) |
 | 🏷️ | `sha-34b418b3-x86_64` | Dec 17, 2026 | [`1786107382`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1786107382) |
 | 🏷️ | `sha-34b418b3` | Dec 17, 2026 | [`1786083657`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1786083657) |
 | 🏷️ | `sha-2fe3761e-x86_64` | Dec 17, 2026 | [`1785892700`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1785892700) |
@@ -20599,12 +21128,12 @@ docker pull ghcr.io/diegonmarcos/cloud-drive:latest
 | 🏷️ | `sha-22b4e9bc` | Sep 13, 2026 | [`1243389523`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1243389523) |
 | 🏷️ | `sha-3bb8f64e-x86_64` | Sep 13, 2026 | [`1243139641`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1243139641) |
 | 🏷️ | `sha-3bb8f64e` | Sep 13, 2026 | [`1243139094`](https://github.com/users/diegonmarcos/packages/container/cloud-drive/1243139094) |
-| ⚪ | *2294 untagged image layers* | | |
+| ⚪ | *2326 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-gallery"><b>cloud-gallery</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 113 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-gallery"><b>cloud-gallery</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 127 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-gallery:latest
@@ -20612,10 +21141,24 @@ docker pull ghcr.io/diegonmarcos/cloud-gallery:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795801609`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1795801609) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795801372`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1795801372) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795793288`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1795793288) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795793131`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1795793131) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794265323`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1794265323) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794242673`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1794242673) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794094230`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1794094230) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794075270`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1794075270) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790705652`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1790705652) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790663510`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1790663510) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790370686`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1790370686) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790292784`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1790292784) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789705220`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1789705220) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789687310`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1789687310) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789438099`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1789438099) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789357570`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1789357570) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788314511`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1788314511) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788314410`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1788314410) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788292398`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1788292398) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788292298`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1788292298) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787939216`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1787939216) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787884176`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1787884176) |
 | 🏷️ | `sha-a0287309` | Dec 17, 2026 | [`1787523099`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1787523099) |
@@ -20725,7 +21268,7 @@ docker pull ghcr.io/diegonmarcos/cloud-gallery:latest
 | 🏷️ | `sha-748b619b-x86_64` | Nov 25, 2026 | [`1635143253`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1635143253) |
 | 🏷️ | `sha-748b619b` | Nov 25, 2026 | [`1635103738`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1635103738) |
 | 🏷️ | `sha-1e423149-x86_64` | Nov 25, 2026 | [`1634314477`](https://github.com/users/diegonmarcos/packages/container/cloud-gallery/1634314477) |
-| ⚪ | *109 untagged image layers* | | |
+| ⚪ | *123 untagged image layers* | | |
 
 </details>
 
@@ -20812,7 +21355,7 @@ docker pull ghcr.io/diegonmarcos/cloud-ide-hub:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard"><b>cloud-keyboard</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 500 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard"><b>cloud-keyboard</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 509 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-keyboard:latest
@@ -20820,8 +21363,17 @@ docker pull ghcr.io/diegonmarcos/cloud-keyboard:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795605545`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1795605545) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795605457`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1795605457) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794568695`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1794568695) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794273173`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1794273173) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794065905`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1794065905) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790607955`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1790607955) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790371681`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1790371681) |
+| 🏷️ | `sha-995df536` | Dec 17, 2026 | [`1790027785`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1790027785) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789593191`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1789593191) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789256831`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1789256831) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788100843`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1788100843) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788100680`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1788100680) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787782519`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1787782519) |
 | 🏷️ | `sha-51d0fece` | Dec 17, 2026 | [`1785954215`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1785954215) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785762303`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1785762303) |
@@ -21320,12 +21872,12 @@ docker pull ghcr.io/diegonmarcos/cloud-keyboard:latest
 | 🏷️ | `sha-2ce55851` | Aug 28, 2026 | [`1183382605`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1183382605) |
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181922137`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1181922137) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181834571`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard/1181834571) |
-| ⚪ | *493 untagged image layers* | | |
+| ⚪ | *502 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard-libs"><b>cloud-keyboard-libs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 342 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-keyboard-libs"><b>cloud-keyboard-libs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 344 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-keyboard-libs:latest
@@ -21333,8 +21885,10 @@ docker pull ghcr.io/diegonmarcos/cloud-keyboard-libs:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794511998`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1794511998) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1794511886`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1794511886) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789217880`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1789217880) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787853742`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1787853742) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1787853625`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1787853625) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787740729`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1787740729) |
 | 🏷️ | `sha-9ca4671a` | Dec 16, 2026 | [`1778272735`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1778272735) |
 | 🏷️ | `sha-4707cd87` | Dec 16, 2026 | [`1777515413`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1777515413) |
@@ -21675,12 +22229,12 @@ docker pull ghcr.io/diegonmarcos/cloud-keyboard-libs:latest
 | 🏷️ | `sha-2ce55851` | Aug 28, 2026 | [`1183375121`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1183375121) |
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181917059`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1181917059) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181878421`](https://github.com/users/diegonmarcos/packages/container/cloud-keyboard-libs/1181878421) |
-| ⚪ | *335 untagged image layers* | | |
+| ⚪ | *337 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-kg-store"><b>cloud-kg-store</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 699 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-kg-store"><b>cloud-kg-store</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 717 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-kg-store:latest
@@ -21688,12 +22242,30 @@ docker pull ghcr.io/diegonmarcos/cloud-kg-store:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788139542`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788139542) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795749917`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1795749917) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795749782`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1795749782) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795749685`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1795749685) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795687672`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1795687672) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795687428`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1795687428) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795687277`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1795687277) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794522527`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1794522527) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794483906`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1794483906) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794229596`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1794229596) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794160161`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1794160161) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794069041`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1794069041) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794052469`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1794052469) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790603103`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1790603103) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790552181`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1790552181) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790140022`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1790140022) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790137712`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1790137712) |
+| 🏷️ | `sha-5ee05b0e` | Dec 17, 2026 | [`1789817903`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1789817903) |
+| 🏷️ | `sha-5ee05b0e-x86_64` | Dec 17, 2026 | [`1789815942`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1789815942) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789546868`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1789546868) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789421335`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1789421335) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789362810`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1789362810) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789270422`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1789270422) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788139417`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788139417) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788139311`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788139311) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788114668`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788114668) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788114541`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788114541) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788114417`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788114417) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788033925`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788033925) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788022868`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1788022868) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787874483`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1787874483) |
@@ -22387,7 +22959,7 @@ docker pull ghcr.io/diegonmarcos/cloud-kg-store:latest
 | 🏷️ | `sha-b7ec44a2-x86_64` | Oct 27, 2026 | [`1457769698`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1457769698) |
 | 🏷️ | `sha-8ed1c64a-x86_64` | Oct 27, 2026 | [`1457619804`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1457619804) |
 | 🏷️ | `sha-8ed1c64a` | Oct 27, 2026 | [`1457594041`](https://github.com/users/diegonmarcos/packages/container/cloud-kg-store/1457594041) |
-| ⚪ | *1282 untagged image layers* | | |
+| ⚪ | *1314 untagged image layers* | | |
 
 </details>
 
@@ -22644,7 +23216,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-analytics:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-analytics-sink"><b>cloud-lib-analytics-sink</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 230 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-analytics-sink"><b>cloud-lib-analytics-sink</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 232 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-analytics-sink:latest
@@ -22652,8 +23224,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-analytics-sink:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790213457`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1790213457) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790213264`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1790213264) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789426015`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1789426015) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785489143`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1785489143) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785489056`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1785489056) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776754759`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1776754759) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773829861`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1773829861) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760989386`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1760989386) |
@@ -22882,7 +23456,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-analytics-sink:latest
 | 🏷️ | `sha-eb0111da` | Oct 6, 2026 | [`1345683134`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1345683134) |
 | 🏷️ | `sha-fe072d03` | Oct 6, 2026 | [`1345584621`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1345584621) |
 | 🏷️ | `sha-27d58719` | Oct 6, 2026 | [`1344607284`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-analytics-sink/1344607284) |
-| ⚪ | *232 untagged image layers* | | |
+| ⚪ | *234 untagged image layers* | | |
 
 </details>
 
@@ -23022,7 +23596,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-bottomnav:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-cal"><b>cloud-lib-cal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 201 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-cal"><b>cloud-lib-cal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 203 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-cal:latest
@@ -23030,8 +23604,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-cal:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790214013`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1790214013) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790213918`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1790213918) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789426632`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1789426632) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785489476`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1785489476) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785489402`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1785489402) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776755093`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1776755093) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773830286`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1773830286) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760989617`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1760989617) |
@@ -23231,12 +23807,12 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-cal:latest
 | 🏷️ | `sha-7ef46b0a` | Oct 17, 2026 | [`1402802010`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1402802010) |
 | 🏷️ | `sha-51736e0e` | Oct 17, 2026 | [`1402752016`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1402752016) |
 | 🏷️ | `sha-dcdc4d86` | Oct 17, 2026 | [`1402718697`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-cal/1402718697) |
-| ⚪ | *203 untagged image layers* | | |
+| ⚪ | *205 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-calc"><b>cloud-lib-calc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 246 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-calc"><b>cloud-lib-calc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 248 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-calc:latest
@@ -23244,8 +23820,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-calc:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790214773`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1790214773) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790214640`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1790214640) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789427165`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1789427165) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785489785`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1785489785) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785489734`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1785489734) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776755518`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1776755518) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773830938`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1773830938) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760991014`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1760991014) |
@@ -23490,12 +24068,12 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-calc:latest
 | 🏷️ | `sha-91bda7e8` | Oct 2, 2026 | [`1327422599`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1327422599) |
 | 🏷️ | `sha-6c959330` | Oct 2, 2026 | [`1327175633`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1327175633) |
 | 🏷️ | `sha-c25cb305` | Oct 2, 2026 | [`1326596737`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-calc/1326596737) |
-| ⚪ | *248 untagged image layers* | | |
+| ⚪ | *250 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-decisions-engine"><b>cloud-lib-decisions-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 230 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-decisions-engine"><b>cloud-lib-decisions-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 232 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-decisions-engine:latest
@@ -23503,8 +24081,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-decisions-engine:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790215251`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1790215251) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790215166`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1790215166) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789427930`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1789427930) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785490134`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1785490134) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785490067`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1785490067) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776755804`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1776755804) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773831430`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1773831430) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760991501`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1760991501) |
@@ -23733,12 +24313,12 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-decisions-engine:latest
 | 🏷️ | `sha-7f631e64` | Oct 7, 2026 | [`1349738734`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1349738734) |
 | 🏷️ | `sha-94923383` | Oct 7, 2026 | [`1349623473`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1349623473) |
 | 🏷️ | `sha-dd09a858` | Oct 6, 2026 | [`1347377846`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-decisions-engine/1347377846) |
-| ⚪ | *232 untagged image layers* | | |
+| ⚪ | *234 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-feed"><b>cloud-lib-feed</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 201 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-feed"><b>cloud-lib-feed</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 203 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-feed:latest
@@ -23746,8 +24326,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-feed:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790215775`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1790215775) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790215694`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1790215694) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789428649`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1789428649) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785490508`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1785490508) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785490442`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1785490442) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776756169`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1776756169) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773832011`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1773832011) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760991803`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1760991803) |
@@ -23947,7 +24529,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-feed:latest
 | 🏷️ | `sha-3745d6de` | Oct 17, 2026 | [`1402833656`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1402833656) |
 | 🏷️ | `sha-7ef46b0a` | Oct 17, 2026 | [`1402802575`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1402802575) |
 | 🏷️ | `sha-51736e0e` | Oct 17, 2026 | [`1402752732`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-feed/1402752732) |
-| ⚪ | *201 untagged image layers* | | |
+| ⚪ | *203 untagged image layers* | | |
 
 </details>
 
@@ -24008,7 +24590,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-file-editor:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-fleetconfig"><b>cloud-lib-fleetconfig</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 236 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-fleetconfig"><b>cloud-lib-fleetconfig</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 238 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-fleetconfig:latest
@@ -24016,8 +24598,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-fleetconfig:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790216237`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1790216237) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790216120`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1790216120) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789429468`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1789429468) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785490954`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1785490954) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785490892`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1785490892) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776756535`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1776756535) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773832635`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1773832635) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760991990`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1760991990) |
@@ -24252,7 +24836,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-fleetconfig:latest
 | 🏷️ | `sha-0e94ed41` | Oct 5, 2026 | [`1340950736`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1340950736) |
 | 🏷️ | `sha-38f6554e` | Oct 3, 2026 | [`1332441864`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1332441864) |
 | 🏷️ | `sha-8dd437bd` | Oct 3, 2026 | [`1332363224`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-fleetconfig/1332363224) |
-| ⚪ | *236 untagged image layers* | | |
+| ⚪ | *238 untagged image layers* | | |
 
 </details>
 
@@ -24285,7 +24869,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-fleetconfigs-xray:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-gh"><b>cloud-lib-gh</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 274 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-gh"><b>cloud-lib-gh</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 276 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-gh:latest
@@ -24293,8 +24877,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-gh:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790216814`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1790216814) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790216723`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1790216723) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789430169`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1789430169) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785491270`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1785491270) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785491208`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1785491208) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776757526`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1776757526) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773833261`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1773833261) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760992251`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1760992251) |
@@ -24567,7 +25153,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-gh:latest
 | 🏷️ | `sha-596b6131` | Sep 30, 2026 | [`1313591152`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1313591152) |
 | 🏷️ | `sha-e66e5f32` | Sep 29, 2026 | [`1313402388`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1313402388) |
 | 🏷️ | `sha-0e3c63d2` | Sep 29, 2026 | [`1312138992`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-gh/1312138992) |
-| ⚪ | *268 untagged image layers* | | |
+| ⚪ | *270 untagged image layers* | | |
 
 </details>
 
@@ -24762,7 +25348,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-gix:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-json-canvas"><b>cloud-lib-json-canvas</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 14 days ago · 12 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-json-canvas"><b>cloud-lib-json-canvas</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 15 days ago · 12 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-json-canvas:latest
@@ -24787,7 +25373,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-json-canvas:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ml-l-image-mlkit"><b>cloud-lib-ml-l-image-mlkit</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 285 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ml-l-image-mlkit"><b>cloud-lib-ml-l-image-mlkit</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 287 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-ml-l-image-mlkit:latest
@@ -24795,8 +25381,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ml-l-image-mlkit:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790217863`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1790217863) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790217607`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1790217607) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789431087`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1789431087) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785491741`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1785491741) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785491643`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1785491643) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776757952`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1776757952) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773834141`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1773834141) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760992616`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1760992616) |
@@ -25080,12 +25668,12 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ml-l-image-mlkit:latest
 | 🏷️ | `sha-76ba6234` | Sep 18, 2026 | [`1263958653`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1263958653) |
 | 🏷️ | `sha-6943c86b` | Sep 18, 2026 | [`1263883858`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1263883858) |
 | 🏷️ | `sha-934381f0` | Sep 17, 2026 | [`1261117611`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-image-mlkit/1261117611) |
-| ⚪ | *271 untagged image layers* | | |
+| ⚪ | *273 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ml-l-sound-yamnet"><b>cloud-lib-ml-l-sound-yamnet</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 237 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ml-l-sound-yamnet"><b>cloud-lib-ml-l-sound-yamnet</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 239 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-ml-l-sound-yamnet:latest
@@ -25093,8 +25681,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ml-l-sound-yamnet:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790218426`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1790218426) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790218293`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1790218293) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789432008`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1789432008) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785492138`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1785492138) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785492089`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1785492089) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776758303`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1776758303) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773834715`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1773834715) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760992873`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1760992873) |
@@ -25330,7 +25920,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ml-l-sound-yamnet:latest
 | 🏷️ | `sha-ba1631b8` | Oct 3, 2026 | [`1331632402`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1331632402) |
 | 🏷️ | `sha-14cc0ba5` | Oct 3, 2026 | [`1331500996`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1331500996) |
 | 🏷️ | `sha-bd912c5f` | Oct 3, 2026 | [`1331181373`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ml-l-sound-yamnet/1331181373) |
-| ⚪ | *237 untagged image layers* | | |
+| ⚪ | *239 untagged image layers* | | |
 
 </details>
 
@@ -25521,7 +26111,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-mounts:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-mounts-engine"><b>cloud-lib-mounts-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 190 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-mounts-engine"><b>cloud-lib-mounts-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 192 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-mounts-engine:latest
@@ -25529,8 +26119,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-mounts-engine:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790218951`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1790218951) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790218847`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1790218847) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789432668`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1789432668) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785492492`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1785492492) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785492430`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1785492430) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776758876`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1776758876) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773835303`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1773835303) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760993134`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1760993134) |
@@ -25719,12 +26311,12 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-mounts-engine:latest
 | 🏷️ | `sha-977a71ac` | Oct 21, 2026 | [`1421741397`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1421741397) |
 | 🏷️ | `sha-8f276076` | Oct 21, 2026 | [`1420731211`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1420731211) |
 | 🏷️ | `sha-f0b8bec7` | Oct 20, 2026 | [`1418211941`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-mounts-engine/1418211941) |
-| ⚪ | *188 untagged image layers* | | |
+| ⚪ | *190 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-net-wg"><b>cloud-lib-net-wg</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 198 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-net-wg"><b>cloud-lib-net-wg</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 200 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-net-wg:latest
@@ -25732,8 +26324,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-net-wg:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790219558`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1790219558) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790219464`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1790219464) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789433457`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1789433457) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785492851`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1785492851) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785492765`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1785492765) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776759227`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1776759227) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773835791`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1773835791) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760993649`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1760993649) |
@@ -25930,12 +26524,12 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-net-wg:latest
 | 🏷️ | `sha-e0a44e4c` | Oct 18, 2026 | [`1404265882`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1404265882) |
 | 🏷️ | `sha-5f1c2459` | Oct 17, 2026 | [`1403075901`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1403075901) |
 | 🏷️ | `sha-3745d6de` | Oct 17, 2026 | [`1402834834`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-net-wg/1402834834) |
-| ⚪ | *198 untagged image layers* | | |
+| ⚪ | *200 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-news"><b>cloud-lib-news</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 198 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-news"><b>cloud-lib-news</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 200 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-news:latest
@@ -25943,8 +26537,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-news:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790219985`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1790219985) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790219905`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1790219905) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789434242`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1789434242) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785493298`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1785493298) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785493165`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1785493165) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776759585`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1776759585) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773836345`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1773836345) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760993905`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1760993905) |
@@ -26141,7 +26737,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-news:latest
 | 🏷️ | `sha-e0a44e4c` | Oct 18, 2026 | [`1404266037`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1404266037) |
 | 🏷️ | `sha-5f1c2459` | Oct 17, 2026 | [`1403076010`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1403076010) |
 | 🏷️ | `sha-3745d6de` | Oct 17, 2026 | [`1402835019`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-news/1402835019) |
-| ⚪ | *196 untagged image layers* | | |
+| ⚪ | *198 untagged image layers* | | |
 
 </details>
 
@@ -26160,7 +26756,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ocr:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ops-engine"><b>cloud-lib-ops-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 225 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-ops-engine"><b>cloud-lib-ops-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 227 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-ops-engine:latest
@@ -26168,8 +26764,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ops-engine:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790220391`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1790220391) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790220314`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1790220314) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789434947`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1789434947) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785493614`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1785493614) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785493559`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1785493559) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776760030`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1776760030) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773837396`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1773837396) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760994292`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1760994292) |
@@ -26393,7 +26991,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-ops-engine:latest
 | 🏷️ | `sha-05053d64` | Oct 6, 2026 | [`1345712531`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1345712531) |
 | 🏷️ | `sha-eb0111da` | Oct 6, 2026 | [`1345686116`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1345686116) |
 | 🏷️ | `sha-fe072d03` | Oct 6, 2026 | [`1345587355`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-ops-engine/1345587355) |
-| ⚪ | *223 untagged image layers* | | |
+| ⚪ | *225 untagged image layers* | | |
 
 </details>
 
@@ -26461,7 +27059,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-rclone:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-rclone-engine"><b>cloud-lib-rclone-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 192 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-lib-rclone-engine"><b>cloud-lib-rclone-engine</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 194 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-lib-rclone-engine:latest
@@ -26469,8 +27067,10 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-rclone-engine:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790220929`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1790220929) |
+| 🟢 | `latest` | Dec 17, 2026 | [`1790220849`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1790220849) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789435872`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1789435872) |
 | 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785494100`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1785494100) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785494027`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1785494027) |
 | 🏷️ | `sha-cf7c1e09` | Dec 16, 2026 | [`1776760386`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1776760386) |
 | 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773838030`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1773838030) |
 | 🏷️ | `sha-5bb25ca5` | Dec 14, 2026 | [`1760994687`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1760994687) |
@@ -26661,7 +27261,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-rclone-engine:latest
 | 🏷️ | `sha-8f276076` | Oct 21, 2026 | [`1420732595`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1420732595) |
 | 🏷️ | `sha-f0b8bec7` | Oct 20, 2026 | [`1418212724`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1418212724) |
 | 🏷️ | `sha-6745a781` | Oct 20, 2026 | [`1417636612`](https://github.com/users/diegonmarcos/packages/container/cloud-lib-rclone-engine/1417636612) |
-| ⚪ | *190 untagged image layers* | | |
+| ⚪ | *192 untagged image layers* | | |
 
 </details>
 
@@ -27199,7 +27799,7 @@ docker pull ghcr.io/diegonmarcos/cloud-lib-webserver:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me"><b>cloud-me</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 296 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-me"><b>cloud-me</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 331 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-me:latest
@@ -27207,11 +27807,46 @@ docker pull ghcr.io/diegonmarcos/cloud-me:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1786074340`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1786074340) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795712234`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795712234) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795712137`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795712137) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795712034`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795712034) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795671358`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795671358) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795671262`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795671262) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795671152`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795671152) |
+| 🏷️ | `sha-cb736185` | Dec 18, 2026 | [`1795536027`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795536027) |
+| 🏷️ | `sha-cb736185-x86_64` | Dec 18, 2026 | [`1795516965`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795516965) |
+| 🏷️ | `sha-eba46076` | Dec 18, 2026 | [`1795385859`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795385859) |
+| 🏷️ | `sha-eba46076-x86_64` | Dec 18, 2026 | [`1795367057`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1795367057) |
+| 🏷️ | `sha-e2130e1d-x86_64` | Dec 18, 2026 | [`1794695646`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794695646) |
+| 🏷️ | `sha-e2130e1d` | Dec 18, 2026 | [`1794672357`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794672357) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794552947`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794552947) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794541946`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794541946) |
+| 🏷️ | `sha-f0222978` | Dec 18, 2026 | [`1794443072`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794443072) |
+| 🏷️ | `sha-f0222978-x86_64` | Dec 18, 2026 | [`1794435943`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794435943) |
+| 🏷️ | `sha-1bb2c5e8` | Dec 18, 2026 | [`1794350689`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794350689) |
+| 🏷️ | `sha-1bb2c5e8-x86_64` | Dec 18, 2026 | [`1794346079`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794346079) |
+| 🏷️ | `sha-83eacbcc` | Dec 18, 2026 | [`1794268878`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794268878) |
+| 🏷️ | `sha-83eacbcc-x86_64` | Dec 18, 2026 | [`1794264249`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794264249) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794092917`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794092917) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794067632`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1794067632) |
+| 🏷️ | `sha-b9ce8fa4-x86_64` | Dec 18, 2026 | [`1793967631`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1793967631) |
+| 🏷️ | `sha-b9ce8fa4` | Dec 18, 2026 | [`1793966911`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1793966911) |
+| 🏷️ | `sha-61d2d98c` | Dec 17, 2026 | [`1791045558`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1791045558) |
+| 🏷️ | `sha-61d2d98c-x86_64` | Dec 17, 2026 | [`1791042295`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1791042295) |
+| 🏷️ | `sha-6e8a9d5a` | Dec 17, 2026 | [`1790407411`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1790407411) |
+| 🏷️ | `sha-6e8a9d5a-x86_64` | Dec 17, 2026 | [`1790386090`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1790386090) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790331185`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1790331185) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790296963`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1790296963) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789532446`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1789532446) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789490515`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1789490515) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789392442`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1789392442) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789286514`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1789286514) |
+| 🏷️ | `sha-88394b0c` | Dec 17, 2026 | [`1788828474`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1788828474) |
+| 🏷️ | `sha-88394b0c-x86_64` | Dec 17, 2026 | [`1788800126`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1788800126) |
+| 🏷️ | `sha-f7dfcfa9-x86_64` | Dec 17, 2026 | [`1788628815`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1788628815) |
+| 🏷️ | `sha-f7dfcfa9` | Dec 17, 2026 | [`1788598689`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1788598689) |
 | 🏷️ | `sha-34b418b3-x86_64` | Dec 17, 2026 | [`1786074243`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1786074243) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1786074153`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1786074153) |
-| 🏷️ | `sha-34b418b3` `v0.1.0-dev` | Dec 17, 2026 | [`1786057603`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1786057603) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1786057561`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1786057561) |
+| 🏷️ | `sha-34b418b3` | Dec 17, 2026 | [`1786057603`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1786057603) |
 | 🏷️ | `sha-1712409b` | Dec 17, 2026 | [`1785876310`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1785876310) |
 | 🏷️ | `sha-1712409b-x86_64` | Dec 17, 2026 | [`1785844243`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1785844243) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785721987`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1785721987) |
@@ -27503,12 +28138,12 @@ docker pull ghcr.io/diegonmarcos/cloud-me:latest
 | 🏷️ | `sha-8e676a37-x86_64` | Nov 27, 2026 | [`1651077673`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1651077673) |
 | 🏷️ | `sha-8e676a37` | Nov 27, 2026 | [`1651076122`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1651076122) |
 | 🏷️ | `sha-f3b6d2c9-x86_64` | Nov 27, 2026 | [`1651019382`](https://github.com/users/diegonmarcos/packages/container/cloud-me/1651019382) |
-| ⚪ | *568 untagged image layers* | | |
+| ⚪ | *635 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-media-center"><b>cloud-media-center</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 752 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-media-center"><b>cloud-media-center</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 766 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-media-center:latest
@@ -27516,12 +28151,26 @@ docker pull ghcr.io/diegonmarcos/cloud-media-center:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788292122`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788292122) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795629492`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1795629492) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795629380`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1795629380) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795629273`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1795629273) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795589084`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1795589084) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795588917`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1795588917) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795588804`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1795588804) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794198824`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1794198824) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794191384`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1794191384) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794017096`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1794017096) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1793996508`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1793996508) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790676637`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1790676637) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790637622`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1790637622) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790269941`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1790269941) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790184660`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1790184660) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789601714`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1789601714) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789578986`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1789578986) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789414879`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1789414879) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789412827`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1789412827) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788291961`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788291961) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788291855`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788291855) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788185713`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788185713) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788185614`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788185614) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788185400`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788185400) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788111970`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788111970) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788084237`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1788084237) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787837029`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1787837029) |
@@ -28268,12 +28917,12 @@ docker pull ghcr.io/diegonmarcos/cloud-media-center:latest
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181944602`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1181944602) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181908943`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1181908943) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181904911`](https://github.com/users/diegonmarcos/packages/container/cloud-media-center/1181904911) |
-| ⚪ | *1239 untagged image layers* | | |
+| ⚪ | *1265 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-myterminal"><b>cloud-myterminal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 697 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-myterminal"><b>cloud-myterminal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 713 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-myterminal:latest
@@ -28281,12 +28930,28 @@ docker pull ghcr.io/diegonmarcos/cloud-myterminal:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788142489`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788142489) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795662335`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1795662335) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795662243`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1795662243) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795662173`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1795662173) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795609114`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1795609114) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795609037`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1795609037) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795608921`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1795608921) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794524978`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1794524978) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794524877`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1794524877) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794231377`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1794231377) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794182283`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1794182283) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1793987588`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1793987588) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1793984676`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1793984676) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790674057`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1790674057) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790624374`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1790624374) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790302468`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1790302468) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790242445`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1790242445) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789473435`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1789473435) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789457688`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1789457688) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789408747`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1789408747) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789302256`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1789302256) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788142381`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788142381) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788142268`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788142268) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788135871`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788135871) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788135744`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788135744) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788135643`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788135643) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1788008226`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1788008226) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787960856`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1787960856) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787842409`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1787842409) |
@@ -28978,12 +29643,12 @@ docker pull ghcr.io/diegonmarcos/cloud-myterminal:latest
 | 🏷️ | `sha-ef7c9274-x86_64` | Sep 26, 2026 | [`1298409305`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1298409305) |
 | 🏷️ | `sha-f450f7e6` | Sep 24, 2026 | [`1291683436`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1291683436) |
 | 🏷️ | `sha-f450f7e6-x86_64` | Sep 24, 2026 | [`1291683381`](https://github.com/users/diegonmarcos/packages/container/cloud-myterminal/1291683381) |
-| ⚪ | *1226 untagged image layers* | | |
+| ⚪ | *1258 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-nav"><b>cloud-nav</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1234 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-nav"><b>cloud-nav</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1250 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-nav:latest
@@ -28991,12 +29656,28 @@ docker pull ghcr.io/diegonmarcos/cloud-nav:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788175672`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788175672) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795588964`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1795588964) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795588852`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1795588852) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795588756`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1795588756) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795561803`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1795561803) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795561703`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1795561703) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795561587`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1795561587) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794554534`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1794554534) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794547471`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1794547471) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794193386`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1794193386) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794181936`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1794181936) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794038952`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1794038952) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794019130`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1794019130) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790587255`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1790587255) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790568755`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1790568755) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790164481`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1790164481) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790148105`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1790148105) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789488108`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1789488108) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789471478`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1789471478) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789429433`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1789429433) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789318726`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1789318726) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788175542`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788175542) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788175432`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788175432) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788053814`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788053814) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788053709`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788053709) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788053591`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788053591) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1788010467`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1788010467) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787934519`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1787934519) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787814462`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1787814462) |
@@ -30225,12 +30906,12 @@ docker pull ghcr.io/diegonmarcos/cloud-nav:latest
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181916669`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1181916669) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181829992`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1181829992) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181829440`](https://github.com/users/diegonmarcos/packages/container/cloud-nav/1181829440) |
-| ⚪ | *2196 untagged image layers* | | |
+| ⚪ | *2227 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-news"><b>cloud-news</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1125 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-news"><b>cloud-news</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1140 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-news:latest
@@ -30238,11 +30919,26 @@ docker pull ghcr.io/diegonmarcos/cloud-news:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.4.1-dev-x86_64` | Dec 17, 2026 | [`1788147243`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788147243) |
+| 🏷️ | `v0.4.1-dev` | Dec 18, 2026 | [`1795749451`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1795749451) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795748679`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1795748679) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795748572`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1795748572) |
+| 🏷️ | `v0.4.1-dev-x86_64` | Dec 18, 2026 | [`1795722570`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1795722570) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795722461`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1795722461) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795722357`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1795722357) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794253751`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1794253751) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794248924`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1794248924) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794031634`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1794031634) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1793999856`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1793999856) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790567105`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1790567105) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790552074`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1790552074) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790149362`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1790149362) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790142845`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1790142845) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789523011`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1789523011) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789514444`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1789514444) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789317930`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1789317930) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789314538`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1789314538) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788147126`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788147126) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788147043`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788147043) |
-| 🏷️ | `sha-e8829d7c` `v0.4.1-dev` | Dec 17, 2026 | [`1788138149`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788138149) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788138039`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788138039) |
+| 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788138149`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788138149) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788003592`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1788003592) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1787959181`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1787959181) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787811883`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1787811883) |
@@ -31363,7 +32059,7 @@ docker pull ghcr.io/diegonmarcos/cloud-news:latest
 | 🏷️ | `sha-af6767fd-x86_64` | Aug 28, 2026 | [`1181915498`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1181915498) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181826736`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1181826736) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181826569`](https://github.com/users/diegonmarcos/packages/container/cloud-news/1181826569) |
-| ⚪ | *1957 untagged image layers* | | |
+| ⚪ | *1982 untagged image layers* | | |
 
 </details>
 
@@ -31382,12 +32078,12 @@ docker pull ghcr.io/diegonmarcos/cloud-notes:latest
 | 🏷️ | `sha-81cf279e` | Sep 15, 2026 | [`1253590646`](https://github.com/users/diegonmarcos/packages/container/cloud-notes/1253590646) |
 | 🏷️ | `sha-719afba4` | Sep 12, 2026 | [`1241276098`](https://github.com/users/diegonmarcos/packages/container/cloud-notes/1241276098) |
 | 🏷️ | `sha-9b018fb6` | Sep 11, 2026 | [`1237259887`](https://github.com/users/diegonmarcos/packages/container/cloud-notes/1237259887) |
-| ⚪ | *370 untagged image layers* | | |
+| ⚪ | *379 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync"><b>cloud-notes-sync</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 388 tags · linux/amd64, linux/arm64 · 88.1 MB · port 1234</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-sync"><b>cloud-notes-sync</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 397 tags · linux/amd64, linux/arm64 · 88.1 MB · port 1234</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-notes-sync:latest
@@ -31395,17 +32091,17 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-sync:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e8829d7c1c8350b3c0229849271d3e6312f1bd2c` `latest` | Dec 17, 2026 | [`1788309070`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1788309070) |
-| 🔹 | `5fb71df32462` | Dec 17, 2026 | [`1788010301`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1788010301) |
-| 🔹 | `240cbcd4d132` | Dec 17, 2026 | [`1785750124`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1785750124) |
-| 🔹 | `8204ff8e1a69` | Dec 16, 2026 | [`1781364531`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1781364531) |
-| | *… +384 more SHA builds* | | |
-| ⚪ | *1557 untagged image layers* | | |
+| 🟢 | `32142e216e8cece16675121c8aa14d030c3a7b3d` `latest` | Dec 18, 2026 | [`1795778089`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1795778089) |
+| 🔹 | `bf86dc13b440` | Dec 18, 2026 | [`1794481700`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1794481700) |
+| 🔹 | `9990a1841b5f` | Dec 18, 2026 | [`1794239823`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1794239823) |
+| 🔹 | `50a610ed8dbd` | Dec 18, 2026 | [`1794059285`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-sync/1794059285) |
+| | *… +393 more SHA builds* | | |
+| ⚪ | *1593 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web"><b>cloud-notes-web</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 383 tags · linux/amd64, linux/arm64 · 105.0 MB · port 80</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-notes-web"><b>cloud-notes-web</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 392 tags · linux/amd64, linux/arm64 · 105.0 MB · port 80</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-notes-web:latest
@@ -31413,12 +32109,12 @@ docker pull ghcr.io/diegonmarcos/cloud-notes-web:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `e8829d7c1c8350b3c0229849271d3e6312f1bd2c` `latest` | Dec 17, 2026 | [`1788306930`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1788306930) |
-| 🔹 | `5fb71df32462` | Dec 17, 2026 | [`1787986079`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1787986079) |
-| 🔹 | `240cbcd4d132` | Dec 17, 2026 | [`1785762020`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1785762020) |
-| 🔹 | `8204ff8e1a69` | Dec 16, 2026 | [`1781405532`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1781405532) |
-| | *… +379 more SHA builds* | | |
-| ⚪ | *1537 untagged image layers* | | |
+| 🟢 | `32142e216e8cece16675121c8aa14d030c3a7b3d` `latest` | Dec 18, 2026 | [`1795661368`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1795661368) |
+| 🔹 | `bf86dc13b440` | Dec 18, 2026 | [`1794537512`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1794537512) |
+| 🔹 | `9990a1841b5f` | Dec 18, 2026 | [`1794245967`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1794245967) |
+| 🔹 | `50a610ed8dbd` | Dec 18, 2026 | [`1794095187`](https://github.com/users/diegonmarcos/packages/container/cloud-notes-web/1794095187) |
+| | *… +388 more SHA builds* | | |
+| ⚪ | *1573 untagged image layers* | | |
 
 </details>
 
@@ -31431,13 +32127,13 @@ docker pull ghcr.io/diegonmarcos/cloud-office:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🟢 | `latest` | Dec 17, 2026 | [`1788169859`](https://github.com/users/diegonmarcos/packages/container/cloud-office/1788169859) |
-| ⚪ | *248 untagged image layers* | | |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795779396`](https://github.com/users/diegonmarcos/packages/container/cloud-office/1795779396) |
+| ⚪ | *255 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-search"><b>cloud-search</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 640 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-search"><b>cloud-search</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 651 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-search:latest
@@ -31445,12 +32141,23 @@ docker pull ghcr.io/diegonmarcos/cloud-search:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788258225`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788258225) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795708654`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1795708654) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795708584`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1795708584) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795650309`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1795650309) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795650225`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1795650225) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795650011`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1795650011) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794223653`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1794223653) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794195910`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1794195910) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790674473`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1790674473) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790633402`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1790633402) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790309796`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1790309796) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790291847`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1790291847) |
+| 🏷️ | `sha-5ee05b0e` | Dec 17, 2026 | [`1789878178`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1789878178) |
+| 🏷️ | `sha-5ee05b0e-x86_64` | Dec 17, 2026 | [`1789853702`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1789853702) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789545062`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1789545062) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789501967`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1789501967) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788258121`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788258121) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788258002`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788258002) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788236031`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788236031) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788235925`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788235925) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788235761`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788235761) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788089400`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788089400) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788010000`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1788010000) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785694160`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1785694160) |
@@ -32085,7 +32792,7 @@ docker pull ghcr.io/diegonmarcos/cloud-search:latest
 | 🏷️ | `sha-9b3d6048` | Oct 2, 2026 | [`1328062553`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1328062553) |
 | 🏷️ | `sha-e5de2db3-x86_64` | Oct 2, 2026 | [`1328033618`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1328033618) |
 | 🏷️ | `sha-e5de2db3` | Oct 2, 2026 | [`1328032845`](https://github.com/users/diegonmarcos/packages/container/cloud-search/1328032845) |
-| ⚪ | *1124 untagged image layers* | | |
+| ⚪ | *1148 untagged image layers* | | |
 
 </details>
 
@@ -32104,7 +32811,7 @@ docker pull ghcr.io/diegonmarcos/cloud-sheets:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-shopping"><b>cloud-shopping</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 386 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-shopping"><b>cloud-shopping</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 401 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-shopping:latest
@@ -32112,12 +32819,27 @@ docker pull ghcr.io/diegonmarcos/cloud-shopping:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788167326`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788167326) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795614054`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1795614054) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795613987`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1795613987) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795554661`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1795554661) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795554535`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1795554535) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795554421`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1795554421) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794491277`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1794491277) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794482584`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1794482584) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794188462`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1794188462) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794167883`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1794167883) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794045744`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1794045744) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794036113`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1794036113) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790585267`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1790585267) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790542717`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1790542717) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790290389`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1790290389) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790207715`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1790207715) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789512834`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1789512834) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789422928`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1789422928) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789337929`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1789337929) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789331393`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1789331393) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788167224`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788167224) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788167086`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788167086) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788150986`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788150986) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788150861`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788150861) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788150778`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788150778) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788060373`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1788060373) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1787992591`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1787992591) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787878103`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1787878103) |
@@ -32498,12 +33220,12 @@ docker pull ghcr.io/diegonmarcos/cloud-shopping:latest
 | 🏷️ | `sha-6c5dd672` | Nov 5, 2026 | [`1506956618`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1506956618) |
 | 🏷️ | `sha-04c5e55f` | Nov 4, 2026 | [`1504691914`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1504691914) |
 | 🏷️ | `sha-04c5e55f-x86_64` | Nov 4, 2026 | [`1504675782`](https://github.com/users/diegonmarcos/packages/container/cloud-shopping/1504675782) |
-| ⚪ | *707 untagged image layers* | | |
+| ⚪ | *739 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-store"><b>cloud-store</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1097 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-store"><b>cloud-store</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 3 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-store:latest
@@ -32511,1109 +33233,14 @@ docker pull ghcr.io/diegonmarcos/cloud-store:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788277665`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1788277665) |
-| 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788277550`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1788277550) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788277437`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1788277437) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788235643`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1788235643) |
-| 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788235426`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1788235426) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788235312`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1788235312) |
-| 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787979235`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1787979235) |
-| 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787854580`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1787854580) |
-| 🏷️ | `sha-7f93bd1e-x86_64` | Dec 17, 2026 | [`1785807093`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1785807093) |
-| 🏷️ | `sha-7f93bd1e` | Dec 17, 2026 | [`1785804958`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1785804958) |
-| 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785690555`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1785690555) |
-| 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785688519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1785688519) |
-| 🏷️ | `sha-3b9c2729` | Dec 17, 2026 | [`1785491560`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1785491560) |
-| 🏷️ | `sha-3b9c2729-x86_64` | Dec 17, 2026 | [`1785489912`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1785489912) |
-| 🏷️ | `sha-8204ff8e-x86_64` | Dec 16, 2026 | [`1781455012`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1781455012) |
-| 🏷️ | `sha-8204ff8e` | Dec 16, 2026 | [`1781422836`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1781422836) |
-| 🏷️ | `sha-59df31b0` | Dec 16, 2026 | [`1781254047`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1781254047) |
-| 🏷️ | `sha-59df31b0-x86_64` | Dec 16, 2026 | [`1781234223`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1781234223) |
-| 🏷️ | `sha-74ea44b5-x86_64` | Dec 16, 2026 | [`1781145183`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1781145183) |
-| 🏷️ | `sha-0d8a7ffe` | Dec 16, 2026 | [`1778864122`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778864122) |
-| 🏷️ | `sha-0d8a7ffe-x86_64` | Dec 16, 2026 | [`1778845119`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778845119) |
-| 🏷️ | `sha-69c51a99` | Dec 16, 2026 | [`1778762387`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778762387) |
-| 🏷️ | `sha-69c51a99-x86_64` | Dec 16, 2026 | [`1778738944`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778738944) |
-| 🏷️ | `sha-23ec3632-x86_64` | Dec 16, 2026 | [`1778674273`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778674273) |
-| 🏷️ | `sha-a1110a5e-x86_64` | Dec 16, 2026 | [`1778557042`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778557042) |
-| 🏷️ | `sha-9ca4671a` | Dec 16, 2026 | [`1778282029`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778282029) |
-| 🏷️ | `sha-9ca4671a-x86_64` | Dec 16, 2026 | [`1778253242`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1778253242) |
-| 🏷️ | `sha-4ba88113` | Dec 16, 2026 | [`1777999056`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777999056) |
-| 🏷️ | `sha-4ba88113-x86_64` | Dec 16, 2026 | [`1777997220`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777997220) |
-| 🏷️ | `sha-4707cd87-x86_64` | Dec 16, 2026 | [`1777613404`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777613404) |
-| 🏷️ | `sha-4707cd87` | Dec 16, 2026 | [`1777573095`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777573095) |
-| 🏷️ | `sha-e206c795-x86_64` | Dec 16, 2026 | [`1777441413`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777441413) |
-| 🏷️ | `sha-e206c795` | Dec 16, 2026 | [`1777434507`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777434507) |
-| 🏷️ | `sha-9298ad9f-x86_64` | Dec 16, 2026 | [`1777379506`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1777379506) |
-| 🏷️ | `sha-04a690ec-x86_64` | Dec 16, 2026 | [`1776978073`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1776978073) |
-| 🏷️ | `sha-04a690ec` | Dec 16, 2026 | [`1776966875`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1776966875) |
-| 🏷️ | `sha-dbf2ca62` | Dec 16, 2026 | [`1776852303`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1776852303) |
-| 🏷️ | `sha-dbf2ca62-x86_64` | Dec 16, 2026 | [`1776839767`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1776839767) |
-| 🏷️ | `sha-941ce747` | Dec 16, 2026 | [`1776748929`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1776748929) |
-| 🏷️ | `sha-941ce747-x86_64` | Dec 16, 2026 | [`1776737026`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1776737026) |
-| 🏷️ | `sha-78ef757b` | Dec 15, 2026 | [`1774403469`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1774403469) |
-| 🏷️ | `sha-78ef757b-x86_64` | Dec 15, 2026 | [`1774397800`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1774397800) |
-| 🏷️ | `sha-907c8e8d` | Dec 15, 2026 | [`1774240396`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1774240396) |
-| 🏷️ | `sha-907c8e8d-x86_64` | Dec 15, 2026 | [`1774231533`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1774231533) |
-| 🏷️ | `sha-0fb67564` | Dec 15, 2026 | [`1773846818`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1773846818) |
-| 🏷️ | `sha-0fb67564-x86_64` | Dec 15, 2026 | [`1773817183`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1773817183) |
-| 🏷️ | `sha-98fbfbf6` | Dec 14, 2026 | [`1761225533`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1761225533) |
-| 🏷️ | `sha-98fbfbf6-x86_64` | Dec 14, 2026 | [`1761206287`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1761206287) |
-| 🏷️ | `sha-800bf5fe` | Dec 14, 2026 | [`1761033801`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1761033801) |
-| 🏷️ | `sha-800bf5fe-x86_64` | Dec 14, 2026 | [`1761005688`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1761005688) |
-| 🏷️ | `sha-9d325d5e` | Dec 14, 2026 | [`1760863998`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1760863998) |
-| 🏷️ | `sha-9d325d5e-x86_64` | Dec 14, 2026 | [`1760850887`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1760850887) |
-| 🏷️ | `sha-7191a854-x86_64` | Dec 14, 2026 | [`1760724136`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1760724136) |
-| 🏷️ | `sha-52fa0ede` | Dec 14, 2026 | [`1760572812`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1760572812) |
-| 🏷️ | `sha-52fa0ede-x86_64` | Dec 14, 2026 | [`1760558520`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1760558520) |
-| 🏷️ | `sha-97e07d47` | Dec 12, 2026 | [`1754496694`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1754496694) |
-| 🏷️ | `sha-97e07d47-x86_64` | Dec 12, 2026 | [`1754492386`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1754492386) |
-| 🏷️ | `sha-7395bbb3` | Dec 12, 2026 | [`1754384195`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1754384195) |
-| 🏷️ | `sha-7395bbb3-x86_64` | Dec 12, 2026 | [`1754346351`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1754346351) |
-| 🏷️ | `sha-92e9d9da` | Dec 12, 2026 | [`1754091248`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1754091248) |
-| 🏷️ | `sha-92e9d9da-x86_64` | Dec 12, 2026 | [`1754072236`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1754072236) |
-| 🏷️ | `sha-9aee488a-x86_64` | Dec 12, 2026 | [`1753956754`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1753956754) |
-| 🏷️ | `sha-9aee488a` | Dec 12, 2026 | [`1753954642`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1753954642) |
-| 🏷️ | `sha-ecf6aa30-x86_64` | Dec 12, 2026 | [`1753900672`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1753900672) |
-| 🏷️ | `sha-5dd7de74-x86_64` | Dec 12, 2026 | [`1753753172`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1753753172) |
-| 🏷️ | `sha-79e49abe` | Dec 12, 2026 | [`1753573091`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1753573091) |
-| 🏷️ | `sha-79e49abe-x86_64` | Dec 12, 2026 | [`1753567342`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1753567342) |
-| 🏷️ | `sha-98751890` | Dec 12, 2026 | [`1752256828`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1752256828) |
-| 🏷️ | `sha-98751890-x86_64` | Dec 12, 2026 | [`1752241171`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1752241171) |
-| 🏷️ | `sha-279e2bd9` | Dec 12, 2026 | [`1752157499`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1752157499) |
-| 🏷️ | `sha-279e2bd9-x86_64` | Dec 12, 2026 | [`1752156465`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1752156465) |
-| 🏷️ | `sha-5d5b8c3d-x86_64` | Dec 12, 2026 | [`1752079462`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1752079462) |
-| 🏷️ | `sha-cd5be1c8-x86_64` | Dec 12, 2026 | [`1751977562`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1751977562) |
-| 🏷️ | `sha-6e9df90a` | Dec 12, 2026 | [`1751716932`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1751716932) |
-| 🏷️ | `sha-6e9df90a-x86_64` | Dec 12, 2026 | [`1751710742`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1751710742) |
-| 🏷️ | `sha-01c913c9-x86_64` | Dec 12, 2026 | [`1751662964`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1751662964) |
-| 🏷️ | `sha-175f3ad3-x86_64` | Dec 12, 2026 | [`1751596217`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1751596217) |
-| 🏷️ | `sha-92137ec9-x86_64` | Dec 11, 2026 | [`1747529062`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1747529062) |
-| 🏷️ | `sha-92137ec9` | Dec 11, 2026 | [`1747509666`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1747509666) |
-| 🏷️ | `sha-914ccb81` | Dec 11, 2026 | [`1746872182`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1746872182) |
-| 🏷️ | `sha-914ccb81-x86_64` | Dec 11, 2026 | [`1746865720`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1746865720) |
-| 🏷️ | `sha-8956d75c-x86_64` | Dec 11, 2026 | [`1746709653`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1746709653) |
-| 🏷️ | `sha-8956d75c` | Dec 11, 2026 | [`1746702207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1746702207) |
-| 🏷️ | `sha-e3db8410-x86_64` | Dec 11, 2026 | [`1744952615`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1744952615) |
-| 🏷️ | `sha-e3db8410` | Dec 11, 2026 | [`1744939265`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1744939265) |
-| 🏷️ | `sha-18e22e13-x86_64` | Dec 11, 2026 | [`1744564636`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1744564636) |
-| 🏷️ | `sha-18e22e13` | Dec 11, 2026 | [`1744519737`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1744519737) |
-| 🏷️ | `sha-dedaa160-x86_64` | Dec 10, 2026 | [`1736498423`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1736498423) |
-| 🏷️ | `sha-dedaa160` | Dec 10, 2026 | [`1736485207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1736485207) |
-| 🏷️ | `sha-d10d8267` | Dec 9, 2026 | [`1729461043`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1729461043) |
-| 🏷️ | `sha-d10d8267-x86_64` | Dec 9, 2026 | [`1729453740`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1729453740) |
-| 🏷️ | `sha-fcd8d160` | Dec 9, 2026 | [`1729261908`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1729261908) |
-| 🏷️ | `sha-fcd8d160-x86_64` | Dec 9, 2026 | [`1729223442`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1729223442) |
-| 🏷️ | `sha-9748755d` | Dec 5, 2026 | [`1702728213`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1702728213) |
-| 🏷️ | `sha-9748755d-x86_64` | Dec 5, 2026 | [`1702721051`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1702721051) |
-| 🏷️ | `sha-82e527e1` | Dec 5, 2026 | [`1702111453`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1702111453) |
-| 🏷️ | `sha-82e527e1-x86_64` | Dec 5, 2026 | [`1702092081`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1702092081) |
-| 🏷️ | `sha-9a804838-x86_64` | Dec 4, 2026 | [`1701651480`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1701651480) |
-| 🏷️ | `sha-9a804838` | Dec 4, 2026 | [`1701627484`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1701627484) |
-| 🏷️ | `sha-562534c4-x86_64` | Dec 4, 2026 | [`1701446740`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1701446740) |
-| 🏷️ | `sha-562534c4` | Dec 4, 2026 | [`1701438002`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1701438002) |
-| 🏷️ | `sha-37fba21f` | Dec 4, 2026 | [`1701131230`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1701131230) |
-| 🏷️ | `sha-37fba21f-x86_64` | Dec 4, 2026 | [`1701120155`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1701120155) |
-| 🏷️ | `sha-1a367899` | Dec 4, 2026 | [`1700276691`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1700276691) |
-| 🏷️ | `sha-1a367899-x86_64` | Dec 4, 2026 | [`1700181776`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1700181776) |
-| 🏷️ | `sha-7dd01322` | Dec 4, 2026 | [`1697770950`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697770950) |
-| 🏷️ | `sha-7dd01322-x86_64` | Dec 4, 2026 | [`1697748620`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697748620) |
-| 🏷️ | `sha-2aa70675-x86_64` | Dec 4, 2026 | [`1697494793`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697494793) |
-| 🏷️ | `sha-2aa70675` | Dec 4, 2026 | [`1697491862`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697491862) |
-| 🏷️ | `sha-20051322-x86_64` | Dec 4, 2026 | [`1697238418`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697238418) |
-| 🏷️ | `sha-20051322` | Dec 4, 2026 | [`1697226569`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697226569) |
-| 🏷️ | `sha-464e411f` | Dec 4, 2026 | [`1697018336`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697018336) |
-| 🏷️ | `sha-464e411f-x86_64` | Dec 4, 2026 | [`1697001862`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1697001862) |
-| 🏷️ | `sha-c8344925-x86_64` | Dec 4, 2026 | [`1696399918`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1696399918) |
-| 🏷️ | `sha-c8344925` | Dec 4, 2026 | [`1696398989`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1696398989) |
-| 🏷️ | `sha-5f8cba54` | Dec 4, 2026 | [`1695790879`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1695790879) |
-| 🏷️ | `sha-5f8cba54-x86_64` | Dec 4, 2026 | [`1695781774`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1695781774) |
-| 🏷️ | `sha-f94e5da6-x86_64` | Dec 4, 2026 | [`1695509727`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1695509727) |
-| 🏷️ | `sha-f94e5da6` | Dec 4, 2026 | [`1695450528`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1695450528) |
-| 🏷️ | `sha-c875dd55-x86_64` | Dec 4, 2026 | [`1695333523`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1695333523) |
-| 🏷️ | `sha-c875dd55` | Dec 4, 2026 | [`1695331661`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1695331661) |
-| 🏷️ | `sha-d1815073` | Dec 2, 2026 | [`1685058793`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1685058793) |
-| 🏷️ | `sha-d1815073-x86_64` | Dec 2, 2026 | [`1685051947`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1685051947) |
-| 🏷️ | `sha-bc87f937` | Dec 2, 2026 | [`1684960246`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684960246) |
-| 🏷️ | `sha-bc87f937-x86_64` | Dec 2, 2026 | [`1684942721`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684942721) |
-| 🏷️ | `sha-644f85c1` | Dec 2, 2026 | [`1684767449`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684767449) |
-| 🏷️ | `sha-644f85c1-x86_64` | Dec 2, 2026 | [`1684752778`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684752778) |
-| 🏷️ | `sha-2a60056a` | Dec 2, 2026 | [`1684600805`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684600805) |
-| 🏷️ | `sha-2a60056a-x86_64` | Dec 2, 2026 | [`1684548021`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684548021) |
-| 🏷️ | `sha-a0059bce` | Dec 2, 2026 | [`1684375950`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684375950) |
-| 🏷️ | `sha-a0059bce-x86_64` | Dec 2, 2026 | [`1684361203`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684361203) |
-| 🏷️ | `sha-21e3e9e2` | Dec 2, 2026 | [`1684178454`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684178454) |
-| 🏷️ | `sha-21e3e9e2-x86_64` | Dec 2, 2026 | [`1684149219`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1684149219) |
-| 🏷️ | `sha-970df231` | Dec 2, 2026 | [`1683950383`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1683950383) |
-| 🏷️ | `sha-970df231-x86_64` | Dec 2, 2026 | [`1683909311`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1683909311) |
-| 🏷️ | `sha-c1803afc-x86_64` | Dec 2, 2026 | [`1683786431`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1683786431) |
-| 🏷️ | `sha-191611da-x86_64` | Dec 2, 2026 | [`1683703462`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1683703462) |
-| 🏷️ | `sha-e127c71b` | Dec 2, 2026 | [`1683157103`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1683157103) |
-| 🏷️ | `sha-e127c71b-x86_64` | Dec 2, 2026 | [`1683131996`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1683131996) |
-| 🏷️ | `sha-c93b6e14` | Dec 2, 2026 | [`1682910446`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1682910446) |
-| 🏷️ | `sha-c93b6e14-x86_64` | Dec 2, 2026 | [`1682904341`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1682904341) |
-| 🏷️ | `sha-57c1d8af-x86_64` | Dec 2, 2026 | [`1682829829`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1682829829) |
-| 🏷️ | `sha-be0049ab` | Dec 1, 2026 | [`1670170856`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1670170856) |
-| 🏷️ | `sha-be0049ab-x86_64` | Dec 1, 2026 | [`1670146373`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1670146373) |
-| 🏷️ | `sha-b5f934f9` | Nov 27, 2026 | [`1651656715`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1651656715) |
-| 🏷️ | `sha-b5f934f9-x86_64` | Nov 27, 2026 | [`1651634754`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1651634754) |
-| 🏷️ | `sha-22c515b8` | Nov 27, 2026 | [`1651522594`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1651522594) |
-| 🏷️ | `sha-22c515b8-x86_64` | Nov 27, 2026 | [`1651520446`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1651520446) |
-| 🏷️ | `sha-2d2f2eb2` | Nov 27, 2026 | [`1651359215`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1651359215) |
-| 🏷️ | `sha-2d2f2eb2-x86_64` | Nov 27, 2026 | [`1651346506`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1651346506) |
-| 🏷️ | `sha-7d8b41c1-x86_64` | Nov 27, 2026 | [`1650708132`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1650708132) |
-| 🏷️ | `sha-7d8b41c1` | Nov 27, 2026 | [`1650694658`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1650694658) |
-| 🏷️ | `sha-8c564fd6` | Nov 27, 2026 | [`1647639203`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1647639203) |
-| 🏷️ | `sha-8c564fd6-x86_64` | Nov 27, 2026 | [`1647628596`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1647628596) |
-| 🏷️ | `sha-ff4185fe` | Nov 26, 2026 | [`1644600403`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1644600403) |
-| 🏷️ | `sha-ff4185fe-x86_64` | Nov 26, 2026 | [`1644599663`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1644599663) |
-| 🏷️ | `sha-8b5657b5-x86_64` | Nov 26, 2026 | [`1644538842`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1644538842) |
-| 🏷️ | `sha-f0a6052d-x86_64` | Nov 26, 2026 | [`1644486547`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1644486547) |
-| 🏷️ | `sha-16ab94b3-x86_64` | Nov 26, 2026 | [`1644399553`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1644399553) |
-| 🏷️ | `sha-8a9ecfdd-x86_64` | Nov 26, 2026 | [`1644364154`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1644364154) |
-| 🏷️ | `sha-f48826a6-x86_64` | Nov 26, 2026 | [`1642610269`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1642610269) |
-| 🏷️ | `sha-a2804d90-x86_64` | Nov 25, 2026 | [`1638213046`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1638213046) |
-| 🏷️ | `sha-8c9c6c76-x86_64` | Nov 25, 2026 | [`1637481882`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1637481882) |
-| 🏷️ | `sha-31197d73` | Nov 25, 2026 | [`1637204880`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1637204880) |
-| 🏷️ | `sha-31197d73-x86_64` | Nov 25, 2026 | [`1637163271`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1637163271) |
-| 🏷️ | `sha-18e0b85e` | Nov 25, 2026 | [`1636800531`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636800531) |
-| 🏷️ | `sha-18e0b85e-x86_64` | Nov 25, 2026 | [`1636790482`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636790482) |
-| 🏷️ | `sha-3f3690c2-x86_64` | Nov 25, 2026 | [`1636620576`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636620576) |
-| 🏷️ | `sha-3f3690c2` | Nov 25, 2026 | [`1636616476`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636616476) |
-| 🏷️ | `sha-da2edec5-x86_64` | Nov 25, 2026 | [`1636502574`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636502574) |
-| 🏷️ | `sha-8530822f-x86_64` | Nov 25, 2026 | [`1636442977`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636442977) |
-| 🏷️ | `sha-86a2693c-x86_64` | Nov 25, 2026 | [`1636143808`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1636143808) |
-| 🏷️ | `sha-9b49e4c5` | Nov 25, 2026 | [`1635851164`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1635851164) |
-| 🏷️ | `sha-9b49e4c5-x86_64` | Nov 25, 2026 | [`1635839074`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1635839074) |
-| 🏷️ | `sha-b9af963c` | Nov 25, 2026 | [`1634584053`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1634584053) |
-| 🏷️ | `sha-b9af963c-x86_64` | Nov 25, 2026 | [`1634565975`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1634565975) |
-| 🏷️ | `sha-ba625820` | Nov 25, 2026 | [`1634200134`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1634200134) |
-| 🏷️ | `sha-ba625820-x86_64` | Nov 25, 2026 | [`1634183864`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1634183864) |
-| 🏷️ | `sha-370755a1-x86_64` | Nov 24, 2026 | [`1630786277`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1630786277) |
-| 🏷️ | `sha-370755a1` | Nov 24, 2026 | [`1630779984`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1630779984) |
-| 🏷️ | `sha-235470a9` | Nov 24, 2026 | [`1627254846`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1627254846) |
-| 🏷️ | `sha-235470a9-x86_64` | Nov 24, 2026 | [`1627213707`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1627213707) |
-| 🏷️ | `sha-15f5ebfb` | Nov 24, 2026 | [`1626850515`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1626850515) |
-| 🏷️ | `sha-15f5ebfb-x86_64` | Nov 24, 2026 | [`1626828901`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1626828901) |
-| 🏷️ | `sha-3c4cad67-x86_64` | Nov 24, 2026 | [`1626339883`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1626339883) |
-| 🏷️ | `sha-3c4cad67` | Nov 24, 2026 | [`1626323145`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1626323145) |
-| 🏷️ | `sha-c74b5b01` | Nov 23, 2026 | [`1617321938`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1617321938) |
-| 🏷️ | `sha-c74b5b01-x86_64` | Nov 23, 2026 | [`1617318320`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1617318320) |
-| 🏷️ | `sha-0ce5c5ce-x86_64` | Nov 23, 2026 | [`1617155851`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1617155851) |
-| 🏷️ | `sha-0ce5c5ce` | Nov 23, 2026 | [`1617155826`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1617155826) |
-| 🏷️ | `sha-50ddeb80-x86_64` | Nov 22, 2026 | [`1616221776`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1616221776) |
-| 🏷️ | `sha-50ddeb80` | Nov 22, 2026 | [`1616210130`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1616210130) |
-| 🏷️ | `sha-4d898797` | Nov 22, 2026 | [`1615777903`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1615777903) |
-| 🏷️ | `sha-4d898797-x86_64` | Nov 22, 2026 | [`1615762364`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1615762364) |
-| 🏷️ | `sha-89923c62` | Nov 22, 2026 | [`1613997209`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1613997209) |
-| 🏷️ | `sha-89923c62-x86_64` | Nov 22, 2026 | [`1613987186`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1613987186) |
-| 🏷️ | `sha-dd8c9152` | Nov 22, 2026 | [`1613762914`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1613762914) |
-| 🏷️ | `sha-dd8c9152-x86_64` | Nov 22, 2026 | [`1613762140`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1613762140) |
-| 🏷️ | `sha-40e4a660` | Nov 22, 2026 | [`1613419455`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1613419455) |
-| 🏷️ | `sha-40e4a660-x86_64` | Nov 22, 2026 | [`1613407941`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1613407941) |
-| 🏷️ | `sha-512a80a5-x86_64` | Nov 21, 2026 | [`1611938758`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1611938758) |
-| 🏷️ | `sha-512a80a5` | Nov 21, 2026 | [`1611928671`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1611928671) |
-| 🏷️ | `sha-b48507d9-x86_64` | Nov 21, 2026 | [`1611786156`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1611786156) |
-| 🏷️ | `sha-b48507d9` | Nov 21, 2026 | [`1611780307`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1611780307) |
-| 🏷️ | `sha-5682510c` | Nov 21, 2026 | [`1611252323`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1611252323) |
-| 🏷️ | `sha-5682510c-x86_64` | Nov 21, 2026 | [`1611236988`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1611236988) |
-| 🏷️ | `sha-e66ee8c6` | Nov 21, 2026 | [`1610433385`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1610433385) |
-| 🏷️ | `sha-e66ee8c6-x86_64` | Nov 21, 2026 | [`1610240609`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1610240609) |
-| 🏷️ | `sha-519dc50b` | Nov 21, 2026 | [`1610066444`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1610066444) |
-| 🏷️ | `sha-519dc50b-x86_64` | Nov 21, 2026 | [`1610062644`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1610062644) |
-| 🏷️ | `sha-179796a2-x86_64` | Nov 21, 2026 | [`1609939459`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1609939459) |
-| 🏷️ | `sha-179796a2` | Nov 21, 2026 | [`1609911499`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1609911499) |
-| 🏷️ | `sha-d680ee61-x86_64` | Nov 21, 2026 | [`1609230368`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1609230368) |
-| 🏷️ | `sha-d680ee61` | Nov 21, 2026 | [`1609226705`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1609226705) |
-| 🏷️ | `sha-23c4dbc0` | Nov 20, 2026 | [`1604423912`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1604423912) |
-| 🏷️ | `sha-23c4dbc0-x86_64` | Nov 20, 2026 | [`1604412587`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1604412587) |
-| 🏷️ | `sha-66e23f42-x86_64` | Nov 20, 2026 | [`1604307163`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1604307163) |
-| 🏷️ | `sha-66e23f42` | Nov 20, 2026 | [`1604305763`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1604305763) |
-| 🏷️ | `sha-4e638e22` | Nov 20, 2026 | [`1603097134`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1603097134) |
-| 🏷️ | `sha-4e638e22-x86_64` | Nov 20, 2026 | [`1603068812`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1603068812) |
-| 🏷️ | `sha-00c8e4c7` | Nov 20, 2026 | [`1602769802`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1602769802) |
-| 🏷️ | `sha-00c8e4c7-x86_64` | Nov 20, 2026 | [`1602759278`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1602759278) |
-| 🏷️ | `sha-6a800dac` | Nov 19, 2026 | [`1600139218`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1600139218) |
-| 🏷️ | `sha-6a800dac-x86_64` | Nov 19, 2026 | [`1600138315`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1600138315) |
-| 🏷️ | `sha-014e2922` | Nov 19, 2026 | [`1599928538`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1599928538) |
-| 🏷️ | `sha-014e2922-x86_64` | Nov 19, 2026 | [`1599890657`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1599890657) |
-| 🏷️ | `sha-82af5168` | Nov 18, 2026 | [`1590682641`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1590682641) |
-| 🏷️ | `sha-82af5168-x86_64` | Nov 18, 2026 | [`1590660176`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1590660176) |
-| 🏷️ | `sha-2e5c2af7` | Nov 18, 2026 | [`1590406562`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1590406562) |
-| 🏷️ | `sha-2e5c2af7-x86_64` | Nov 18, 2026 | [`1590383671`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1590383671) |
-| 🏷️ | `sha-7dabf62c` | Nov 18, 2026 | [`1589477050`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589477050) |
-| 🏷️ | `sha-7dabf62c-x86_64` | Nov 18, 2026 | [`1589466675`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589466675) |
-| 🏷️ | `sha-5606aeed-x86_64` | Nov 18, 2026 | [`1589289464`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589289464) |
-| 🏷️ | `sha-5606aeed` | Nov 18, 2026 | [`1589282707`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589282707) |
-| 🏷️ | `sha-212629ef-x86_64` | Nov 18, 2026 | [`1589159504`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589159504) |
-| 🏷️ | `sha-212629ef` | Nov 18, 2026 | [`1589153194`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589153194) |
-| 🏷️ | `sha-b9ba97ca` | Nov 18, 2026 | [`1589031238`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589031238) |
-| 🏷️ | `sha-b9ba97ca-x86_64` | Nov 18, 2026 | [`1589030778`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1589030778) |
-| 🏷️ | `sha-52af6d50` | Nov 18, 2026 | [`1588918222`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588918222) |
-| 🏷️ | `sha-52af6d50-x86_64` | Nov 18, 2026 | [`1588898869`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588898869) |
-| 🏷️ | `sha-84b29902` | Nov 18, 2026 | [`1588642135`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588642135) |
-| 🏷️ | `sha-84b29902-x86_64` | Nov 18, 2026 | [`1588634119`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588634119) |
-| 🏷️ | `sha-9fb542fd-x86_64` | Nov 18, 2026 | [`1588560054`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588560054) |
-| 🏷️ | `sha-9fb542fd` | Nov 18, 2026 | [`1588555117`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588555117) |
-| 🏷️ | `sha-81243cfb` | Nov 18, 2026 | [`1588328748`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588328748) |
-| 🏷️ | `sha-81243cfb-x86_64` | Nov 18, 2026 | [`1588313003`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588313003) |
-| 🏷️ | `sha-c26313dc-x86_64` | Nov 18, 2026 | [`1588096332`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588096332) |
-| 🏷️ | `sha-c26313dc` | Nov 18, 2026 | [`1588086214`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1588086214) |
-| 🏷️ | `sha-58aa9263` | Nov 18, 2026 | [`1587981511`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1587981511) |
-| 🏷️ | `sha-58aa9263-x86_64` | Nov 18, 2026 | [`1587969839`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1587969839) |
-| 🏷️ | `sha-dc02306f-x86_64` | Nov 18, 2026 | [`1587854349`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1587854349) |
-| 🏷️ | `sha-7fe3c138` | Nov 18, 2026 | [`1586549359`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1586549359) |
-| 🏷️ | `sha-7fe3c138-x86_64` | Nov 18, 2026 | [`1586542461`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1586542461) |
-| 🏷️ | `sha-1dc4b03c` | Nov 18, 2026 | [`1585814343`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585814343) |
-| 🏷️ | `sha-1dc4b03c-x86_64` | Nov 18, 2026 | [`1585773740`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585773740) |
-| 🏷️ | `sha-10b024d0` | Nov 17, 2026 | [`1585624038`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585624038) |
-| 🏷️ | `sha-10b024d0-x86_64` | Nov 17, 2026 | [`1585590550`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585590550) |
-| 🏷️ | `sha-078f1449-x86_64` | Nov 17, 2026 | [`1585429021`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585429021) |
-| 🏷️ | `sha-078f1449` | Nov 17, 2026 | [`1585421555`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585421555) |
-| 🏷️ | `sha-fa74cece` | Nov 17, 2026 | [`1585281428`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585281428) |
-| 🏷️ | `sha-fa74cece-x86_64` | Nov 17, 2026 | [`1585266289`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585266289) |
-| 🏷️ | `sha-6cb29485-x86_64` | Nov 17, 2026 | [`1585130721`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585130721) |
-| 🏷️ | `sha-6cb29485` | Nov 17, 2026 | [`1585100214`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1585100214) |
-| 🏷️ | `sha-a1cb7316` | Nov 17, 2026 | [`1584937408`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584937408) |
-| 🏷️ | `sha-a1cb7316-x86_64` | Nov 17, 2026 | [`1584927226`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584927226) |
-| 🏷️ | `sha-0cb23c7e` | Nov 17, 2026 | [`1584519207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584519207) |
-| 🏷️ | `sha-0cb23c7e-x86_64` | Nov 17, 2026 | [`1584503759`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584503759) |
-| 🏷️ | `sha-0b62f7da` | Nov 17, 2026 | [`1584370820`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584370820) |
-| 🏷️ | `sha-0b62f7da-x86_64` | Nov 17, 2026 | [`1584362927`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584362927) |
-| 🏷️ | `sha-18a9f923-x86_64` | Nov 17, 2026 | [`1584251522`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584251522) |
-| 🏷️ | `sha-18a9f923` | Nov 17, 2026 | [`1584246701`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584246701) |
-| 🏷️ | `sha-12083c12-x86_64` | Nov 17, 2026 | [`1584105384`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584105384) |
-| 🏷️ | `sha-12083c12` | Nov 17, 2026 | [`1584091432`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1584091432) |
-| 🏷️ | `sha-e05ac10e` | Nov 17, 2026 | [`1583923663`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1583923663) |
-| 🏷️ | `sha-0b51099d-x86_64` | Nov 17, 2026 | [`1583854969`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1583854969) |
-| 🏷️ | `sha-c0bd537e-x86_64` | Nov 17, 2026 | [`1583547859`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1583547859) |
-| 🏷️ | `sha-c0bd537e` | Nov 17, 2026 | [`1583547748`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1583547748) |
-| 🏷️ | `sha-2cf2e4c8` | Nov 17, 2026 | [`1579738097`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1579738097) |
-| 🏷️ | `sha-ab4012c2-x86_64` | Nov 17, 2026 | [`1579673507`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1579673507) |
-| 🏷️ | `sha-e3d5e7a2` | Nov 17, 2026 | [`1579588519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1579588519) |
-| 🏷️ | `sha-e3d5e7a2-x86_64` | Nov 17, 2026 | [`1579581953`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1579581953) |
-| 🏷️ | `sha-17d7e1a5` | Nov 17, 2026 | [`1579375772`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1579375772) |
-| 🏷️ | `sha-17d7e1a5-x86_64` | Nov 17, 2026 | [`1579373257`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1579373257) |
-| 🏷️ | `sha-a72dfa33-x86_64` | Nov 16, 2026 | [`1570506108`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1570506108) |
-| 🏷️ | `sha-a72dfa33` | Nov 16, 2026 | [`1570502221`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1570502221) |
-| 🏷️ | `sha-a17f0cc1` | Nov 15, 2026 | [`1569943542`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1569943542) |
-| 🏷️ | `sha-a17f0cc1-x86_64` | Nov 15, 2026 | [`1569935182`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1569935182) |
-| 🏷️ | `sha-b0501415-x86_64` | Nov 15, 2026 | [`1569860344`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1569860344) |
-| 🏷️ | `sha-b0501415` | Nov 15, 2026 | [`1569843758`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1569843758) |
-| 🏷️ | `sha-5bffc2dd` | Nov 15, 2026 | [`1568416136`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568416136) |
-| 🏷️ | `sha-5bffc2dd-x86_64` | Nov 15, 2026 | [`1568408126`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568408126) |
-| 🏷️ | `sha-53543113` | Nov 15, 2026 | [`1568120863`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568120863) |
-| 🏷️ | `sha-53543113-x86_64` | Nov 15, 2026 | [`1568113216`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568113216) |
-| 🏷️ | `sha-b9abf3f7` | Nov 15, 2026 | [`1568087177`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568087177) |
-| 🏷️ | `sha-b9abf3f7-x86_64` | Nov 15, 2026 | [`1568078881`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568078881) |
-| 🏷️ | `sha-f5b811a2` | Nov 15, 2026 | [`1568049231`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568049231) |
-| 🏷️ | `sha-f5b811a2-x86_64` | Nov 15, 2026 | [`1568035102`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1568035102) |
-| 🏷️ | `sha-f1d9efe6` | Nov 15, 2026 | [`1567964434`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1567964434) |
-| 🏷️ | `sha-f1d9efe6-x86_64` | Nov 15, 2026 | [`1567961169`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1567961169) |
-| 🏷️ | `sha-7a1b477e` | Nov 15, 2026 | [`1567897282`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1567897282) |
-| 🏷️ | `sha-7a1b477e-x86_64` | Nov 15, 2026 | [`1567892404`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1567892404) |
-| 🏷️ | `sha-836017b7` | Nov 15, 2026 | [`1567612794`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1567612794) |
-| 🏷️ | `sha-836017b7-x86_64` | Nov 15, 2026 | [`1567603364`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1567603364) |
-| 🏷️ | `sha-6fe12268` | Nov 14, 2026 | [`1565273254`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1565273254) |
-| 🏷️ | `sha-6fe12268-x86_64` | Nov 14, 2026 | [`1565256955`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1565256955) |
-| 🏷️ | `sha-172fef9d` | Nov 14, 2026 | [`1565161102`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1565161102) |
-| 🏷️ | `sha-172fef9d-x86_64` | Nov 14, 2026 | [`1565153334`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1565153334) |
-| 🏷️ | `sha-93f95cc7` | Nov 14, 2026 | [`1564727876`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564727876) |
-| 🏷️ | `sha-93f95cc7-x86_64` | Nov 14, 2026 | [`1564722519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564722519) |
-| 🏷️ | `sha-4c00d43f` | Nov 14, 2026 | [`1564599183`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564599183) |
-| 🏷️ | `sha-4c00d43f-x86_64` | Nov 14, 2026 | [`1564585571`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564585571) |
-| 🏷️ | `sha-5845c013` | Nov 14, 2026 | [`1564549967`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564549967) |
-| 🏷️ | `sha-5845c013-x86_64` | Nov 14, 2026 | [`1564544102`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564544102) |
-| 🏷️ | `sha-5060276d` | Nov 14, 2026 | [`1564497063`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564497063) |
-| 🏷️ | `sha-5060276d-x86_64` | Nov 14, 2026 | [`1564490882`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1564490882) |
-| 🏷️ | `sha-2aef5617-x86_64` | Nov 14, 2026 | [`1562885896`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1562885896) |
-| 🏷️ | `sha-2aef5617` | Nov 14, 2026 | [`1562883334`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1562883334) |
-| 🏷️ | `sha-fbef14e1-x86_64` | Nov 14, 2026 | [`1561232265`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1561232265) |
-| 🏷️ | `sha-fbef14e1` | Nov 14, 2026 | [`1561217252`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1561217252) |
-| 🏷️ | `sha-f361497d-x86_64` | Nov 13, 2026 | [`1559855860`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1559855860) |
-| 🏷️ | `sha-f361497d` | Nov 13, 2026 | [`1559848381`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1559848381) |
-| 🏷️ | `sha-3b478a19-x86_64` | Nov 13, 2026 | [`1559450774`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1559450774) |
-| 🏷️ | `sha-3b478a19` | Nov 13, 2026 | [`1559442201`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1559442201) |
-| 🏷️ | `sha-422b380a-x86_64` | Nov 13, 2026 | [`1559292851`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1559292851) |
-| 🏷️ | `sha-422b380a` | Nov 13, 2026 | [`1559214399`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1559214399) |
-| 🏷️ | `sha-5b490529` | Nov 13, 2026 | [`1558904248`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1558904248) |
-| 🏷️ | `sha-5b490529-x86_64` | Nov 13, 2026 | [`1558894771`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1558894771) |
-| 🏷️ | `sha-d43f4640` | Nov 13, 2026 | [`1558707025`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1558707025) |
-| 🏷️ | `sha-d43f4640-x86_64` | Nov 13, 2026 | [`1558674900`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1558674900) |
-| 🏷️ | `sha-e5f53485` | Nov 13, 2026 | [`1558518482`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1558518482) |
-| 🏷️ | `sha-e5f53485-x86_64` | Nov 13, 2026 | [`1558499131`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1558499131) |
-| 🏷️ | `sha-83d1683e` | Nov 13, 2026 | [`1557846772`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1557846772) |
-| 🏷️ | `sha-83d1683e-x86_64` | Nov 13, 2026 | [`1557810726`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1557810726) |
-| 🏷️ | `sha-e0526c99` | Nov 13, 2026 | [`1557664217`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1557664217) |
-| 🏷️ | `sha-e0526c99-x86_64` | Nov 13, 2026 | [`1557641325`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1557641325) |
-| 🏷️ | `sha-5910634d` | Nov 13, 2026 | [`1557523342`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1557523342) |
-| 🏷️ | `sha-5910634d-x86_64` | Nov 13, 2026 | [`1557501406`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1557501406) |
-| 🏷️ | `sha-0d5da1c8-x86_64` | Nov 13, 2026 | [`1556787990`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556787990) |
-| 🏷️ | `sha-0d5da1c8` | Nov 13, 2026 | [`1556782552`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556782552) |
-| 🏷️ | `sha-3f3e5fe8-x86_64` | Nov 13, 2026 | [`1556524002`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556524002) |
-| 🏷️ | `sha-3f3e5fe8` | Nov 13, 2026 | [`1556523084`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556523084) |
-| 🏷️ | `sha-e036e337` | Nov 13, 2026 | [`1556339522`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556339522) |
-| 🏷️ | `sha-e036e337-x86_64` | Nov 13, 2026 | [`1556324159`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556324159) |
-| 🏷️ | `sha-668075b1` | Nov 13, 2026 | [`1556180861`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556180861) |
-| 🏷️ | `sha-668075b1-x86_64` | Nov 13, 2026 | [`1556175002`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556175002) |
-| 🏷️ | `sha-a730c14d` | Nov 13, 2026 | [`1556085086`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556085086) |
-| 🏷️ | `sha-a730c14d-x86_64` | Nov 13, 2026 | [`1556076526`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1556076526) |
-| 🏷️ | `sha-022e2253` | Nov 13, 2026 | [`1555887948`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555887948) |
-| 🏷️ | `sha-022e2253-x86_64` | Nov 13, 2026 | [`1555876395`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555876395) |
-| 🏷️ | `sha-b1de325b-x86_64` | Nov 13, 2026 | [`1555575749`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555575749) |
-| 🏷️ | `sha-b1de325b` | Nov 13, 2026 | [`1555559950`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555559950) |
-| 🏷️ | `sha-ef860197` | Nov 13, 2026 | [`1555471072`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555471072) |
-| 🏷️ | `sha-ef860197-x86_64` | Nov 13, 2026 | [`1555468395`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555468395) |
-| 🏷️ | `sha-d12e6c9b` | Nov 13, 2026 | [`1555305171`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555305171) |
-| 🏷️ | `sha-d12e6c9b-x86_64` | Nov 13, 2026 | [`1555289131`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555289131) |
-| 🏷️ | `sha-81270487-x86_64` | Nov 13, 2026 | [`1555124168`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555124168) |
-| 🏷️ | `sha-81270487` | Nov 13, 2026 | [`1555102249`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1555102249) |
-| 🏷️ | `sha-8c8cc30b-x86_64` | Nov 13, 2026 | [`1554974344`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554974344) |
-| 🏷️ | `sha-8c8cc30b` | Nov 13, 2026 | [`1554959791`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554959791) |
-| 🏷️ | `sha-8cd70ff7` | Nov 13, 2026 | [`1554723446`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554723446) |
-| 🏷️ | `sha-8cd70ff7-x86_64` | Nov 13, 2026 | [`1554718437`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554718437) |
-| 🏷️ | `sha-edd63de8` | Nov 13, 2026 | [`1554681036`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554681036) |
-| 🏷️ | `sha-edd63de8-x86_64` | Nov 13, 2026 | [`1554679803`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554679803) |
-| 🏷️ | `sha-ba69aab9` | Nov 13, 2026 | [`1554576310`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554576310) |
-| 🏷️ | `sha-36b30438` | Nov 13, 2026 | [`1554495400`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554495400) |
-| 🏷️ | `sha-beaa4e9c-x86_64` | Nov 13, 2026 | [`1554446249`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554446249) |
-| 🏷️ | `sha-5741ea75` | Nov 13, 2026 | [`1554128902`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554128902) |
-| 🏷️ | `sha-5741ea75-x86_64` | Nov 13, 2026 | [`1554117186`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1554117186) |
-| 🏷️ | `sha-591b6655` | Nov 13, 2026 | [`1553995132`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553995132) |
-| 🏷️ | `sha-591b6655-x86_64` | Nov 12, 2026 | [`1553975219`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553975219) |
-| 🏷️ | `sha-d0953c8b` | Nov 12, 2026 | [`1553820996`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553820996) |
-| 🏷️ | `sha-d0953c8b-x86_64` | Nov 12, 2026 | [`1553813315`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553813315) |
-| 🏷️ | `sha-38061a90` | Nov 12, 2026 | [`1553433522`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553433522) |
-| 🏷️ | `sha-38061a90-x86_64` | Nov 12, 2026 | [`1553428516`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553428516) |
-| 🏷️ | `sha-6813084f-x86_64` | Nov 12, 2026 | [`1553330604`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553330604) |
-| 🏷️ | `sha-6813084f` | Nov 12, 2026 | [`1553326701`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1553326701) |
-| 🏷️ | `sha-d9baac52` | Nov 12, 2026 | [`1552905520`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552905520) |
-| 🏷️ | `sha-d9baac52-x86_64` | Nov 12, 2026 | [`1552878452`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552878452) |
-| 🏷️ | `sha-498ce5de` | Nov 12, 2026 | [`1552684189`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552684189) |
-| 🏷️ | `sha-498ce5de-x86_64` | Nov 12, 2026 | [`1552678697`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552678697) |
-| 🏷️ | `sha-15200490` | Nov 12, 2026 | [`1552520547`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552520547) |
-| 🏷️ | `sha-15200490-x86_64` | Nov 12, 2026 | [`1552498383`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552498383) |
-| 🏷️ | `sha-cc224a09` | Nov 12, 2026 | [`1552173876`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552173876) |
-| 🏷️ | `sha-cc224a09-x86_64` | Nov 12, 2026 | [`1552157366`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1552157366) |
-| 🏷️ | `sha-4463b21e-x86_64` | Nov 12, 2026 | [`1551842674`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1551842674) |
-| 🏷️ | `sha-4463b21e` | Nov 12, 2026 | [`1551836490`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1551836490) |
-| 🏷️ | `sha-335f2d5c` | Nov 12, 2026 | [`1551666005`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1551666005) |
-| 🏷️ | `sha-335f2d5c-x86_64` | Nov 12, 2026 | [`1551641060`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1551641060) |
-| 🏷️ | `sha-3c059621` | Nov 12, 2026 | [`1551226210`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1551226210) |
-| 🏷️ | `sha-3c059621-x86_64` | Nov 12, 2026 | [`1551225262`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1551225262) |
-| 🏷️ | `sha-e4aa1d90` | Nov 12, 2026 | [`1550923489`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550923489) |
-| 🏷️ | `sha-e4aa1d90-x86_64` | Nov 12, 2026 | [`1550916066`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550916066) |
-| 🏷️ | `sha-8ea29557` | Nov 12, 2026 | [`1550751325`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550751325) |
-| 🏷️ | `sha-8ea29557-x86_64` | Nov 12, 2026 | [`1550721553`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550721553) |
-| 🏷️ | `sha-1d46d129-x86_64` | Nov 12, 2026 | [`1550515132`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550515132) |
-| 🏷️ | `sha-1d46d129` | Nov 12, 2026 | [`1550503175`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550503175) |
-| 🏷️ | `sha-1e455d3a` | Nov 12, 2026 | [`1550354699`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550354699) |
-| 🏷️ | `sha-1e455d3a-x86_64` | Nov 12, 2026 | [`1550344142`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550344142) |
-| 🏷️ | `sha-493380f9-x86_64` | Nov 12, 2026 | [`1550014087`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550014087) |
-| 🏷️ | `sha-493380f9` | Nov 12, 2026 | [`1550004069`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1550004069) |
-| 🏷️ | `sha-10db0026-x86_64` | Nov 12, 2026 | [`1549589096`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1549589096) |
-| 🏷️ | `sha-10db0026` | Nov 12, 2026 | [`1549562917`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1549562917) |
-| 🏷️ | `sha-4147b194-x86_64` | Nov 12, 2026 | [`1549457579`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1549457579) |
-| 🏷️ | `sha-4147b194` | Nov 12, 2026 | [`1549445406`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1549445406) |
-| 🏷️ | `sha-ec19281e-x86_64` | Nov 12, 2026 | [`1549086748`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1549086748) |
-| 🏷️ | `sha-ec19281e` | Nov 12, 2026 | [`1549063652`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1549063652) |
-| 🏷️ | `sha-392b3440-x86_64` | Nov 12, 2026 | [`1548922245`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1548922245) |
-| 🏷️ | `sha-392b3440` | Nov 12, 2026 | [`1548894577`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1548894577) |
-| 🏷️ | `sha-c3b0a19a` | Nov 12, 2026 | [`1547235734`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1547235734) |
-| 🏷️ | `sha-c3b0a19a-x86_64` | Nov 12, 2026 | [`1547230735`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1547230735) |
-| 🏷️ | `sha-9c423213-x86_64` | Nov 12, 2026 | [`1546756910`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1546756910) |
-| 🏷️ | `sha-9c423213` | Nov 12, 2026 | [`1546754026`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1546754026) |
-| 🏷️ | `sha-4a496b80` | Nov 11, 2026 | [`1545959257`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1545959257) |
-| 🏷️ | `sha-4a496b80-x86_64` | Nov 11, 2026 | [`1545937070`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1545937070) |
-| 🏷️ | `sha-24e8e5a9-x86_64` | Nov 11, 2026 | [`1545834099`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1545834099) |
-| 🏷️ | `sha-24e8e5a9` | Nov 11, 2026 | [`1545817667`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1545817667) |
-| 🏷️ | `sha-052164f7` | Nov 11, 2026 | [`1545476915`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1545476915) |
-| 🏷️ | `sha-052164f7-x86_64` | Nov 11, 2026 | [`1545454259`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1545454259) |
-| 🏷️ | `sha-a4cf32ec` | Nov 11, 2026 | [`1544280242`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1544280242) |
-| 🏷️ | `sha-a4cf32ec-x86_64` | Nov 11, 2026 | [`1544256350`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1544256350) |
-| 🏷️ | `sha-8f0649f2-x86_64` | Nov 11, 2026 | [`1543398242`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1543398242) |
-| 🏷️ | `sha-8f0649f2` | Nov 11, 2026 | [`1543387888`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1543387888) |
-| 🏷️ | `sha-7510dd91` | Nov 10, 2026 | [`1539035856`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1539035856) |
-| 🏷️ | `sha-7510dd91-x86_64` | Nov 10, 2026 | [`1539032632`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1539032632) |
-| 🏷️ | `sha-8dab50e7-x86_64` | Nov 10, 2026 | [`1538886612`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538886612) |
-| 🏷️ | `sha-8dab50e7` | Nov 10, 2026 | [`1538876914`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538876914) |
-| 🏷️ | `sha-a758fc96-x86_64` | Nov 10, 2026 | [`1538779563`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538779563) |
-| 🏷️ | `sha-a758fc96` | Nov 10, 2026 | [`1538763808`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538763808) |
-| 🏷️ | `sha-c5a4885b` | Nov 10, 2026 | [`1538633244`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538633244) |
-| 🏷️ | `sha-c5a4885b-x86_64` | Nov 10, 2026 | [`1538597791`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538597791) |
-| 🏷️ | `sha-be6fba10` | Nov 10, 2026 | [`1538453072`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538453072) |
-| 🏷️ | `sha-be6fba10-x86_64` | Nov 10, 2026 | [`1538423941`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538423941) |
-| 🏷️ | `sha-296ec675` | Nov 10, 2026 | [`1538124190`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538124190) |
-| 🏷️ | `sha-296ec675-x86_64` | Nov 10, 2026 | [`1538107287`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1538107287) |
-| 🏷️ | `sha-6f2de37a` | Nov 8, 2026 | [`1524641894`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524641894) |
-| 🏷️ | `sha-6f2de37a-x86_64` | Nov 8, 2026 | [`1524640059`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524640059) |
-| 🏷️ | `sha-cdacab84` | Nov 8, 2026 | [`1524569542`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524569542) |
-| 🏷️ | `sha-cdacab84-x86_64` | Nov 8, 2026 | [`1524559797`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524559797) |
-| 🏷️ | `sha-e1bab1ca-x86_64` | Nov 8, 2026 | [`1524480919`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524480919) |
-| 🏷️ | `sha-e1bab1ca` | Nov 8, 2026 | [`1524472347`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524472347) |
-| 🏷️ | `sha-3a16fb96` | Nov 8, 2026 | [`1524369294`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524369294) |
-| 🏷️ | `sha-3a16fb96-x86_64` | Nov 8, 2026 | [`1524357023`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524357023) |
-| 🏷️ | `sha-bcd73287` | Nov 8, 2026 | [`1524290800`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524290800) |
-| 🏷️ | `sha-bcd73287-x86_64` | Nov 8, 2026 | [`1524282392`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524282392) |
-| 🏷️ | `sha-fbea331e` | Nov 8, 2026 | [`1524249573`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524249573) |
-| 🏷️ | `sha-fbea331e-x86_64` | Nov 8, 2026 | [`1524239374`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524239374) |
-| 🏷️ | `sha-1af5c486` | Nov 8, 2026 | [`1524204872`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524204872) |
-| 🏷️ | `sha-1af5c486-x86_64` | Nov 8, 2026 | [`1524202387`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524202387) |
-| 🏷️ | `sha-8e865986-x86_64` | Nov 8, 2026 | [`1524038161`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524038161) |
-| 🏷️ | `sha-8e865986` | Nov 8, 2026 | [`1524033439`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1524033439) |
-| 🏷️ | `sha-78162045` | Nov 8, 2026 | [`1523628308`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1523628308) |
-| 🏷️ | `sha-78162045-x86_64` | Nov 8, 2026 | [`1523612266`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1523612266) |
-| 🏷️ | `sha-9721c139-x86_64` | Nov 8, 2026 | [`1523564976`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1523564976) |
-| 🏷️ | `sha-9721c139` | Nov 8, 2026 | [`1523564026`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1523564026) |
-| 🏷️ | `sha-d7c211e4-x86_64` | Nov 8, 2026 | [`1523528209`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1523528209) |
-| 🏷️ | `sha-d7c211e4` | Nov 8, 2026 | [`1523527565`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1523527565) |
-| 🏷️ | `sha-d498b42d` | Nov 7, 2026 | [`1521833459`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521833459) |
-| 🏷️ | `sha-d498b42d-x86_64` | Nov 7, 2026 | [`1521829377`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521829377) |
-| 🏷️ | `sha-850175e1-x86_64` | Nov 7, 2026 | [`1521812876`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521812876) |
-| 🏷️ | `sha-acbe3693-x86_64` | Nov 7, 2026 | [`1521765894`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521765894) |
-| 🏷️ | `sha-c9c721ae` | Nov 7, 2026 | [`1521256525`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521256525) |
-| 🏷️ | `sha-c9c721ae-x86_64` | Nov 7, 2026 | [`1521245203`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521245203) |
-| 🏷️ | `sha-3526500a` | Nov 7, 2026 | [`1521210057`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521210057) |
-| 🏷️ | `sha-3526500a-x86_64` | Nov 7, 2026 | [`1521203017`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1521203017) |
-| 🏷️ | `sha-36e76d06` | Nov 7, 2026 | [`1520919112`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520919112) |
-| 🏷️ | `sha-2adf7dd9-x86_64` | Nov 7, 2026 | [`1520862258`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520862258) |
-| 🏷️ | `sha-3c0ace78-x86_64` | Nov 7, 2026 | [`1520837789`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520837789) |
-| 🏷️ | `sha-d68e7727` | Nov 7, 2026 | [`1520801958`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520801958) |
-| 🏷️ | `sha-d68e7727-x86_64` | Nov 7, 2026 | [`1520789926`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520789926) |
-| 🏷️ | `sha-7152d06b` | Nov 7, 2026 | [`1520704780`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520704780) |
-| 🏷️ | `sha-7152d06b-x86_64` | Nov 7, 2026 | [`1520686584`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520686584) |
-| 🏷️ | `sha-34befb30-x86_64` | Nov 7, 2026 | [`1520634187`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520634187) |
-| 🏷️ | `sha-359b9c62-x86_64` | Nov 7, 2026 | [`1520369680`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520369680) |
-| 🏷️ | `sha-359b9c62` | Nov 7, 2026 | [`1520366543`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520366543) |
-| 🏷️ | `sha-ceb38483` | Nov 7, 2026 | [`1520153888`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520153888) |
-| 🏷️ | `sha-ceb38483-x86_64` | Nov 7, 2026 | [`1520148081`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520148081) |
-| 🏷️ | `sha-cccf7ed4-x86_64` | Nov 7, 2026 | [`1520053820`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520053820) |
-| 🏷️ | `sha-cccf7ed4` | Nov 7, 2026 | [`1520051913`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1520051913) |
-| 🏷️ | `sha-3d0d18ad-x86_64` | Nov 7, 2026 | [`1519842072`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519842072) |
-| 🏷️ | `sha-3d0d18ad` | Nov 7, 2026 | [`1519837448`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519837448) |
-| 🏷️ | `sha-7838bbc3-x86_64` | Nov 7, 2026 | [`1519782255`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519782255) |
-| 🏷️ | `sha-88d18790-x86_64` | Nov 7, 2026 | [`1519673974`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519673974) |
-| 🏷️ | `sha-69b2a50e-x86_64` | Nov 7, 2026 | [`1519600099`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519600099) |
-| 🏷️ | `sha-69b2a50e` | Nov 7, 2026 | [`1519599133`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519599133) |
-| 🏷️ | `sha-8f00c17f` | Nov 7, 2026 | [`1519564277`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519564277) |
-| 🏷️ | `sha-8f00c17f-x86_64` | Nov 7, 2026 | [`1519561633`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1519561633) |
-| 🏷️ | `sha-e8d94c56` | Nov 7, 2026 | [`1518288381`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1518288381) |
-| 🏷️ | `sha-e8d94c56-x86_64` | Nov 7, 2026 | [`1518286546`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1518286546) |
-| 🏷️ | `sha-cb3f3a8a` | Nov 6, 2026 | [`1518138117`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1518138117) |
-| 🏷️ | `sha-cb3f3a8a-x86_64` | Nov 6, 2026 | [`1518118525`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1518118525) |
-| 🏷️ | `sha-e38d0cbc` | Nov 6, 2026 | [`1518048190`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1518048190) |
-| 🏷️ | `sha-e38d0cbc-x86_64` | Nov 6, 2026 | [`1518043151`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1518043151) |
-| 🏷️ | `sha-4fad3f28` | Nov 6, 2026 | [`1517812730`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1517812730) |
-| 🏷️ | `sha-4fad3f28-x86_64` | Nov 6, 2026 | [`1517808638`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1517808638) |
-| 🏷️ | `sha-dadf1c56` | Nov 6, 2026 | [`1517706253`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1517706253) |
-| 🏷️ | `sha-dadf1c56-x86_64` | Nov 6, 2026 | [`1517692863`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1517692863) |
-| 🏷️ | `sha-02cb1b3d` | Nov 6, 2026 | [`1517046207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1517046207) |
-| 🏷️ | `sha-02cb1b3d-x86_64` | Nov 6, 2026 | [`1517035518`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1517035518) |
-| 🏷️ | `sha-466e971e` | Nov 6, 2026 | [`1516971969`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516971969) |
-| 🏷️ | `sha-466e971e-x86_64` | Nov 6, 2026 | [`1516965371`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516965371) |
-| 🏷️ | `sha-7aece809` | Nov 6, 2026 | [`1516769801`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516769801) |
-| 🏷️ | `sha-7aece809-x86_64` | Nov 6, 2026 | [`1516741891`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516741891) |
-| 🏷️ | `sha-2bfbb3ad` | Nov 6, 2026 | [`1516601766`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516601766) |
-| 🏷️ | `sha-2bfbb3ad-x86_64` | Nov 6, 2026 | [`1516578157`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516578157) |
-| 🏷️ | `sha-7ceac1f5` | Nov 6, 2026 | [`1516348099`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516348099) |
-| 🏷️ | `sha-7ceac1f5-x86_64` | Nov 6, 2026 | [`1516326626`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1516326626) |
-| 🏷️ | `sha-c1134d00` | Nov 6, 2026 | [`1515857832`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1515857832) |
-| 🏷️ | `sha-c1134d00-x86_64` | Nov 6, 2026 | [`1515834320`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1515834320) |
-| 🏷️ | `sha-0cba70a0` | Nov 6, 2026 | [`1515286518`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1515286518) |
-| 🏷️ | `sha-0cba70a0-x86_64` | Nov 6, 2026 | [`1515281909`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1515281909) |
-| 🏷️ | `sha-73521a7a-x86_64` | Nov 6, 2026 | [`1514824722`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1514824722) |
-| 🏷️ | `sha-73521a7a` | Nov 6, 2026 | [`1514822494`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1514822494) |
-| 🏷️ | `sha-51ff825b-x86_64` | Nov 6, 2026 | [`1514643567`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1514643567) |
-| 🏷️ | `sha-51ff825b` | Nov 6, 2026 | [`1514638391`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1514638391) |
-| 🏷️ | `sha-a02d148b-x86_64` | Nov 6, 2026 | [`1512782784`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512782784) |
-| 🏷️ | `sha-a02d148b` | Nov 6, 2026 | [`1512776058`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512776058) |
-| 🏷️ | `sha-b7f11058` | Nov 6, 2026 | [`1512703501`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512703501) |
-| 🏷️ | `sha-b7f11058-x86_64` | Nov 6, 2026 | [`1512689864`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512689864) |
-| 🏷️ | `sha-03427e69-x86_64` | Nov 6, 2026 | [`1512618693`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512618693) |
-| 🏷️ | `sha-03427e69` | Nov 6, 2026 | [`1512606772`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512606772) |
-| 🏷️ | `sha-267989b7` | Nov 6, 2026 | [`1512475837`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512475837) |
-| 🏷️ | `sha-267989b7-x86_64` | Nov 6, 2026 | [`1512467952`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512467952) |
-| 🏷️ | `sha-7b84787b` | Nov 6, 2026 | [`1512369522`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512369522) |
-| 🏷️ | `sha-7b84787b-x86_64` | Nov 6, 2026 | [`1512365030`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512365030) |
-| 🏷️ | `sha-87984f26` | Nov 6, 2026 | [`1512218995`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512218995) |
-| 🏷️ | `sha-87984f26-x86_64` | Nov 6, 2026 | [`1512215473`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512215473) |
-| 🏷️ | `sha-a77fcd45-x86_64` | Nov 6, 2026 | [`1512143662`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512143662) |
-| 🏷️ | `sha-a77fcd45` | Nov 6, 2026 | [`1512132733`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512132733) |
-| 🏷️ | `sha-3cbd9855` | Nov 6, 2026 | [`1512072587`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512072587) |
-| 🏷️ | `sha-1497940a-x86_64` | Nov 6, 2026 | [`1512034476`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1512034476) |
-| 🏷️ | `sha-65aedf9e` | Nov 5, 2026 | [`1511800767`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511800767) |
-| 🏷️ | `sha-65aedf9e-x86_64` | Nov 5, 2026 | [`1511796022`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511796022) |
-| 🏷️ | `sha-64c2d42c` | Nov 5, 2026 | [`1511665065`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511665065) |
-| 🏷️ | `sha-2cfbb23d-x86_64` | Nov 5, 2026 | [`1511576973`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511576973) |
-| 🏷️ | `sha-217ecef3-x86_64` | Nov 5, 2026 | [`1511545004`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511545004) |
-| 🏷️ | `sha-82eb0901` | Nov 5, 2026 | [`1511305613`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511305613) |
-| 🏷️ | `sha-82eb0901-x86_64` | Nov 5, 2026 | [`1511218687`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511218687) |
-| 🏷️ | `sha-2434f08e` | Nov 5, 2026 | [`1511035094`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511035094) |
-| 🏷️ | `sha-2434f08e-x86_64` | Nov 5, 2026 | [`1511029139`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1511029139) |
-| 🏷️ | `sha-c87f3000` | Nov 5, 2026 | [`1510967589`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510967589) |
-| 🏷️ | `sha-c87f3000-x86_64` | Nov 5, 2026 | [`1510962674`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510962674) |
-| 🏷️ | `sha-f141b4d0` | Nov 5, 2026 | [`1510799884`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510799884) |
-| 🏷️ | `sha-f141b4d0-x86_64` | Nov 5, 2026 | [`1510775897`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510775897) |
-| 🏷️ | `sha-9b68b909` | Nov 5, 2026 | [`1510478264`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510478264) |
-| 🏷️ | `sha-9b68b909-x86_64` | Nov 5, 2026 | [`1510459652`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510459652) |
-| 🏷️ | `sha-e76a0dd6` | Nov 5, 2026 | [`1510353940`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510353940) |
-| 🏷️ | `sha-e76a0dd6-x86_64` | Nov 5, 2026 | [`1510331050`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510331050) |
-| 🏷️ | `sha-a9cc77b8-x86_64` | Nov 5, 2026 | [`1510051360`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510051360) |
-| 🏷️ | `sha-a9cc77b8` | Nov 5, 2026 | [`1510035829`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1510035829) |
-| 🏷️ | `sha-5a9dfcd3` | Nov 5, 2026 | [`1509874105`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1509874105) |
-| 🏷️ | `sha-5a9dfcd3-x86_64` | Nov 5, 2026 | [`1509847170`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1509847170) |
-| 🏷️ | `sha-1aee4dd3` | Nov 5, 2026 | [`1509696622`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1509696622) |
-| 🏷️ | `sha-1aee4dd3-x86_64` | Nov 5, 2026 | [`1509644459`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1509644459) |
-| 🏷️ | `sha-169e6320` | Nov 5, 2026 | [`1509200566`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1509200566) |
-| 🏷️ | `sha-169e6320-x86_64` | Nov 5, 2026 | [`1509185384`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1509185384) |
-| 🏷️ | `sha-bd48ece3-x86_64` | Nov 5, 2026 | [`1508826058`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508826058) |
-| 🏷️ | `sha-bd48ece3` | Nov 5, 2026 | [`1508804960`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508804960) |
-| 🏷️ | `sha-304b3fce` | Nov 5, 2026 | [`1508709377`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508709377) |
-| 🏷️ | `sha-93b26d82-x86_64` | Nov 5, 2026 | [`1508621040`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508621040) |
-| 🏷️ | `sha-0d58dffd` | Nov 5, 2026 | [`1508414091`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508414091) |
-| 🏷️ | `sha-0d58dffd-x86_64` | Nov 5, 2026 | [`1508391683`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508391683) |
-| 🏷️ | `sha-3762b4de` | Nov 5, 2026 | [`1508173583`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508173583) |
-| 🏷️ | `sha-3762b4de-x86_64` | Nov 5, 2026 | [`1508160843`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508160843) |
-| 🏷️ | `sha-c623aaa8` | Nov 5, 2026 | [`1508040081`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508040081) |
-| 🏷️ | `sha-c623aaa8-x86_64` | Nov 5, 2026 | [`1508037360`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1508037360) |
-| 🏷️ | `sha-6a3f0c27-x86_64` | Nov 5, 2026 | [`1507236658`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1507236658) |
-| 🏷️ | `sha-6a3f0c27` | Nov 5, 2026 | [`1507235658`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1507235658) |
-| 🏷️ | `sha-6c5dd672` | Nov 5, 2026 | [`1507037387`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1507037387) |
-| 🏷️ | `sha-6c5dd672-x86_64` | Nov 5, 2026 | [`1507029277`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1507029277) |
-| 🏷️ | `sha-04c5e55f-x86_64` | Nov 4, 2026 | [`1504693559`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1504693559) |
-| 🏷️ | `sha-04c5e55f` | Nov 4, 2026 | [`1504691109`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1504691109) |
-| 🏷️ | `sha-9be869ff` | Nov 4, 2026 | [`1504315311`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1504315311) |
-| 🏷️ | `sha-9be869ff-x86_64` | Nov 4, 2026 | [`1504309574`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1504309574) |
-| 🏷️ | `sha-8ba3b1cd` | Nov 4, 2026 | [`1504233057`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1504233057) |
-| 🏷️ | `sha-8ba3b1cd-x86_64` | Nov 4, 2026 | [`1504206222`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1504206222) |
-| 🏷️ | `sha-7c286af3` | Nov 4, 2026 | [`1503768365`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1503768365) |
-| 🏷️ | `sha-75fe396c-x86_64` | Nov 4, 2026 | [`1503621220`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1503621220) |
-| 🏷️ | `sha-b76cf3a1` | Nov 4, 2026 | [`1502570857`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1502570857) |
-| 🏷️ | `sha-b76cf3a1-x86_64` | Nov 4, 2026 | [`1502557954`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1502557954) |
-| 🏷️ | `sha-86f7dc24-x86_64` | Nov 4, 2026 | [`1502338885`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1502338885) |
-| 🏷️ | `sha-86f7dc24` | Nov 4, 2026 | [`1502323792`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1502323792) |
-| 🏷️ | `sha-a4a200fa-x86_64` | Nov 4, 2026 | [`1502091461`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1502091461) |
-| 🏷️ | `sha-a4a200fa` | Nov 4, 2026 | [`1502067519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1502067519) |
-| 🏷️ | `sha-b2af1660-x86_64` | Nov 4, 2026 | [`1501931001`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1501931001) |
-| 🏷️ | `sha-b2af1660` | Nov 4, 2026 | [`1501917207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1501917207) |
-| 🏷️ | `sha-8c0a3784` | Nov 4, 2026 | [`1500674168`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1500674168) |
-| 🏷️ | `sha-8c0a3784-x86_64` | Nov 4, 2026 | [`1500667745`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1500667745) |
-| 🏷️ | `sha-d6bb4d4e` | Nov 4, 2026 | [`1500526313`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1500526313) |
-| 🏷️ | `sha-d6bb4d4e-x86_64` | Nov 4, 2026 | [`1500517919`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1500517919) |
-| 🏷️ | `sha-f9c17d39-x86_64` | Nov 4, 2026 | [`1498565456`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498565456) |
-| 🏷️ | `sha-f9c17d39` | Nov 4, 2026 | [`1498563072`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498563072) |
-| 🏷️ | `sha-104f78e9-x86_64` | Nov 4, 2026 | [`1498374750`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498374750) |
-| 🏷️ | `sha-104f78e9` | Nov 4, 2026 | [`1498369347`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498369347) |
-| 🏷️ | `sha-96dea687` | Nov 4, 2026 | [`1498249439`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498249439) |
-| 🏷️ | `sha-96dea687-x86_64` | Nov 4, 2026 | [`1498231759`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498231759) |
-| 🏷️ | `sha-608472c6-x86_64` | Nov 4, 2026 | [`1498120001`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498120001) |
-| 🏷️ | `sha-608472c6` | Nov 3, 2026 | [`1498101074`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498101074) |
-| 🏷️ | `sha-d1b03ad4` | Nov 3, 2026 | [`1498024808`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498024808) |
-| 🏷️ | `sha-d1b03ad4-x86_64` | Nov 3, 2026 | [`1498023812`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1498023812) |
-| 🏷️ | `sha-8eb6dd0d` | Nov 3, 2026 | [`1497903728`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497903728) |
-| 🏷️ | `sha-8eb6dd0d-x86_64` | Nov 3, 2026 | [`1497902605`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497902605) |
-| 🏷️ | `sha-1b1de161-x86_64` | Nov 3, 2026 | [`1497515183`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497515183) |
-| 🏷️ | `sha-1b1de161` | Nov 3, 2026 | [`1497499766`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497499766) |
-| 🏷️ | `sha-86a11439-x86_64` | Nov 3, 2026 | [`1497317509`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497317509) |
-| 🏷️ | `sha-86a11439` | Nov 3, 2026 | [`1497299490`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497299490) |
-| 🏷️ | `sha-7d5dc7eb-x86_64` | Nov 3, 2026 | [`1497164951`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497164951) |
-| 🏷️ | `sha-7d5dc7eb` | Nov 3, 2026 | [`1497092996`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1497092996) |
-| 🏷️ | `sha-2087db7b` | Nov 3, 2026 | [`1496839305`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1496839305) |
-| 🏷️ | `sha-2087db7b-x86_64` | Nov 3, 2026 | [`1496755777`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1496755777) |
-| 🏷️ | `sha-61326f78` | Nov 1, 2026 | [`1484220257`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1484220257) |
-| 🏷️ | `sha-61326f78-x86_64` | Nov 1, 2026 | [`1484208262`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1484208262) |
-| 🏷️ | `sha-b68fad4c` | Nov 1, 2026 | [`1484113944`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1484113944) |
-| 🏷️ | `sha-b68fad4c-x86_64` | Nov 1, 2026 | [`1484107852`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1484107852) |
-| 🏷️ | `sha-b1ef67db-x86_64` | Nov 1, 2026 | [`1482978021`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1482978021) |
-| 🏷️ | `sha-b1ef67db` | Nov 1, 2026 | [`1482975657`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1482975657) |
-| 🏷️ | `sha-fb7a639f-x86_64` | Nov 1, 2026 | [`1482910157`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1482910157) |
-| 🏷️ | `sha-fb7a639f` | Nov 1, 2026 | [`1482902945`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1482902945) |
-| 🏷️ | `sha-6cbb217b` | Nov 1, 2026 | [`1482824145`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1482824145) |
-| 🏷️ | `sha-6cbb217b-x86_64` | Nov 1, 2026 | [`1482807567`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1482807567) |
-| 🏷️ | `sha-257e2794` | Oct 31, 2026 | [`1480422455`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1480422455) |
-| 🏷️ | `sha-257e2794-x86_64` | Oct 31, 2026 | [`1480416940`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1480416940) |
-| 🏷️ | `sha-e427e3f6` | Oct 31, 2026 | [`1480322893`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1480322893) |
-| 🏷️ | `sha-e427e3f6-x86_64` | Oct 31, 2026 | [`1480316247`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1480316247) |
-| 🏷️ | `sha-a877f379` | Oct 31, 2026 | [`1480042470`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1480042470) |
-| 🏷️ | `sha-a877f379-x86_64` | Oct 31, 2026 | [`1480037982`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1480037982) |
-| 🏷️ | `sha-85945274-x86_64` | Oct 31, 2026 | [`1479925950`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479925950) |
-| 🏷️ | `sha-85945274` | Oct 31, 2026 | [`1479921157`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479921157) |
-| 🏷️ | `sha-6aa12439-x86_64` | Oct 31, 2026 | [`1479835842`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479835842) |
-| 🏷️ | `sha-6aa12439` | Oct 31, 2026 | [`1479796790`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479796790) |
-| 🏷️ | `sha-56fa8f7d-x86_64` | Oct 31, 2026 | [`1479684446`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479684446) |
-| 🏷️ | `sha-56fa8f7d` | Oct 31, 2026 | [`1479671772`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479671772) |
-| 🏷️ | `sha-6fd4fa46-x86_64` | Oct 31, 2026 | [`1479572680`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479572680) |
-| 🏷️ | `sha-6fd4fa46` | Oct 31, 2026 | [`1479564895`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479564895) |
-| 🏷️ | `sha-1f9e823a` | Oct 31, 2026 | [`1479397005`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479397005) |
-| 🏷️ | `sha-1f9e823a-x86_64` | Oct 31, 2026 | [`1479386977`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479386977) |
-| 🏷️ | `sha-1bea1fe9-x86_64` | Oct 31, 2026 | [`1479351786`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479351786) |
-| 🏷️ | `sha-1bea1fe9` | Oct 31, 2026 | [`1479342215`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479342215) |
-| 🏷️ | `sha-65063746` | Oct 31, 2026 | [`1479302368`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479302368) |
-| 🏷️ | `sha-65063746-x86_64` | Oct 31, 2026 | [`1479290709`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479290709) |
-| 🏷️ | `sha-d7630995` | Oct 31, 2026 | [`1479209039`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479209039) |
-| 🏷️ | `sha-d7630995-x86_64` | Oct 31, 2026 | [`1479194170`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479194170) |
-| 🏷️ | `sha-f4d5b417` | Oct 31, 2026 | [`1479104858`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479104858) |
-| 🏷️ | `sha-f4d5b417-x86_64` | Oct 31, 2026 | [`1479100257`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1479100257) |
-| 🏷️ | `sha-21d24e9f` | Oct 31, 2026 | [`1478962968`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478962968) |
-| 🏷️ | `sha-21d24e9f-x86_64` | Oct 31, 2026 | [`1478952464`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478952464) |
-| 🏷️ | `sha-52443854-x86_64` | Oct 31, 2026 | [`1478881275`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478881275) |
-| 🏷️ | `sha-52443854` | Oct 31, 2026 | [`1478878678`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478878678) |
-| 🏷️ | `sha-b5ecf1e3` | Oct 31, 2026 | [`1478762180`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478762180) |
-| 🏷️ | `sha-b5ecf1e3-x86_64` | Oct 31, 2026 | [`1478759527`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478759527) |
-| 🏷️ | `sha-f6dfa934` | Oct 31, 2026 | [`1478652941`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478652941) |
-| 🏷️ | `sha-f6dfa934-x86_64` | Oct 31, 2026 | [`1478642637`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478642637) |
-| 🏷️ | `sha-b339f3e4` | Oct 31, 2026 | [`1478553294`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478553294) |
-| 🏷️ | `sha-b339f3e4-x86_64` | Oct 31, 2026 | [`1478550777`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478550777) |
-| 🏷️ | `sha-0bb28ec5` | Oct 31, 2026 | [`1478506774`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478506774) |
-| 🏷️ | `sha-0bb28ec5-x86_64` | Oct 31, 2026 | [`1478495616`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478495616) |
-| 🏷️ | `sha-76509cbc` | Oct 31, 2026 | [`1478421254`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478421254) |
-| 🏷️ | `sha-76509cbc-x86_64` | Oct 31, 2026 | [`1478408691`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1478408691) |
-| 🏷️ | `sha-bf9134b6-x86_64` | Oct 30, 2026 | [`1477010006`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1477010006) |
-| 🏷️ | `sha-bf9134b6` | Oct 30, 2026 | [`1476973492`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1476973492) |
-| 🏷️ | `sha-467d116c` | Oct 30, 2026 | [`1476463068`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1476463068) |
-| 🏷️ | `sha-467d116c-x86_64` | Oct 30, 2026 | [`1476447956`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1476447956) |
-| 🏷️ | `sha-716ed5ab` | Oct 30, 2026 | [`1476395421`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1476395421) |
-| 🏷️ | `sha-8d50a7bd-x86_64` | Oct 30, 2026 | [`1476302441`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1476302441) |
-| 🏷️ | `sha-b528b809-x86_64` | Oct 30, 2026 | [`1476216759`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1476216759) |
-| 🏷️ | `sha-37a8aec7` | Oct 30, 2026 | [`1475933836`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1475933836) |
-| 🏷️ | `sha-37a8aec7-x86_64` | Oct 30, 2026 | [`1475932989`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1475932989) |
-| 🏷️ | `sha-b3adeae9` | Oct 30, 2026 | [`1475815854`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1475815854) |
-| 🏷️ | `sha-b3adeae9-x86_64` | Oct 30, 2026 | [`1475781277`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1475781277) |
-| 🏷️ | `sha-8f13e63d-x86_64` | Oct 30, 2026 | [`1475611753`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1475611753) |
-| 🏷️ | `sha-8f13e63d` | Oct 30, 2026 | [`1475608485`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1475608485) |
-| 🏷️ | `sha-604dd979-x86_64` | Oct 30, 2026 | [`1474608303`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1474608303) |
-| 🏷️ | `sha-604dd979` | Oct 30, 2026 | [`1474598981`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1474598981) |
-| 🏷️ | `sha-93b17eee` | Oct 30, 2026 | [`1474335719`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1474335719) |
-| 🏷️ | `sha-93b17eee-x86_64` | Oct 30, 2026 | [`1474328454`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1474328454) |
-| 🏷️ | `sha-2f640c28` | Oct 29, 2026 | [`1470154138`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1470154138) |
-| 🏷️ | `sha-2f640c28-x86_64` | Oct 29, 2026 | [`1470151946`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1470151946) |
-| 🏷️ | `sha-bcc10af4-x86_64` | Oct 29, 2026 | [`1470056313`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1470056313) |
-| 🏷️ | `sha-bcc10af4` | Oct 29, 2026 | [`1470054472`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1470054472) |
-| 🏷️ | `sha-c4d923a5` | Oct 29, 2026 | [`1467394519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1467394519) |
-| 🏷️ | `sha-c4d923a5-x86_64` | Oct 29, 2026 | [`1467366317`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1467366317) |
-| 🏷️ | `sha-3a94f7f1` | Oct 29, 2026 | [`1467168294`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1467168294) |
-| 🏷️ | `sha-3a94f7f1-x86_64` | Oct 29, 2026 | [`1467156407`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1467156407) |
-| 🏷️ | `sha-ebdc1039-x86_64` | Oct 29, 2026 | [`1466908014`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1466908014) |
-| 🏷️ | `sha-ebdc1039` | Oct 29, 2026 | [`1466889656`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1466889656) |
-| 🏷️ | `sha-df9cdcdd` | Oct 29, 2026 | [`1466755172`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1466755172) |
-| 🏷️ | `sha-df9cdcdd-x86_64` | Oct 29, 2026 | [`1466746659`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1466746659) |
-| 🏷️ | `sha-c0a08605` | Oct 29, 2026 | [`1465366309`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1465366309) |
-| 🏷️ | `sha-c0a08605-x86_64` | Oct 29, 2026 | [`1465363419`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1465363419) |
-| 🏷️ | `sha-2030fb7b` | Oct 29, 2026 | [`1465206005`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1465206005) |
-| 🏷️ | `sha-2030fb7b-x86_64` | Oct 29, 2026 | [`1465195883`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1465195883) |
-| 🏷️ | `sha-e395033c` | Oct 29, 2026 | [`1464810410`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464810410) |
-| 🏷️ | `sha-e395033c-x86_64` | Oct 29, 2026 | [`1464799333`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464799333) |
-| 🏷️ | `sha-27fbebeb-x86_64` | Oct 29, 2026 | [`1464731652`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464731652) |
-| 🏷️ | `sha-27fbebeb` | Oct 29, 2026 | [`1464730799`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464730799) |
-| 🏷️ | `sha-c1153887-x86_64` | Oct 29, 2026 | [`1464672668`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464672668) |
-| 🏷️ | `sha-c1153887` | Oct 29, 2026 | [`1464662931`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464662931) |
-| 🏷️ | `sha-a456ecbc` | Oct 29, 2026 | [`1464545237`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464545237) |
-| 🏷️ | `sha-0bac3f89-x86_64` | Oct 29, 2026 | [`1464484263`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464484263) |
-| 🏷️ | `sha-d52bc750` | Oct 28, 2026 | [`1464360568`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464360568) |
-| 🏷️ | `sha-d52bc750-x86_64` | Oct 28, 2026 | [`1464344076`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1464344076) |
-| 🏷️ | `sha-c1a0fdfd-x86_64` | Oct 28, 2026 | [`1462563590`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1462563590) |
-| 🏷️ | `sha-c1a0fdfd` | Oct 28, 2026 | [`1462542373`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1462542373) |
-| 🏷️ | `sha-9794be5b` | Oct 28, 2026 | [`1461888998`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1461888998) |
-| 🏷️ | `sha-9794be5b-x86_64` | Oct 28, 2026 | [`1461882892`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1461882892) |
-| 🏷️ | `sha-13b954e1` | Oct 28, 2026 | [`1461116503`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1461116503) |
-| 🏷️ | `sha-13b954e1-x86_64` | Oct 28, 2026 | [`1461108746`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1461108746) |
-| 🏷️ | `sha-e1301a62` | Oct 28, 2026 | [`1460899170`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460899170) |
-| 🏷️ | `sha-e1301a62-x86_64` | Oct 28, 2026 | [`1460887971`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460887971) |
-| 🏷️ | `sha-b8573b30-x86_64` | Oct 28, 2026 | [`1460672351`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460672351) |
-| 🏷️ | `sha-b8573b30` | Oct 28, 2026 | [`1460667546`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460667546) |
-| 🏷️ | `sha-f9cf6419` | Oct 28, 2026 | [`1460469381`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460469381) |
-| 🏷️ | `sha-f9cf6419-x86_64` | Oct 28, 2026 | [`1460468574`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460468574) |
-| 🏷️ | `sha-e6648615` | Oct 28, 2026 | [`1460395964`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460395964) |
-| 🏷️ | `sha-e6648615-x86_64` | Oct 28, 2026 | [`1460392940`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1460392940) |
-| 🏷️ | `sha-53e11fcb` | Oct 28, 2026 | [`1457904121`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457904121) |
-| 🏷️ | `sha-53e11fcb-x86_64` | Oct 28, 2026 | [`1457900809`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457900809) |
-| 🏷️ | `sha-8ed1c64a-x86_64` | Oct 27, 2026 | [`1457631201`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457631201) |
-| 🏷️ | `sha-8ed1c64a` | Oct 27, 2026 | [`1457603432`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457603432) |
-| 🏷️ | `sha-3ea72246-x86_64` | Oct 27, 2026 | [`1457452405`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457452405) |
-| 🏷️ | `sha-3ea72246` | Oct 27, 2026 | [`1457446104`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457446104) |
-| 🏷️ | `sha-68ff961e-x86_64` | Oct 27, 2026 | [`1457157076`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457157076) |
-| 🏷️ | `sha-68ff961e` | Oct 27, 2026 | [`1457147397`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457147397) |
-| 🏷️ | `sha-41ff2645` | Oct 27, 2026 | [`1457034800`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457034800) |
-| 🏷️ | `sha-41ff2645-x86_64` | Oct 27, 2026 | [`1457015915`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1457015915) |
-| 🏷️ | `sha-c279969e-x86_64` | Oct 26, 2026 | [`1448429652`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1448429652) |
-| 🏷️ | `sha-c279969e` | Oct 26, 2026 | [`1448375891`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1448375891) |
-| 🏷️ | `sha-a310f004` | Oct 26, 2026 | [`1448005182`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1448005182) |
-| 🏷️ | `sha-a310f004-x86_64` | Oct 26, 2026 | [`1448002366`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1448002366) |
-| 🏷️ | `sha-7450086c` | Oct 26, 2026 | [`1447848979`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1447848979) |
-| 🏷️ | `sha-7450086c-x86_64` | Oct 26, 2026 | [`1447842161`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1447842161) |
-| 🏷️ | `sha-cd66022e` | Oct 26, 2026 | [`1447718363`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1447718363) |
-| 🏷️ | `sha-cd66022e-x86_64` | Oct 26, 2026 | [`1447714037`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1447714037) |
-| 🏷️ | `sha-1ce456ad` | Oct 26, 2026 | [`1446608170`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1446608170) |
-| 🏷️ | `sha-1ce456ad-x86_64` | Oct 26, 2026 | [`1446591343`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1446591343) |
-| 🏷️ | `sha-2628fecb` | Oct 26, 2026 | [`1446266589`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1446266589) |
-| 🏷️ | `sha-2628fecb-x86_64` | Oct 26, 2026 | [`1446258964`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1446258964) |
-| 🏷️ | `sha-f2348ede` | Oct 26, 2026 | [`1446006984`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1446006984) |
-| 🏷️ | `sha-f2348ede-x86_64` | Oct 26, 2026 | [`1445999916`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1445999916) |
-| 🏷️ | `sha-522650c1` | Oct 26, 2026 | [`1445795064`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1445795064) |
-| 🏷️ | `sha-522650c1-x86_64` | Oct 26, 2026 | [`1445784292`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1445784292) |
-| 🏷️ | `sha-dd700d95` | Oct 26, 2026 | [`1444990973`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444990973) |
-| 🏷️ | `sha-dd700d95-x86_64` | Oct 26, 2026 | [`1444989169`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444989169) |
-| 🏷️ | `sha-dea35f35` | Oct 25, 2026 | [`1444794986`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444794986) |
-| 🏷️ | `sha-dea35f35-x86_64` | Oct 25, 2026 | [`1444785188`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444785188) |
-| 🏷️ | `sha-d7165904` | Oct 25, 2026 | [`1444601569`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444601569) |
-| 🏷️ | `sha-d7165904-x86_64` | Oct 25, 2026 | [`1444579526`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444579526) |
-| 🏷️ | `sha-cd52e300` | Oct 25, 2026 | [`1444426608`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444426608) |
-| 🏷️ | `sha-cd52e300-x86_64` | Oct 25, 2026 | [`1444421383`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444421383) |
-| 🏷️ | `sha-10bbe0d3-x86_64` | Oct 25, 2026 | [`1444384403`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444384403) |
-| 🏷️ | `sha-10bbe0d3` | Oct 25, 2026 | [`1444384028`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444384028) |
-| 🏷️ | `sha-6bed9c20` | Oct 25, 2026 | [`1444297996`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444297996) |
-| 🏷️ | `sha-6bed9c20-x86_64` | Oct 25, 2026 | [`1444295613`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444295613) |
-| 🏷️ | `sha-4bd10643` | Oct 25, 2026 | [`1444189254`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444189254) |
-| 🏷️ | `sha-4bd10643-x86_64` | Oct 25, 2026 | [`1444183270`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1444183270) |
-| 🏷️ | `sha-7bd59f72` | Oct 25, 2026 | [`1443877883`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443877883) |
-| 🏷️ | `sha-7bd59f72-x86_64` | Oct 25, 2026 | [`1443866918`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443866918) |
-| 🏷️ | `sha-22d946a7` | Oct 25, 2026 | [`1443812433`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443812433) |
-| 🏷️ | `sha-22d946a7-x86_64` | Oct 25, 2026 | [`1443789680`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443789680) |
-| 🏷️ | `sha-8da8e9de-x86_64` | Oct 25, 2026 | [`1443610719`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443610719) |
-| 🏷️ | `sha-8da8e9de` | Oct 25, 2026 | [`1443608992`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443608992) |
-| 🏷️ | `sha-935d74aa` | Oct 25, 2026 | [`1443567358`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443567358) |
-| 🏷️ | `sha-935d74aa-x86_64` | Oct 25, 2026 | [`1443549910`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443549910) |
-| 🏷️ | `sha-c1720231-x86_64` | Oct 25, 2026 | [`1443377692`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443377692) |
-| 🏷️ | `sha-c1720231` | Oct 25, 2026 | [`1443375840`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443375840) |
-| 🏷️ | `sha-95a0d91a` | Oct 25, 2026 | [`1443336441`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443336441) |
-| 🏷️ | `sha-95a0d91a-x86_64` | Oct 25, 2026 | [`1443331923`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443331923) |
-| 🏷️ | `sha-c0ecbb74` | Oct 25, 2026 | [`1443214433`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443214433) |
-| 🏷️ | `sha-c0ecbb74-x86_64` | Oct 25, 2026 | [`1443206994`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443206994) |
-| 🏷️ | `sha-e88c90b3` | Oct 25, 2026 | [`1443161417`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443161417) |
-| 🏷️ | `sha-e88c90b3-x86_64` | Oct 25, 2026 | [`1443153516`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443153516) |
-| 🏷️ | `sha-35114e99` | Oct 25, 2026 | [`1443078019`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443078019) |
-| 🏷️ | `sha-35114e99-x86_64` | Oct 25, 2026 | [`1443071653`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443071653) |
-| 🏷️ | `sha-00a77e0f-x86_64` | Oct 25, 2026 | [`1443036882`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443036882) |
-| 🏷️ | `sha-00a77e0f` | Oct 25, 2026 | [`1443033293`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1443033293) |
-| 🏷️ | `sha-d2b0c851` | Oct 25, 2026 | [`1442972201`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442972201) |
-| 🏷️ | `sha-d2b0c851-x86_64` | Oct 25, 2026 | [`1442965552`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442965552) |
-| 🏷️ | `sha-321b47c1` | Oct 25, 2026 | [`1442921766`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442921766) |
-| 🏷️ | `sha-321b47c1-x86_64` | Oct 25, 2026 | [`1442919191`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442919191) |
-| 🏷️ | `sha-2a5fcb01` | Oct 25, 2026 | [`1442863768`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442863768) |
-| 🏷️ | `sha-2a5fcb01-x86_64` | Oct 25, 2026 | [`1442859937`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442859937) |
-| 🏷️ | `sha-1b3fe194` | Oct 25, 2026 | [`1442720448`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442720448) |
-| 🏷️ | `sha-1b3fe194-x86_64` | Oct 25, 2026 | [`1442715571`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1442715571) |
-| 🏷️ | `sha-78a0008d` | Oct 25, 2026 | [`1441387882`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441387882) |
-| 🏷️ | `sha-78a0008d-x86_64` | Oct 25, 2026 | [`1441384917`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441384917) |
-| 🏷️ | `sha-63eff7a6` | Oct 24, 2026 | [`1441281749`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441281749) |
-| 🏷️ | `sha-1c63a7f0-x86_64` | Oct 24, 2026 | [`1441265136`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441265136) |
-| 🏷️ | `sha-0cc728c8-x86_64` | Oct 24, 2026 | [`1441218008`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441218008) |
-| 🏷️ | `sha-0cc728c8` | Oct 24, 2026 | [`1441213809`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441213809) |
-| 🏷️ | `sha-d03b50b1-x86_64` | Oct 24, 2026 | [`1441196880`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441196880) |
-| 🏷️ | `sha-4bfdd144` | Oct 24, 2026 | [`1441057631`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441057631) |
-| 🏷️ | `sha-4bfdd144-x86_64` | Oct 24, 2026 | [`1441054418`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441054418) |
-| 🏷️ | `sha-149d171f-x86_64` | Oct 24, 2026 | [`1441003176`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441003176) |
-| 🏷️ | `sha-149d171f` | Oct 24, 2026 | [`1441002560`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1441002560) |
-| 🏷️ | `sha-ea8e60c5` | Oct 24, 2026 | [`1440934246`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440934246) |
-| 🏷️ | `sha-ea8e60c5-x86_64` | Oct 24, 2026 | [`1440930144`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440930144) |
-| 🏷️ | `sha-917d0d04` | Oct 24, 2026 | [`1440835111`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440835111) |
-| 🏷️ | `sha-917d0d04-x86_64` | Oct 24, 2026 | [`1440824560`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440824560) |
-| 🏷️ | `sha-5a66ee53` | Oct 24, 2026 | [`1440758716`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440758716) |
-| 🏷️ | `sha-5a66ee53-x86_64` | Oct 24, 2026 | [`1440754629`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440754629) |
-| 🏷️ | `sha-6783b9a0` | Oct 24, 2026 | [`1440691522`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440691522) |
-| 🏷️ | `sha-6783b9a0-x86_64` | Oct 24, 2026 | [`1440688674`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440688674) |
-| 🏷️ | `sha-0a9a7f0b-x86_64` | Oct 24, 2026 | [`1440583167`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440583167) |
-| 🏷️ | `sha-0a9a7f0b` | Oct 24, 2026 | [`1440581783`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1440581783) |
-| 🏷️ | `sha-daaa8e23` | Oct 24, 2026 | [`1439916741`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439916741) |
-| 🏷️ | `sha-daaa8e23-x86_64` | Oct 24, 2026 | [`1439905291`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439905291) |
-| 🏷️ | `sha-b19a0250-x86_64` | Oct 24, 2026 | [`1439797489`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439797489) |
-| 🏷️ | `sha-b19a0250` | Oct 24, 2026 | [`1439788464`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439788464) |
-| 🏷️ | `sha-eb6271ac` | Oct 24, 2026 | [`1439737534`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439737534) |
-| 🏷️ | `sha-eb6271ac-x86_64` | Oct 24, 2026 | [`1439734593`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439734593) |
-| 🏷️ | `sha-eddeccc0` | Oct 24, 2026 | [`1439663604`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439663604) |
-| 🏷️ | `sha-eddeccc0-x86_64` | Oct 24, 2026 | [`1439663493`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439663493) |
-| 🏷️ | `sha-1db645b0` | Oct 24, 2026 | [`1439595521`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439595521) |
-| 🏷️ | `sha-1db645b0-x86_64` | Oct 24, 2026 | [`1439592936`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439592936) |
-| 🏷️ | `sha-3ecfa902` | Oct 24, 2026 | [`1439526048`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439526048) |
-| 🏷️ | `sha-3ecfa902-x86_64` | Oct 24, 2026 | [`1439515479`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439515479) |
-| 🏷️ | `sha-181290c3-x86_64` | Oct 24, 2026 | [`1439474801`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439474801) |
-| 🏷️ | `sha-181290c3` | Oct 24, 2026 | [`1439471858`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439471858) |
-| 🏷️ | `sha-07bf87aa` | Oct 24, 2026 | [`1439433095`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439433095) |
-| 🏷️ | `sha-07bf87aa-x86_64` | Oct 24, 2026 | [`1439426638`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1439426638) |
-| 🏷️ | `sha-e7815d8b-x86_64` | Oct 23, 2026 | [`1437081054`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1437081054) |
-| 🏷️ | `sha-e7815d8b` | Oct 23, 2026 | [`1437076699`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1437076699) |
-| 🏷️ | `sha-51a76b54` | Oct 23, 2026 | [`1436817399`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436817399) |
-| 🏷️ | `sha-51a76b54-x86_64` | Oct 23, 2026 | [`1436813015`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436813015) |
-| 🏷️ | `sha-5ffb83b5` | Oct 23, 2026 | [`1436698748`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436698748) |
-| 🏷️ | `sha-5ffb83b5-x86_64` | Oct 23, 2026 | [`1436694325`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436694325) |
-| 🏷️ | `sha-24766f3d-x86_64` | Oct 23, 2026 | [`1436587375`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436587375) |
-| 🏷️ | `sha-24766f3d` | Oct 23, 2026 | [`1436581325`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436581325) |
-| 🏷️ | `sha-c078365f` | Oct 23, 2026 | [`1436450774`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436450774) |
-| 🏷️ | `sha-c078365f-x86_64` | Oct 23, 2026 | [`1436446314`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436446314) |
-| 🏷️ | `sha-f3bbb683-x86_64` | Oct 23, 2026 | [`1436268773`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436268773) |
-| 🏷️ | `sha-f3bbb683` | Oct 23, 2026 | [`1436265025`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436265025) |
-| 🏷️ | `sha-a5e4ce83` | Oct 23, 2026 | [`1436144144`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436144144) |
-| 🏷️ | `sha-a5e4ce83-x86_64` | Oct 23, 2026 | [`1436129763`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1436129763) |
-| 🏷️ | `sha-e6c5e65c` | Oct 23, 2026 | [`1434972474`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1434972474) |
-| 🏷️ | `sha-e6c5e65c-x86_64` | Oct 23, 2026 | [`1434966006`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1434966006) |
-| 🏷️ | `sha-a531bc06` | Oct 23, 2026 | [`1433888190`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1433888190) |
-| 🏷️ | `sha-a531bc06-x86_64` | Oct 23, 2026 | [`1433859268`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1433859268) |
-| 🏷️ | `sha-669c11af-x86_64` | Oct 23, 2026 | [`1433781223`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1433781223) |
-| 🏷️ | `sha-290349a4-x86_64` | Oct 23, 2026 | [`1433707749`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1433707749) |
-| 🏷️ | `sha-de235f58-x86_64` | Oct 23, 2026 | [`1432078732`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1432078732) |
-| 🏷️ | `sha-de235f58` | Oct 23, 2026 | [`1432071266`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1432071266) |
-| 🏷️ | `sha-c38294d4-x86_64` | Oct 23, 2026 | [`1431822370`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431822370) |
-| 🏷️ | `sha-c38294d4` | Oct 23, 2026 | [`1431809750`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431809750) |
-| 🏷️ | `sha-0f16a987` | Oct 23, 2026 | [`1431773330`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431773330) |
-| 🏷️ | `sha-0f16a987-x86_64` | Oct 23, 2026 | [`1431766280`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431766280) |
-| 🏷️ | `sha-f0b46398-x86_64` | Oct 22, 2026 | [`1431504629`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431504629) |
-| 🏷️ | `sha-f0b46398` | Oct 22, 2026 | [`1431497584`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431497584) |
-| 🏷️ | `sha-46269a69` | Oct 22, 2026 | [`1431357328`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431357328) |
-| 🏷️ | `sha-46269a69-x86_64` | Oct 22, 2026 | [`1431355519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1431355519) |
-| 🏷️ | `sha-71c8b9d9` | Oct 22, 2026 | [`1430866904`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1430866904) |
-| 🏷️ | `sha-71c8b9d9-x86_64` | Oct 22, 2026 | [`1430862385`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1430862385) |
-| 🏷️ | `sha-7c67561c-x86_64` | Oct 22, 2026 | [`1430679156`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1430679156) |
-| 🏷️ | `sha-7c67561c` | Oct 22, 2026 | [`1430655952`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1430655952) |
-| 🏷️ | `sha-c263b0da-x86_64` | Oct 22, 2026 | [`1430383442`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1430383442) |
-| 🏷️ | `sha-c263b0da` | Oct 22, 2026 | [`1430379853`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1430379853) |
-| 🏷️ | `sha-23addba4` | Oct 22, 2026 | [`1429522828`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1429522828) |
-| 🏷️ | `sha-23addba4-x86_64` | Oct 22, 2026 | [`1429505368`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1429505368) |
-| 🏷️ | `sha-660c8e41-x86_64` | Oct 22, 2026 | [`1429048471`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1429048471) |
-| 🏷️ | `sha-660c8e41` | Oct 22, 2026 | [`1429048160`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1429048160) |
-| 🏷️ | `sha-c39e8696-x86_64` | Oct 22, 2026 | [`1428438987`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1428438987) |
-| 🏷️ | `sha-53cf5adb-x86_64` | Oct 22, 2026 | [`1428332482`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1428332482) |
-| 🏷️ | `sha-00dd456a` | Oct 22, 2026 | [`1428142067`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1428142067) |
-| 🏷️ | `sha-00dd456a-x86_64` | Oct 22, 2026 | [`1428122800`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1428122800) |
-| 🏷️ | `sha-792ce122-x86_64` | Oct 22, 2026 | [`1428037048`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1428037048) |
-| 🏷️ | `sha-792ce122` | Oct 22, 2026 | [`1428013814`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1428013814) |
-| 🏷️ | `sha-819b3aaa-x86_64` | Oct 22, 2026 | [`1427893195`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427893195) |
-| 🏷️ | `sha-819b3aaa` | Oct 22, 2026 | [`1427891600`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427891600) |
-| 🏷️ | `sha-78d1b85e-x86_64` | Oct 22, 2026 | [`1427743536`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427743536) |
-| 🏷️ | `sha-78d1b85e` | Oct 22, 2026 | [`1427729142`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427729142) |
-| 🏷️ | `sha-de4af145` | Oct 22, 2026 | [`1427607393`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427607393) |
-| 🏷️ | `sha-de4af145-x86_64` | Oct 22, 2026 | [`1427602322`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427602322) |
-| 🏷️ | `sha-c269f752` | Oct 22, 2026 | [`1427490182`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427490182) |
-| 🏷️ | `sha-c269f752-x86_64` | Oct 22, 2026 | [`1427457714`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427457714) |
-| 🏷️ | `sha-7952d5dc` | Oct 22, 2026 | [`1427107621`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427107621) |
-| 🏷️ | `sha-7952d5dc-x86_64` | Oct 22, 2026 | [`1427088308`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1427088308) |
-| 🏷️ | `sha-822afbce` | Oct 21, 2026 | [`1424834093`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1424834093) |
-| 🏷️ | `sha-822afbce-x86_64` | Oct 21, 2026 | [`1424826865`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1424826865) |
-| 🏷️ | `sha-9316b07a` | Oct 21, 2026 | [`1424718458`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1424718458) |
-| 🏷️ | `sha-9316b07a-x86_64` | Oct 21, 2026 | [`1424717926`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1424717926) |
-| 🏷️ | `sha-23e8ed38-x86_64` | Oct 21, 2026 | [`1424668407`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1424668407) |
-| 🏷️ | `sha-23e8ed38` | Oct 21, 2026 | [`1424667620`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1424667620) |
-| 🏷️ | `sha-92a0e471-x86_64` | Oct 21, 2026 | [`1423389143`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1423389143) |
-| 🏷️ | `sha-92a0e471` | Oct 21, 2026 | [`1423380580`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1423380580) |
-| 🏷️ | `sha-5a5d1896` | Oct 21, 2026 | [`1423339346`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1423339346) |
-| 🏷️ | `sha-5a5d1896-x86_64` | Oct 21, 2026 | [`1423321334`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1423321334) |
-| 🏷️ | `sha-27b682c8` | Oct 21, 2026 | [`1423223218`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1423223218) |
-| 🏷️ | `sha-27b682c8-x86_64` | Oct 21, 2026 | [`1423215399`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1423215399) |
-| 🏷️ | `sha-0cacbe98-x86_64` | Oct 21, 2026 | [`1422817565`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1422817565) |
-| 🏷️ | `sha-0cacbe98` | Oct 21, 2026 | [`1422776738`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1422776738) |
-| 🏷️ | `sha-6fd9eaa7` | Oct 21, 2026 | [`1422500945`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1422500945) |
-| 🏷️ | `sha-6d55e383-x86_64` | Oct 21, 2026 | [`1422453570`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1422453570) |
-| 🏷️ | `sha-16d6ad02` | Oct 21, 2026 | [`1421385580`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1421385580) |
-| 🏷️ | `sha-16d6ad02-x86_64` | Oct 21, 2026 | [`1421369641`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1421369641) |
-| 🏷️ | `sha-8f276076` | Oct 21, 2026 | [`1420737808`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1420737808) |
-| 🏷️ | `sha-8f276076-x86_64` | Oct 21, 2026 | [`1420735430`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1420735430) |
-| 🏷️ | `sha-01fb8c70` | Oct 21, 2026 | [`1420570276`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1420570276) |
-| 🏷️ | `sha-01fb8c70-x86_64` | Oct 21, 2026 | [`1420567690`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1420567690) |
-| 🏷️ | `sha-d24500fb` | Oct 21, 2026 | [`1420424864`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1420424864) |
-| 🏷️ | `sha-d24500fb-x86_64` | Oct 21, 2026 | [`1420424097`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1420424097) |
-| 🏷️ | `sha-094e1261` | Oct 20, 2026 | [`1418298969`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1418298969) |
-| 🏷️ | `sha-094e1261-x86_64` | Oct 20, 2026 | [`1418293572`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1418293572) |
-| 🏷️ | `sha-f0b8bec7-x86_64` | Oct 20, 2026 | [`1418227090`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1418227090) |
-| 🏷️ | `sha-f0b8bec7` | Oct 20, 2026 | [`1418222287`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1418222287) |
-| 🏷️ | `sha-d914deb4` | Oct 20, 2026 | [`1418150595`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1418150595) |
-| 🏷️ | `sha-ad1a14eb` | Oct 20, 2026 | [`1418101460`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1418101460) |
-| 🏷️ | `sha-743ad70f-x86_64` | Oct 20, 2026 | [`1417891195`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1417891195) |
-| 🏷️ | `sha-743ad70f` | Oct 20, 2026 | [`1417877090`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1417877090) |
-| 🏷️ | `sha-520f7a20` | Oct 20, 2026 | [`1417454408`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1417454408) |
-| 🏷️ | `sha-848caed4-x86_64` | Oct 20, 2026 | [`1417322425`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1417322425) |
-| 🏷️ | `sha-6fd72cc5` | Oct 18, 2026 | [`1404415707`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1404415707) |
-| 🏷️ | `sha-6fd72cc5-x86_64` | Oct 18, 2026 | [`1404414021`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1404414021) |
-| 🏷️ | `sha-2a03092d` | Oct 18, 2026 | [`1404379958`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1404379958) |
-| 🏷️ | `sha-2a03092d-x86_64` | Oct 18, 2026 | [`1404375484`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1404375484) |
-| 🏷️ | `sha-9a7f107d` | Oct 18, 2026 | [`1404297543`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1404297543) |
-| 🏷️ | `sha-9a7f107d-x86_64` | Oct 18, 2026 | [`1404286461`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1404286461) |
-| 🏷️ | `sha-92fae460-x86_64` | Oct 17, 2026 | [`1403020877`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1403020877) |
-| 🏷️ | `sha-92fae460` | Oct 17, 2026 | [`1403019413`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1403019413) |
-| 🏷️ | `sha-7ef46b0a-x86_64` | Oct 17, 2026 | [`1402779421`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402779421) |
-| 🏷️ | `sha-7ef46b0a` | Oct 17, 2026 | [`1402775190`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402775190) |
-| 🏷️ | `sha-3007f652-x86_64` | Oct 17, 2026 | [`1402714603`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402714603) |
-| 🏷️ | `sha-3007f652` | Oct 17, 2026 | [`1402712036`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402712036) |
-| 🏷️ | `sha-51635cd4-x86_64` | Oct 17, 2026 | [`1402696601`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402696601) |
-| 🏷️ | `sha-645200cd` | Oct 17, 2026 | [`1402628927`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402628927) |
-| 🏷️ | `sha-c51a454a-x86_64` | Oct 17, 2026 | [`1402126348`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402126348) |
-| 🏷️ | `sha-c51a454a` | Oct 17, 2026 | [`1402122979`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402122979) |
-| 🏷️ | `sha-34ae675a-x86_64` | Oct 17, 2026 | [`1402092233`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402092233) |
-| 🏷️ | `sha-535e5686` | Oct 17, 2026 | [`1402009661`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402009661) |
-| 🏷️ | `sha-535e5686-x86_64` | Oct 17, 2026 | [`1402004519`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1402004519) |
-| 🏷️ | `sha-1e79614a` | Oct 17, 2026 | [`1401805505`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1401805505) |
-| 🏷️ | `sha-1e79614a-x86_64` | Oct 17, 2026 | [`1401802983`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1401802983) |
-| 🏷️ | `sha-d1fe4f9d-x86_64` | Oct 17, 2026 | [`1401781363`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1401781363) |
-| 🏷️ | `sha-d1fe4f9d` | Oct 17, 2026 | [`1401777496`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1401777496) |
-| 🏷️ | `sha-f2cc43e6-x86_64` | Oct 17, 2026 | [`1401637798`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1401637798) |
-| 🏷️ | `sha-f2cc43e6` | Oct 17, 2026 | [`1401636424`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1401636424) |
-| 🏷️ | `sha-4091f838` | Oct 17, 2026 | [`1400230358`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1400230358) |
-| 🏷️ | `sha-4091f838-x86_64` | Oct 17, 2026 | [`1400227642`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1400227642) |
-| 🏷️ | `sha-bb02ee45` | Oct 16, 2026 | [`1399789743`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1399789743) |
-| 🏷️ | `sha-bb02ee45-x86_64` | Oct 16, 2026 | [`1399785908`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1399785908) |
-| 🏷️ | `sha-45145657-x86_64` | Oct 16, 2026 | [`1399648067`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1399648067) |
-| 🏷️ | `sha-45145657` | Oct 16, 2026 | [`1399647171`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1399647171) |
-| 🏷️ | `sha-1cae522b` | Oct 16, 2026 | [`1399500785`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1399500785) |
-| 🏷️ | `sha-1cae522b-x86_64` | Oct 16, 2026 | [`1399498741`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1399498741) |
-| 🏷️ | `sha-b9b7742c` | Oct 16, 2026 | [`1398053860`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1398053860) |
-| 🏷️ | `sha-0b7091b3-x86_64` | Oct 16, 2026 | [`1397955930`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1397955930) |
-| 🏷️ | `sha-736fd642` | Oct 16, 2026 | [`1397489000`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1397489000) |
-| 🏷️ | `sha-736fd642-x86_64` | Oct 16, 2026 | [`1397469653`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1397469653) |
-| 🏷️ | `sha-2cc9d031-x86_64` | Oct 16, 2026 | [`1396981197`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396981197) |
-| 🏷️ | `sha-2cc9d031` | Oct 16, 2026 | [`1396956903`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396956903) |
-| 🏷️ | `sha-43d40410` | Oct 16, 2026 | [`1396807565`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396807565) |
-| 🏷️ | `sha-43d40410-x86_64` | Oct 16, 2026 | [`1396805224`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396805224) |
-| 🏷️ | `sha-207fa8b3` | Oct 16, 2026 | [`1396773065`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396773065) |
-| 🏷️ | `sha-207fa8b3-x86_64` | Oct 16, 2026 | [`1396771236`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396771236) |
-| 🏷️ | `sha-053642c7-x86_64` | Oct 16, 2026 | [`1396738200`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396738200) |
-| 🏷️ | `sha-0a72b057-x86_64` | Oct 16, 2026 | [`1396478251`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396478251) |
-| 🏷️ | `sha-0a72b057` | Oct 16, 2026 | [`1396468476`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1396468476) |
-| 🏷️ | `sha-d8a08b0b` | Oct 16, 2026 | [`1395220230`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1395220230) |
-| 🏷️ | `sha-d8a08b0b-x86_64` | Oct 16, 2026 | [`1395216926`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1395216926) |
-| 🏷️ | `sha-4ad5e065` | Oct 15, 2026 | [`1394055406`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1394055406) |
-| 🏷️ | `sha-4ad5e065-x86_64` | Oct 15, 2026 | [`1394054701`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1394054701) |
-| 🏷️ | `sha-ffb17fbe` | Oct 15, 2026 | [`1391145661`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1391145661) |
-| 🏷️ | `sha-ffb17fbe-x86_64` | Oct 15, 2026 | [`1391139879`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1391139879) |
-| 🏷️ | `sha-6360607f-x86_64` | Oct 14, 2026 | [`1384571864`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384571864) |
-| 🏷️ | `sha-6360607f` | Oct 14, 2026 | [`1384566736`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384566736) |
-| 🏷️ | `sha-1222089c` | Oct 14, 2026 | [`1384474634`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384474634) |
-| 🏷️ | `sha-1222089c-x86_64` | Oct 14, 2026 | [`1384473190`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384473190) |
-| 🏷️ | `sha-11fcdcc0` | Oct 14, 2026 | [`1384375350`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384375350) |
-| 🏷️ | `sha-11fcdcc0-x86_64` | Oct 14, 2026 | [`1384367104`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384367104) |
-| 🏷️ | `sha-c3ee0816` | Oct 14, 2026 | [`1384126619`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384126619) |
-| 🏷️ | `sha-c3ee0816-x86_64` | Oct 14, 2026 | [`1384124988`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1384124988) |
-| 🏷️ | `sha-eceb9f82` | Oct 14, 2026 | [`1383763725`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1383763725) |
-| 🏷️ | `sha-eceb9f82-x86_64` | Oct 14, 2026 | [`1383761553`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1383761553) |
-| 🏷️ | `sha-624bd527-x86_64` | Oct 13, 2026 | [`1381166033`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1381166033) |
-| 🏷️ | `sha-624bd527` | Oct 13, 2026 | [`1381164344`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1381164344) |
-| 🏷️ | `sha-75161e0d` | Oct 13, 2026 | [`1381057469`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1381057469) |
-| 🏷️ | `sha-75161e0d-x86_64` | Oct 13, 2026 | [`1381056716`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1381056716) |
-| 🏷️ | `sha-1bda3d78` | Oct 13, 2026 | [`1381004009`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1381004009) |
-| 🏷️ | `sha-1bda3d78-x86_64` | Oct 13, 2026 | [`1381001658`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1381001658) |
-| 🏷️ | `sha-64f968d4` | Oct 13, 2026 | [`1380957241`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1380957241) |
-| 🏷️ | `sha-64f968d4-x86_64` | Oct 13, 2026 | [`1380954739`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1380954739) |
-| 🏷️ | `sha-65e553f7` | Oct 13, 2026 | [`1380907236`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1380907236) |
-| 🏷️ | `sha-65e553f7-x86_64` | Oct 13, 2026 | [`1380902430`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1380902430) |
-| 🏷️ | `sha-5a320eaf-x86_64` | Oct 10, 2026 | [`1367194942`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1367194942) |
-| 🏷️ | `sha-5a320eaf` | Oct 10, 2026 | [`1367192590`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1367192590) |
-| 🏷️ | `sha-ccfde8f4` | Oct 10, 2026 | [`1366003534`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1366003534) |
-| 🏷️ | `sha-ccfde8f4-x86_64` | Oct 10, 2026 | [`1366001403`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1366001403) |
-| 🏷️ | `sha-cc8b877a` | Oct 10, 2026 | [`1365853811`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365853811) |
-| 🏷️ | `sha-cc8b877a-x86_64` | Oct 10, 2026 | [`1365846765`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365846765) |
-| 🏷️ | `sha-af4cda3a` | Oct 10, 2026 | [`1365597842`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365597842) |
-| 🏷️ | `sha-af4cda3a-x86_64` | Oct 10, 2026 | [`1365596691`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365596691) |
-| 🏷️ | `sha-82233937` | Oct 10, 2026 | [`1365568207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365568207) |
-| 🏷️ | `sha-82233937-x86_64` | Oct 10, 2026 | [`1365566207`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365566207) |
-| 🏷️ | `sha-17496fb1-x86_64` | Oct 10, 2026 | [`1365517982`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365517982) |
-| 🏷️ | `sha-17496fb1` | Oct 10, 2026 | [`1365516577`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365516577) |
-| 🏷️ | `sha-4334125a-x86_64` | Oct 10, 2026 | [`1365425897`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365425897) |
-| 🏷️ | `sha-4334125a` | Oct 10, 2026 | [`1365424573`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365424573) |
-| 🏷️ | `sha-eaa2990d` | Oct 10, 2026 | [`1365413716`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365413716) |
-| 🏷️ | `sha-1e39ffa3-x86_64` | Oct 10, 2026 | [`1365365446`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365365446) |
-| 🏷️ | `sha-1e39ffa3` | Oct 10, 2026 | [`1365359743`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1365359743) |
-| 🏷️ | `sha-b4b2c514` | Oct 10, 2026 | [`1364908186`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1364908186) |
-| 🏷️ | `sha-b4b2c514-x86_64` | Oct 10, 2026 | [`1364907311`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1364907311) |
-| 🏷️ | `sha-f452c714` | Oct 9, 2026 | [`1364102209`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1364102209) |
-| 🏷️ | `sha-f452c714-x86_64` | Oct 9, 2026 | [`1364101957`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1364101957) |
-| 🏷️ | `sha-ae74320a` | Oct 9, 2026 | [`1363787416`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1363787416) |
-| 🏷️ | `sha-ae74320a-x86_64` | Oct 9, 2026 | [`1363787235`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1363787235) |
-| 🏷️ | `sha-3c212b23-x86_64` | Oct 9, 2026 | [`1362353581`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1362353581) |
-| 🏷️ | `sha-3c212b23` | Oct 9, 2026 | [`1362351363`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1362351363) |
-| 🏷️ | `sha-213fb082-x86_64` | Oct 9, 2026 | [`1362089933`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1362089933) |
-| 🏷️ | `sha-213fb082` | Oct 9, 2026 | [`1362082708`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1362082708) |
-| 🏷️ | `sha-e91e56d2` | Oct 9, 2026 | [`1362062970`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1362062970) |
-| 🏷️ | `sha-e91e56d2-x86_64` | Oct 9, 2026 | [`1362056810`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1362056810) |
-| 🏷️ | `sha-87170ebe-x86_64` | Oct 9, 2026 | [`1361907400`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361907400) |
-| 🏷️ | `sha-87170ebe` | Oct 9, 2026 | [`1361904179`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361904179) |
-| 🏷️ | `sha-d3b34ac0` | Oct 9, 2026 | [`1361869792`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361869792) |
-| 🏷️ | `sha-4596d5ad-x86_64` | Oct 9, 2026 | [`1361392430`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361392430) |
-| 🏷️ | `sha-4596d5ad` | Oct 9, 2026 | [`1361387977`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361387977) |
-| 🏷️ | `sha-64975829` | Oct 9, 2026 | [`1361129728`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361129728) |
-| 🏷️ | `sha-64975829-x86_64` | Oct 9, 2026 | [`1361127944`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361127944) |
-| 🏷️ | `sha-88c71372-x86_64` | Oct 9, 2026 | [`1361068255`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361068255) |
-| 🏷️ | `sha-88c71372` | Oct 9, 2026 | [`1361067626`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1361067626) |
-| 🏷️ | `sha-ec8fdd9b-x86_64` | Oct 9, 2026 | [`1360858108`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360858108) |
-| 🏷️ | `sha-ec8fdd9b` | Oct 9, 2026 | [`1360856545`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360856545) |
-| 🏷️ | `sha-33151c9a-x86_64` | Oct 9, 2026 | [`1360767100`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360767100) |
-| 🏷️ | `sha-33151c9a` | Oct 9, 2026 | [`1360766145`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360766145) |
-| 🏷️ | `sha-7d2c95a3` | Oct 9, 2026 | [`1360658305`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360658305) |
-| 🏷️ | `sha-7d2c95a3-x86_64` | Oct 9, 2026 | [`1360658026`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360658026) |
-| 🏷️ | `sha-b0cc10c0-x86_64` | Oct 9, 2026 | [`1360612662`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360612662) |
-| 🏷️ | `sha-b0cc10c0` | Oct 9, 2026 | [`1360611645`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360611645) |
-| 🏷️ | `sha-e2ccf229` | Oct 9, 2026 | [`1360513301`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360513301) |
-| 🏷️ | `sha-e2ccf229-x86_64` | Oct 9, 2026 | [`1360511008`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360511008) |
-| 🏷️ | `sha-cd43a100` | Oct 9, 2026 | [`1360452990`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360452990) |
-| 🏷️ | `sha-cd43a100-x86_64` | Oct 9, 2026 | [`1360452839`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360452839) |
-| 🏷️ | `sha-6fad1891-x86_64` | Oct 9, 2026 | [`1360399691`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360399691) |
-| 🏷️ | `sha-6fad1891` | Oct 9, 2026 | [`1360398670`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1360398670) |
-| 🏷️ | `sha-df0a7fda` | Oct 8, 2026 | [`1358979370`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1358979370) |
-| 🏷️ | `sha-df0a7fda-x86_64` | Oct 8, 2026 | [`1358974467`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1358974467) |
-| 🏷️ | `sha-adde83a9-x86_64` | Oct 8, 2026 | [`1357313119`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1357313119) |
-| 🏷️ | `sha-adde83a9` | Oct 8, 2026 | [`1357312509`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1357312509) |
-| 🏷️ | `sha-ab7a7191` | Oct 8, 2026 | [`1356728373`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1356728373) |
-| 🏷️ | `sha-ab7a7191-x86_64` | Oct 8, 2026 | [`1356725682`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1356725682) |
-| 🏷️ | `sha-e6a74e46` | Oct 8, 2026 | [`1356465322`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1356465322) |
-| 🏷️ | `sha-e6a74e46-x86_64` | Oct 8, 2026 | [`1356462660`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1356462660) |
-| 🏷️ | `sha-d93bbd3e` | Oct 8, 2026 | [`1354325395`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1354325395) |
-| 🏷️ | `sha-d93bbd3e-x86_64` | Oct 8, 2026 | [`1354315353`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1354315353) |
-| 🏷️ | `sha-ea9a27f0` | Oct 7, 2026 | [`1353135930`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1353135930) |
-| 🏷️ | `sha-ea9a27f0-x86_64` | Oct 7, 2026 | [`1353134300`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1353134300) |
-| 🏷️ | `sha-e0894564` | Oct 7, 2026 | [`1352845877`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1352845877) |
-| 🏷️ | `sha-e0894564-x86_64` | Oct 7, 2026 | [`1352845332`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1352845332) |
-| 🏷️ | `sha-3fa2a6a9-x86_64` | Oct 7, 2026 | [`1351139724`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1351139724) |
-| 🏷️ | `sha-3fa2a6a9` | Oct 7, 2026 | [`1351139621`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1351139621) |
-| 🏷️ | `sha-b2c06fd0` | Oct 7, 2026 | [`1350713445`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1350713445) |
-| 🏷️ | `sha-b2c06fd0-x86_64` | Oct 7, 2026 | [`1350713176`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1350713176) |
-| 🏷️ | `sha-961d4047` | Oct 7, 2026 | [`1350551047`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1350551047) |
-| 🏷️ | `sha-961d4047-x86_64` | Oct 7, 2026 | [`1350548836`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1350548836) |
-| 🏷️ | `sha-c22b5d5f-x86_64` | Oct 7, 2026 | [`1349882684`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349882684) |
-| 🏷️ | `sha-c22b5d5f` | Oct 7, 2026 | [`1349881638`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349881638) |
-| 🏷️ | `sha-14649425-x86_64` | Oct 7, 2026 | [`1349832587`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349832587) |
-| 🏷️ | `sha-14649425` | Oct 7, 2026 | [`1349828794`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349828794) |
-| 🏷️ | `sha-94923383-x86_64` | Oct 7, 2026 | [`1349604299`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349604299) |
-| 🏷️ | `sha-94923383` | Oct 7, 2026 | [`1349603046`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349603046) |
-| 🏷️ | `sha-07d0aa8d` | Oct 7, 2026 | [`1349551051`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349551051) |
-| 🏷️ | `sha-07d0aa8d-x86_64` | Oct 7, 2026 | [`1349549605`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349549605) |
-| 🏷️ | `sha-934fb932-x86_64` | Oct 7, 2026 | [`1349506066`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349506066) |
-| 🏷️ | `sha-934fb932` | Oct 7, 2026 | [`1349504739`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1349504739) |
-| 🏷️ | `sha-dac09da6-x86_64` | Oct 6, 2026 | [`1347404283`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1347404283) |
-| 🏷️ | `sha-dac09da6` | Oct 6, 2026 | [`1347403419`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1347403419) |
-| 🏷️ | `sha-0e322dd2` | Oct 6, 2026 | [`1347356385`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1347356385) |
-| 🏷️ | `sha-0e322dd2-x86_64` | Oct 6, 2026 | [`1347355495`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1347355495) |
-| 🏷️ | `sha-072e6018-x86_64` | Oct 6, 2026 | [`1347314666`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1347314666) |
-| 🏷️ | `sha-072e6018` | Oct 6, 2026 | [`1347314420`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1347314420) |
-| 🏷️ | `sha-04c447e3-x86_64` | Oct 6, 2026 | [`1346149326`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1346149326) |
-| 🏷️ | `sha-04c447e3` | Oct 6, 2026 | [`1346148271`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1346148271) |
-| 🏷️ | `sha-dc10abbc` | Oct 6, 2026 | [`1345162326`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1345162326) |
-| 🏷️ | `sha-dc10abbc-x86_64` | Oct 6, 2026 | [`1345158648`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1345158648) |
-| 🏷️ | `sha-a9e91296-x86_64` | Oct 6, 2026 | [`1344985282`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344985282) |
-| 🏷️ | `sha-a9e91296` | Oct 6, 2026 | [`1344958070`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344958070) |
-| 🏷️ | `sha-47ef11f1` | Oct 6, 2026 | [`1344819260`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344819260) |
-| 🏷️ | `sha-47ef11f1-x86_64` | Oct 6, 2026 | [`1344817041`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344817041) |
-| 🏷️ | `sha-4c52d979-x86_64` | Oct 6, 2026 | [`1344611238`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344611238) |
-| 🏷️ | `sha-4c52d979` | Oct 6, 2026 | [`1344604913`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344604913) |
-| 🏷️ | `sha-ae0562d9` | Oct 6, 2026 | [`1344559006`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344559006) |
-| 🏷️ | `sha-ae0562d9-x86_64` | Oct 6, 2026 | [`1344557860`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344557860) |
-| 🏷️ | `sha-917c05d2` | Oct 6, 2026 | [`1344388048`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344388048) |
-| 🏷️ | `sha-917c05d2-x86_64` | Oct 6, 2026 | [`1344383245`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1344383245) |
-| 🏷️ | `sha-0df192b8` | Oct 6, 2026 | [`1343805752`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1343805752) |
-| 🏷️ | `sha-0df192b8-x86_64` | Oct 6, 2026 | [`1343802772`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1343802772) |
-| 🏷️ | `sha-82d4ba8f` | Oct 6, 2026 | [`1341830644`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341830644) |
-| 🏷️ | `sha-82d4ba8f-x86_64` | Oct 6, 2026 | [`1341827499`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341827499) |
-| 🏷️ | `sha-d25dce05` | Oct 6, 2026 | [`1341591667`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341591667) |
-| 🏷️ | `sha-d25dce05-x86_64` | Oct 6, 2026 | [`1341589500`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341589500) |
-| 🏷️ | `sha-f89b4e58-x86_64` | Oct 5, 2026 | [`1341348195`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341348195) |
-| 🏷️ | `sha-f89b4e58` | Oct 5, 2026 | [`1341347892`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341347892) |
-| 🏷️ | `sha-2bb9d54b` | Oct 5, 2026 | [`1341254186`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341254186) |
-| 🏷️ | `sha-2bb9d54b-x86_64` | Oct 5, 2026 | [`1341253429`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1341253429) |
-| 🏷️ | `sha-0e94ed41-x86_64` | Oct 5, 2026 | [`1340937522`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1340937522) |
-| 🏷️ | `sha-0e94ed41` | Oct 5, 2026 | [`1340937463`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1340937463) |
-| 🏷️ | `sha-76108005-x86_64` | Oct 5, 2026 | [`1340903856`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1340903856) |
-| 🏷️ | `sha-76108005` | Oct 5, 2026 | [`1340899553`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1340899553) |
-| ⚪ | *1968 untagged image layers* | | |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795609764`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1795609764) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795609669`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1795609669) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795609506`](https://github.com/users/diegonmarcos/packages/container/cloud-store/1795609506) |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp"><b>cloud-superapp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1986 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superapp"><b>cloud-superapp</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 2008 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-superapp:latest
@@ -33621,12 +33248,34 @@ docker pull ghcr.io/diegonmarcos/cloud-superapp:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.1-dev-x86_64` | Dec 17, 2026 | [`1787367527`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1787367527) |
+| 🏷️ | `v0.1.1-dev-x86_64` | Dec 18, 2026 | [`1796113352`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1796113352) |
+| 🏷️ | `sha-8ba4d72d-x86_64` | Dec 18, 2026 | [`1796113232`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1796113232) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1796113125`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1796113125) |
+| 🏷️ | `v0.1.1-dev` | Dec 18, 2026 | [`1796089089`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1796089089) |
+| 🏷️ | `sha-8ba4d72d` | Dec 18, 2026 | [`1796089026`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1796089026) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1796088934`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1796088934) |
+| 🏷️ | `sha-eba46076` | Dec 18, 2026 | [`1795435610`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1795435610) |
+| 🏷️ | `sha-eba46076-x86_64` | Dec 18, 2026 | [`1795408173`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1795408173) |
+| 🏷️ | `sha-481c8cf9-x86_64` | Dec 18, 2026 | [`1795063625`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1795063625) |
+| 🏷️ | `sha-481c8cf9` | Dec 18, 2026 | [`1795012700`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1795012700) |
+| 🏷️ | `sha-2857bb3a` | Dec 17, 2026 | [`1791062301`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1791062301) |
+| 🏷️ | `sha-2857bb3a-x86_64` | Dec 17, 2026 | [`1791058744`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1791058744) |
+| 🏷️ | `sha-6e8a9d5a-x86_64` | Dec 17, 2026 | [`1790513240`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1790513240) |
+| 🏷️ | `sha-6e8a9d5a` | Dec 17, 2026 | [`1790489936`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1790489936) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790359567`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1790359567) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790344846`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1790344846) |
+| 🏷️ | `sha-ff4bf0cb` | Dec 17, 2026 | [`1790128712`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1790128712) |
+| 🏷️ | `sha-ff4bf0cb-x86_64` | Dec 17, 2026 | [`1790127634`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1790127634) |
+| 🏷️ | `sha-6f5efd5f` | Dec 17, 2026 | [`1789966385`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789966385) |
+| 🏷️ | `sha-6f5efd5f-x86_64` | Dec 17, 2026 | [`1789933289`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789933289) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789594411`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789594411) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789528887`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789528887) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789365767`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789365767) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789339566`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789339566) |
+| 🏷️ | `sha-8410befb` | Dec 17, 2026 | [`1789087924`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789087924) |
+| 🏷️ | `sha-8410befb-x86_64` | Dec 17, 2026 | [`1789056784`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1789056784) |
 | 🏷️ | `sha-4ad5a46d-x86_64` | Dec 17, 2026 | [`1787367291`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1787367291) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1787367039`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1787367039) |
-| 🏷️ | `v0.1.1-dev` | Dec 17, 2026 | [`1787329353`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1787329353) |
 | 🏷️ | `sha-4ad5a46d` | Dec 17, 2026 | [`1787329212`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1787329212) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1787329101`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1787329101) |
 | 🏷️ | `sha-59df31b0` | Dec 16, 2026 | [`1781395477`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1781395477) |
 | 🏷️ | `sha-59df31b0-x86_64` | Dec 16, 2026 | [`1781387531`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1781387531) |
 | 🏷️ | `sha-74ea44b5` | Dec 16, 2026 | [`1781234985`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1781234985) |
@@ -35607,12 +35256,12 @@ docker pull ghcr.io/diegonmarcos/cloud-superapp:latest
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181926570`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1181926570) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181841859`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1181841859) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181840224`](https://github.com/users/diegonmarcos/packages/container/cloud-superapp/1181840224) |
-| ⚪ | *3478 untagged image layers* | | |
+| ⚪ | *3522 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superintel"><b>cloud-superintel</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 628 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-superintel"><b>cloud-superintel</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 645 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-superintel:latest
@@ -35620,11 +35269,28 @@ docker pull ghcr.io/diegonmarcos/cloud-superintel:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `sha-7cabdba8-x86_64` `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1785864499`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785864499) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1785864426`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785864426) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1785849193`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785849193) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795692204`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1795692204) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795692108`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1795692108) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795692007`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1795692007) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795589591`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1795589591) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795589368`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1795589368) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795589224`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1795589224) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794579632`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1794579632) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794514602`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1794514602) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794182060`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1794182060) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794177820`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1794177820) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790616133`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1790616133) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790571491`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1790571491) |
+| 🏷️ | `sha-8aa249bd` | Dec 17, 2026 | [`1790366205`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1790366205) |
+| 🏷️ | `sha-8aa249bd-x86_64` | Dec 17, 2026 | [`1790363655`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1790363655) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790318926`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1790318926) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790205122`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1790205122) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789438790`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1789438790) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789400153`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1789400153) |
+| 🏷️ | `sha-c809b7e7` | Dec 17, 2026 | [`1788432635`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1788432635) |
+| 🏷️ | `sha-c809b7e7-x86_64` | Dec 17, 2026 | [`1788424445`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1788424445) |
+| 🏷️ | `sha-7cabdba8-x86_64` | Dec 17, 2026 | [`1785864499`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785864499) |
 | 🏷️ | `sha-7cabdba8` | Dec 17, 2026 | [`1785849134`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785849134) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1785849051`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785849051) |
 | 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785714762`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785714762) |
 | 🏷️ | `sha-240cbcd4` | Dec 17, 2026 | [`1785685444`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1785685444) |
 | 🏷️ | `sha-8204ff8e-x86_64` | Dec 16, 2026 | [`1781352125`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1781352125) |
@@ -36248,12 +35914,12 @@ docker pull ghcr.io/diegonmarcos/cloud-superintel:latest
 | 🏷️ | `sha-5a66ee53` | Oct 24, 2026 | [`1440753108`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1440753108) |
 | 🏷️ | `sha-6783b9a0-x86_64` | Oct 24, 2026 | [`1440686126`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1440686126) |
 | 🏷️ | `sha-6783b9a0` | Oct 24, 2026 | [`1440685219`](https://github.com/users/diegonmarcos/packages/container/cloud-superintel/1440685219) |
-| ⚪ | *1144 untagged image layers* | | |
+| ⚪ | *1174 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-tasks"><b>cloud-tasks</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 840 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-tasks"><b>cloud-tasks</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 853 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-tasks:latest
@@ -36261,12 +35927,25 @@ docker pull ghcr.io/diegonmarcos/cloud-tasks:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.3.0-dev-x86_64` | Dec 17, 2026 | [`1788244178`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1788244178) |
+| 🏷️ | `v0.3.0-dev-x86_64` | Dec 18, 2026 | [`1795636253`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1795636253) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795636120`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1795636120) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795636005`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1795636005) |
+| 🏷️ | `sha-32142e21` `v0.3.0-dev` | Dec 18, 2026 | [`1795634245`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1795634245) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795634161`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1795634161) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794544255`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1794544255) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794540379`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1794540379) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794225174`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1794225174) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794185296`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1794185296) |
+| 🏷️ | `sha-3e9ed372-x86_64` | Dec 17, 2026 | [`1790845207`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1790845207) |
+| 🏷️ | `sha-3e9ed372` | Dec 17, 2026 | [`1790821730`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1790821730) |
+| 🏷️ | `sha-c5a191e0` | Dec 17, 2026 | [`1790755772`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1790755772) |
+| 🏷️ | `sha-c5a191e0-x86_64` | Dec 17, 2026 | [`1790701055`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1790701055) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790159158`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1790159158) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790151777`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1790151777) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789560680`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1789560680) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789542686`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1789542686) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788244055`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1788244055) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788243780`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1788243780) |
-| 🏷️ | `v0.3.0-dev` | Dec 17, 2026 | [`1788231979`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1788231979) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788231735`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1788231735) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788231599`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1788231599) |
 | 🏷️ | `sha-34b418b3` | Dec 17, 2026 | [`1786070460`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1786070460) |
 | 🏷️ | `sha-34b418b3-x86_64` | Dec 17, 2026 | [`1786053345`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1786053345) |
 | 🏷️ | `sha-2fe3761e-x86_64` | Dec 17, 2026 | [`1785825005`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1785825005) |
@@ -37101,12 +36780,12 @@ docker pull ghcr.io/diegonmarcos/cloud-tasks:latest
 | 🏷️ | `sha-b6c4111a` | Oct 14, 2026 | [`1383911474`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1383911474) |
 | 🏷️ | `sha-eceb9f82` | Oct 14, 2026 | [`1383742201`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1383742201) |
 | 🏷️ | `sha-eceb9f82-x86_64` | Oct 14, 2026 | [`1383739865`](https://github.com/users/diegonmarcos/packages/container/cloud-tasks/1383739865) |
-| ⚪ | *1519 untagged image layers* | | |
+| ⚪ | *1546 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-terminal"><b>cloud-terminal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 287 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-terminal"><b>cloud-terminal</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 295 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-terminal:latest
@@ -37114,8 +36793,16 @@ docker pull ghcr.io/diegonmarcos/cloud-terminal:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795861473`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1795861473) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795861338`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1795861338) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794377554`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1794377554) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794167200`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1794167200) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790752510`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1790752510) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790398517`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1790398517) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789748794`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1789748794) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789557063`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1789557063) |
+| 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788386816`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1788386816) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1788031712`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1788031712) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788031435`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1788031435) |
 | 🏷️ | `sha-7f93bd1e` | Dec 17, 2026 | [`1785870040`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1785870040) |
 | 🏷️ | `sha-8204ff8e` | Dec 16, 2026 | [`1781529710`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1781529710) |
 | 🏷️ | `sha-a1110a5e` | Dec 16, 2026 | [`1778761489`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1778761489) |
@@ -37401,12 +37088,12 @@ docker pull ghcr.io/diegonmarcos/cloud-terminal:latest
 | 🏷️ | `sha-a430dd0c` | Sep 10, 2026 | [`1232716840`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1232716840) |
 | 🏷️ | `sha-dca13ded` | Sep 5, 2026 | [`1213350205`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1213350205) |
 | 🏷️ | `sha-b2171d69` | Sep 2, 2026 | [`1199777364`](https://github.com/users/diegonmarcos/packages/container/cloud-terminal/1199777364) |
-| ⚪ | *285 untagged image layers* | | |
+| ⚪ | *293 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-tools-small-llms"><b>cloud-tools-small-llms</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 678 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-tools-small-llms"><b>cloud-tools-small-llms</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 690 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-tools-small-llms:latest
@@ -37414,12 +37101,24 @@ docker pull ghcr.io/diegonmarcos/cloud-tools-small-llms:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788237425`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788237425) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795596385`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1795596385) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795596152`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1795596152) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795596029`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1795596029) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795584677`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1795584677) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795584593`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1795584593) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795584525`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1795584525) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794545639`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1794545639) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794535227`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1794535227) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794218791`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1794218791) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794198302`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1794198302) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790604190`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1790604190) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790565477`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1790565477) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790210023`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1790210023) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790185044`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1790185044) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789489405`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1789489405) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789439011`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1789439011) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788237267`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788237267) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788237045`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788237045) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788143540`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788143540) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788143425`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788143425) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788143337`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788143337) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788054238`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1788054238) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1787931967`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1787931967) |
 | 🏷️ | `sha-240cbcd4-x86_64` | Dec 17, 2026 | [`1785694048`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1785694048) |
@@ -38092,12 +37791,12 @@ docker pull ghcr.io/diegonmarcos/cloud-tools-small-llms:latest
 | 🏷️ | `sha-7fafd75b` | Oct 13, 2026 | [`1381731984`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1381731984) |
 | 🏷️ | `sha-c881540a-x86_64` | Oct 13, 2026 | [`1381089314`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1381089314) |
 | 🏷️ | `sha-c881540a` | Oct 13, 2026 | [`1381088332`](https://github.com/users/diegonmarcos/packages/container/cloud-tools-small-llms/1381088332) |
-| ⚪ | *1219 untagged image layers* | | |
+| ⚪ | *1241 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-unix-termux-boot"><b>cloud-unix-termux-boot</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 12 days ago · 27 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-unix-termux-boot"><b>cloud-unix-termux-boot</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 13 days ago · 27 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-unix-termux-boot:latest
@@ -38137,7 +37836,7 @@ docker pull ghcr.io/diegonmarcos/cloud-unix-termux-boot:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault"><b>cloud-vault</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1006 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-vault"><b>cloud-vault</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1020 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-vault:latest
@@ -38145,12 +37844,26 @@ docker pull ghcr.io/diegonmarcos/cloud-vault:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788282413`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1788282413) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795623884`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1795623884) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795623798`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1795623798) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795623706`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1795623706) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795623558`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1795623558) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795623419`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1795623419) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795623308`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1795623308) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794307172`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1794307172) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794306882`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1794306882) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794072871`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1794072871) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794072562`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1794072562) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790637917`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1790637917) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790637497`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1790637497) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790224522`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1790224522) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790224173`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1790224173) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789662546`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1789662546) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789662093`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1789662093) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789428555`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1789428555) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789428087`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1789428087) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788282279`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1788282279) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788282172`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1788282172) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788281982`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1788281982) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788281784`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1788281784) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788281673`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1788281673) |
 | 🏷️ | `sha-5fb71df3-x86_64` | Dec 17, 2026 | [`1787812687`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1787812687) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787812239`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1787812239) |
 | 🏷️ | `sha-370dd188-x86_64` | Dec 17, 2026 | [`1787306749`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1787306749) |
@@ -39151,12 +38864,12 @@ docker pull ghcr.io/diegonmarcos/cloud-vault:latest
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181941475`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1181941475) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181854013`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1181854013) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181853935`](https://github.com/users/diegonmarcos/packages/container/cloud-vault/1181853935) |
-| ⚪ | *1671 untagged image layers* | | |
+| ⚪ | *1697 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-wallet"><b>cloud-wallet</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1133 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-wallet"><b>cloud-wallet</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 1148 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-wallet:latest
@@ -39164,12 +38877,27 @@ docker pull ghcr.io/diegonmarcos/cloud-wallet:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788212008`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788212008) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795677796`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1795677796) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795677720`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1795677720) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795649185`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1795649185) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795649089`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1795649089) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795648877`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1795648877) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794485279`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1794485279) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794477168`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1794477168) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794231379`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1794231379) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794224307`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1794224307) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794089880`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1794089880) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794073557`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1794073557) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790612356`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1790612356) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790553262`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1790553262) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790218479`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1790218479) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790191274`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1790191274) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789506719`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1789506719) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789411540`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1789411540) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789238770`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1789238770) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789224597`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1789224597) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788211749`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788211749) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788211574`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788211574) |
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788163924`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788163924) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788163814`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788163814) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788163694`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788163694) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788118487`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788118487) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788099445`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1788099445) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1787952942`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1787952942) |
@@ -40297,7 +40025,7 @@ docker pull ghcr.io/diegonmarcos/cloud-wallet:latest
 | 🏷️ | `sha-af6767fd` | Aug 28, 2026 | [`1181916048`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1181916048) |
 | 🏷️ | `sha-fab52ec0-x86_64` | Aug 28, 2026 | [`1181830751`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1181830751) |
 | 🏷️ | `sha-fab52ec0` | Aug 28, 2026 | [`1181830292`](https://github.com/users/diegonmarcos/packages/container/cloud-wallet/1181830292) |
-| ⚪ | *1947 untagged image layers* | | |
+| ⚪ | *1978 untagged image layers* | | |
 
 </details>
 
@@ -40395,7 +40123,7 @@ docker pull ghcr.io/diegonmarcos/cloud-webserver:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-wiki"><b>cloud-wiki</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 261 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cloud-wiki"><b>cloud-wiki</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 280 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cloud-wiki:latest
@@ -40403,12 +40131,31 @@ docker pull ghcr.io/diegonmarcos/cloud-wiki:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788160315`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788160315) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795641856`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1795641856) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795641763`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1795641763) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795554538`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1795554538) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795554446`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1795554446) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795554363`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1795554363) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794478567`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1794478567) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794475618`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1794475618) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794243273`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1794243273) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794162121`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1794162121) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794087268`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1794087268) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1794018691`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1794018691) |
+| 🏷️ | `sha-10de974b-x86_64` | Dec 18, 2026 | [`1793967370`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1793967370) |
+| 🏷️ | `sha-10de974b` | Dec 18, 2026 | [`1793967200`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1793967200) |
+| 🏷️ | `sha-4f108065-x86_64` | Dec 18, 2026 | [`1793945650`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1793945650) |
+| 🏷️ | `sha-4f108065` | Dec 18, 2026 | [`1793945097`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1793945097) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790579582`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1790579582) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790575894`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1790575894) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790228891`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1790228891) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790175479`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1790175479) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789530893`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1789530893) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789528752`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1789528752) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789373484`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1789373484) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789275799`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1789275799) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788160169`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788160169) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788160022`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788160022) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788100490`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788100490) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788100344`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788100344) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788100243`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788100243) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788032095`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788032095) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788010744`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1788010744) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787877375`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1787877375) |
@@ -40664,7 +40411,7 @@ docker pull ghcr.io/diegonmarcos/cloud-wiki:latest
 | 🏷️ | `sha-9e8bbbf9-x86_64` | Nov 17, 2026 | [`1585020902`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1585020902) |
 | 🏷️ | `sha-a1cb7316-x86_64` | Nov 17, 2026 | [`1584877333`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1584877333) |
 | 🏷️ | `sha-a1cb7316` | Nov 17, 2026 | [`1584864012`](https://github.com/users/diegonmarcos/packages/container/cloud-wiki/1584864012) |
-| ⚪ | *502 untagged image layers* | | |
+| ⚪ | *541 untagged image layers* | | |
 
 </details>
 
@@ -41262,7 +41009,7 @@ docker pull ghcr.io/diegonmarcos/cloud-writer:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hardtech-biomed"><b>hardtech-biomed</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 118 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hardtech-biomed"><b>hardtech-biomed</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 135 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hardtech-biomed:latest
@@ -41270,11 +41017,28 @@ docker pull ghcr.io/diegonmarcos/hardtech-biomed:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788211656`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788211656) |
+| 🏷️ | `v0.1.0-dev` | Dec 18, 2026 | [`1795723603`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1795723603) |
+| 🏷️ | `sha-32142e21` | Dec 18, 2026 | [`1795723539`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1795723539) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795723422`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1795723422) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795693266`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1795693266) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795693195`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1795693195) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795693134`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1795693134) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794495658`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1794495658) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794495478`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1794495478) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794210781`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1794210781) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794200892`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1794200892) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1793995981`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1793995981) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1793995188`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1793995188) |
+| 🏷️ | `sha-c5a191e0-x86_64` | Dec 17, 2026 | [`1790716493`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1790716493) |
+| 🏷️ | `sha-c5a191e0` | Dec 17, 2026 | [`1790696972`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1790696972) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790154062`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1790154062) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790149518`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1790149518) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789387376`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1789387376) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789386618`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1789386618) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789244792`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1789244792) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789243868`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1789243868) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788211540`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788211540) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788211407`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788211407) |
-| 🏷️ | `sha-e8829d7c-x86_64` `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788200229`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788200229) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788200109`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788200109) |
+| 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788200229`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788200229) |
 | 🏷️ | `sha-edf00643-x86_64` | Dec 17, 2026 | [`1788073718`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788073718) |
 | 🏷️ | `sha-edf00643` | Dec 17, 2026 | [`1788048690`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1788048690) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787942282`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1787942282) |
@@ -41388,12 +41152,12 @@ docker pull ghcr.io/diegonmarcos/hardtech-biomed:latest
 | 🏷️ | `sha-80fe9449-x86_64` | Nov 17, 2026 | [`1584699170`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1584699170) |
 | 🏷️ | `sha-9c883760-x86_64` | Nov 17, 2026 | [`1584598781`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1584598781) |
 | 🏷️ | `sha-9c883760` | Nov 17, 2026 | [`1584579615`](https://github.com/users/diegonmarcos/packages/container/hardtech-biomed/1584579615) |
-| ⚪ | *219 untagged image layers* | | |
+| ⚪ | *248 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hardtech-cad"><b>hardtech-cad</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 560 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hardtech-cad"><b>hardtech-cad</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published today · 575 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hardtech-cad:latest
@@ -41401,12 +41165,27 @@ docker pull ghcr.io/diegonmarcos/hardtech-cad:latest
 
 | | Tag | Published | Digest |
 |:---|:---|:---|:---|
-| 🏷️ | `v0.1.0-dev` | Dec 17, 2026 | [`1788096559`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788096559) |
+| 🏷️ | `sha-32142e21` `v0.1.0-dev` | Dec 18, 2026 | [`1795619127`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1795619127) |
+| 🟢 | `latest` | Dec 18, 2026 | [`1795619040`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1795619040) |
+| 🏷️ | `v0.1.0-dev-x86_64` | Dec 18, 2026 | [`1795564980`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1795564980) |
+| 🏷️ | `sha-32142e21-x86_64` | Dec 18, 2026 | [`1795564853`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1795564853) |
+| 🏷️ | `latest-x86_64` | Dec 18, 2026 | [`1795564751`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1795564751) |
+| 🏷️ | `sha-bf86dc13-x86_64` | Dec 18, 2026 | [`1794532680`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1794532680) |
+| 🏷️ | `sha-bf86dc13` | Dec 18, 2026 | [`1794530906`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1794530906) |
+| 🏷️ | `sha-9990a184-x86_64` | Dec 18, 2026 | [`1794170005`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1794170005) |
+| 🏷️ | `sha-9990a184` | Dec 18, 2026 | [`1794168109`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1794168109) |
+| 🏷️ | `sha-50a610ed-x86_64` | Dec 18, 2026 | [`1794026043`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1794026043) |
+| 🏷️ | `sha-50a610ed` | Dec 18, 2026 | [`1793981940`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1793981940) |
+| 🏷️ | `sha-a585c6ed` | Dec 17, 2026 | [`1790576478`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1790576478) |
+| 🏷️ | `sha-a585c6ed-x86_64` | Dec 17, 2026 | [`1790573598`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1790573598) |
+| 🏷️ | `sha-2d2d2ca6-x86_64` | Dec 17, 2026 | [`1790153485`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1790153485) |
+| 🏷️ | `sha-2d2d2ca6` | Dec 17, 2026 | [`1790146307`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1790146307) |
+| 🏷️ | `sha-8b31ac12-x86_64` | Dec 17, 2026 | [`1789554062`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1789554062) |
+| 🏷️ | `sha-8b31ac12` | Dec 17, 2026 | [`1789473581`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1789473581) |
+| 🏷️ | `sha-bd53d4ab-x86_64` | Dec 17, 2026 | [`1789359782`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1789359782) |
+| 🏷️ | `sha-bd53d4ab` | Dec 17, 2026 | [`1789336156`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1789336156) |
 | 🏷️ | `sha-e8829d7c` | Dec 17, 2026 | [`1788096452`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788096452) |
-| 🟢 | `latest` | Dec 17, 2026 | [`1788096353`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788096353) |
-| 🏷️ | `v0.1.0-dev-x86_64` | Dec 17, 2026 | [`1788093500`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788093500) |
 | 🏷️ | `sha-e8829d7c-x86_64` | Dec 17, 2026 | [`1788093362`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788093362) |
-| 🏷️ | `latest-x86_64` | Dec 17, 2026 | [`1788093097`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788093097) |
 | 🏷️ | `sha-1fa03076` | Dec 17, 2026 | [`1788002472`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1788002472) |
 | 🏷️ | `sha-1fa03076-x86_64` | Dec 17, 2026 | [`1787987781`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1787987781) |
 | 🏷️ | `sha-5fb71df3` | Dec 17, 2026 | [`1787849024`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1787849024) |
@@ -41961,12 +41740,12 @@ docker pull ghcr.io/diegonmarcos/hardtech-cad:latest
 | 🏷️ | `sha-b3adeae9-x86_64` | Oct 30, 2026 | [`1475771532`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1475771532) |
 | 🏷️ | `sha-07bbd66c` | Oct 30, 2026 | [`1474676065`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1474676065) |
 | 🏷️ | `sha-07bbd66c-x86_64` | Oct 30, 2026 | [`1474665961`](https://github.com/users/diegonmarcos/packages/container/hardtech-cad/1474665961) |
-| ⚪ | *1018 untagged image layers* | | |
+| ⚪ | *1048 untagged image layers* | | |
 
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hardtech-sim2real"><b>hardtech-sim2real</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 335 tags</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/hardtech-sim2real"><b>hardtech-sim2real</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 1 month ago · 335 tags</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/hardtech-sim2real:latest
@@ -42318,7 +42097,7 @@ docker pull ghcr.io/diegonmarcos/hardtech-sim2real:latest
 ### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-containers">cloudy-u-containers</a> &nbsp;<sup>6 packages · 2.14 GB</sup>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal-api-cloudrun"><b>capital-stack-finterminal-api-cloudrun</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 2 tags · linux/amd64 · 36.3 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/capital-stack-finterminal-api-cloudrun"><b>capital-stack-finterminal-api-cloudrun</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 1 month ago · 2 tags · linux/amd64 · 36.3 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/capital-stack-finterminal-api-cloudrun:latest
@@ -42389,7 +42168,7 @@ docker pull ghcr.io/diegonmarcos/languagetool-cloudrun:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/scrappers-api-cloudrun"><b>scrappers-api-cloudrun</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 2 tags · linux/amd64 · 285.7 MB · port 3020</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/scrappers-api-cloudrun"><b>scrappers-api-cloudrun</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 1 month ago · 2 tags · linux/amd64 · 285.7 MB · port 3020</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/scrappers-api-cloudrun:latest
@@ -42436,7 +42215,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cg-galaxy:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-leaf.y"><b>cgc-db-cloud-me-pub-profiles-leaf.y</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 18 days ago · 1 tags · linux/amd64 · 7.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-leaf.y"><b>cgc-db-cloud-me-pub-profiles-leaf.y</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 19 days ago · 1 tags · linux/amd64 · 7.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-leaf.y:latest
@@ -42450,7 +42229,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-leaf.y:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-lnktree"><b>cgc-db-cloud-me-pub-profiles-lnktree</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 11 days ago · 1 tags · linux/amd64 · 22.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-lnktree"><b>cgc-db-cloud-me-pub-profiles-lnktree</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 12 days ago · 1 tags · linux/amd64 · 22.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-lnktree:latest
@@ -42464,7 +42243,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-lnktree:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-nexus.z"><b>cgc-db-cloud-me-pub-profiles-nexus.z</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 18 days ago · 1 tags · linux/amd64 · 5.4 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-nexus.z"><b>cgc-db-cloud-me-pub-profiles-nexus.z</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 19 days ago · 1 tags · linux/amd64 · 5.4 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-nexus.z:latest
@@ -42478,7 +42257,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-nexus.z:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-prf-prs"><b>cgc-db-cloud-me-pub-profiles-prf-prs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 34.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-profiles-prf-prs"><b>cgc-db-cloud-me-pub-profiles-prf-prs</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 34.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-prf-prs:latest
@@ -42506,7 +42285,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-profiles-stark.x:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-shared"><b>cgc-db-cloud-me-pub-shared</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 18 days ago · 1 tags · linux/amd64 · 20.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloud-me-pub-shared"><b>cgc-db-cloud-me-pub-shared</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 19 days ago · 1 tags · linux/amd64 · 20.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-shared:latest
@@ -42520,7 +42299,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloud-me-pub-shared:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps"><b>cgc-db-cloudy-h-webapps</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 27 days ago · 1 tags · linux/amd64 · 44.9 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps"><b>cgc-db-cloudy-h-webapps</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 1 tags · linux/amd64 · 44.9 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps:latest
@@ -42534,7 +42313,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-2"><b>cgc-db-cloudy-h-webapps-2</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 27 days ago · 1 tags · linux/amd64 · 43.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-h-webapps-2"><b>cgc-db-cloudy-h-webapps-2</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 1 tags · linux/amd64 · 43.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps-2:latest
@@ -42548,7 +42327,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-h-webapps-2:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-t-infra"><b>cgc-db-cloudy-t-infra</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 78.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-t-infra"><b>cgc-db-cloudy-t-infra</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 78.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-t-infra:latest
@@ -42562,7 +42341,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-t-infra:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-android"><b>cgc-db-cloudy-u-android</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 1.33 GB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-android"><b>cgc-db-cloudy-u-android</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 1.33 GB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-android:latest
@@ -42576,7 +42355,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-android:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers"><b>cgc-db-cloudy-u-containers</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 320.8 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers"><b>cgc-db-cloudy-u-containers</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 320.8 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-containers:latest
@@ -42590,7 +42369,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-containers:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers_cgc"><b>cgc-db-cloudy-u-containers_cgc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 7.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-containers_cgc"><b>cgc-db-cloudy-u-containers_cgc</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 7.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-containers_cgc:latest
@@ -42604,7 +42383,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-containers_cgc:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-desktop"><b>cgc-db-cloudy-u-desktop</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 18 days ago · 1 tags · linux/amd64 · 46.7 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-desktop"><b>cgc-db-cloudy-u-desktop</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 19 days ago · 1 tags · linux/amd64 · 46.7 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-desktop:latest
@@ -42618,7 +42397,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-desktop:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-linux"><b>cgc-db-cloudy-u-linux</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 144.1 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-cloudy-u-linux"><b>cgc-db-cloudy-u-linux</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 144.1 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-linux:latest
@@ -42632,7 +42411,7 @@ docker pull ghcr.io/diegonmarcos/cgc-db-cloudy-u-linux:latest
 </details>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-git-repos-master"><b>cgc-db-git-repos-master</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 3 days ago · 1 tags · linux/amd64 · 86.2 MB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/cgc-db-git-repos-master"><b>cgc-db-git-repos-master</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 4 days ago · 1 tags · linux/amd64 · 86.2 MB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/cgc-db-git-repos-master:latest
@@ -50125,7 +49904,7 @@ docker pull ghcr.io/diegonmarcos/waydroid-container:latest
 ### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-linux">cloudy-u-linux</a> &nbsp;<sup>2 packages · 847 KB</sup>
 
 <details>
-<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-watchdog-server"><b>c3-watchdog-server</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 28 days ago · 5 tags · linux/amd64, linux/arm64 · 429 KB</sub></summary>
+<summary>📦 <a href="https://github.com/users/diegonmarcos/packages/container/package/c3-watchdog-server"><b>c3-watchdog-server</b></a> &nbsp;<img src="https://img.shields.io/badge/Public-gray?style=flat-square" alt="Public" height="18"> &nbsp;<sub>Published 29 days ago · 5 tags · linux/amd64, linux/arm64 · 429 KB</sub></summary>
 
 ```bash
 docker pull ghcr.io/diegonmarcos/c3-watchdog-server:latest
@@ -50162,4 +49941,4 @@ docker pull ghcr.io/diegonmarcos/my-watchdog:latest
 
 ---
 
-<sub>Auto-generated from GHCR API · <code>ghrc/src/fetch.ts</code> + <code>ghrc/src/generate-md.ts</code> · Dec 17, 2026</sub>
+<sub>Auto-generated from GHCR API · <code>ghrc/src/fetch.ts</code> + <code>ghrc/src/generate-md.ts</code> · Dec 18, 2026</sub>
