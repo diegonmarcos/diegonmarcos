@@ -3,7 +3,7 @@
   <a href="releases-byrepo.md"><img src="https://img.shields.io/badge/%F0%9F%93%81%20By%20Repo-30363d?style=for-the-badge" alt="By Repo" height="28"></a>
 </p>
 
-<p align="center"><sub><b>1861</b> releases · <b>63,106</b> downloads</sub></p>
+<p align="center"><sub><b>1861</b> releases · <b>82,901</b> downloads</sub></p>
 
 ```
         ╔══════════════════════════════════════════════════╗
@@ -43,7 +43,7 @@
 ### 📁 <a href="https://github.com/diegonmarcos/cloud-me-pvt-configs/releases">cloud-me-pvt-configs</a> &nbsp;<sup>2 releases · 0 downloads</sup>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloud-me-pvt-configs/releases/tag/buro-packs-20261214-ca8b7cc"><b>Buro packs ca8b7cc</b></a> &nbsp;<code>buro-packs-20261214-ca8b7cc</code> &nbsp;<sub>Published 13 days ago · 3 assets</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloud-me-pvt-configs/releases/tag/buro-packs-20261214-ca8b7cc"><b>Buro packs ca8b7cc</b></a> &nbsp;<code>buro-packs-20261214-ca8b7cc</code> &nbsp;<sub>Published 14 days ago · 3 assets</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -56,7 +56,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloud-me-pvt-configs/releases/tag/buro-packs-20261214-5219f4c"><b>Buro packs 5219f4c</b></a> &nbsp;<code>buro-packs-20261214-5219f4c</code> &nbsp;<sub>Published 13 days ago · 3 assets</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloud-me-pvt-configs/releases/tag/buro-packs-20261214-5219f4c"><b>Buro packs 5219f4c</b></a> &nbsp;<code>buro-packs-20261214-5219f4c</code> &nbsp;<sub>Published 14 days ago · 3 assets</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -73,7 +73,7 @@
 ### 📁 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases">cloudy-t-infra</a> &nbsp;<sup>9 releases · 54 downloads</sup>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-e165234d8152"><b>vm-pilotd-e165234d8152</b></a> &nbsp;<code>vm-pilotd-e165234d8152</code> &nbsp;<sub>Published 2 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-e165234d8152"><b>vm-pilotd-e165234d8152</b></a> &nbsp;<code>vm-pilotd-e165234d8152</code> &nbsp;<sub>Published 3 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -87,7 +87,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-932db1c561e4"><b>vm-pilotd-932db1c561e4</b></a> &nbsp;<code>vm-pilotd-932db1c561e4</code> &nbsp;<sub>Published 2 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-932db1c561e4"><b>vm-pilotd-932db1c561e4</b></a> &nbsp;<code>vm-pilotd-932db1c561e4</code> &nbsp;<sub>Published 3 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -101,7 +101,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-5c76ffe2753d"><b>vm-pilotd-5c76ffe2753d</b></a> &nbsp;<code>vm-pilotd-5c76ffe2753d</code> &nbsp;<sub>Published 2 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-5c76ffe2753d"><b>vm-pilotd-5c76ffe2753d</b></a> &nbsp;<code>vm-pilotd-5c76ffe2753d</code> &nbsp;<sub>Published 3 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -115,7 +115,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-3ab94d1deb8a"><b>vm-pilotd-3ab94d1deb8a</b></a> &nbsp;<code>vm-pilotd-3ab94d1deb8a</code> &nbsp;<sub>Published yesterday · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-3ab94d1deb8a"><b>vm-pilotd-3ab94d1deb8a</b></a> &nbsp;<code>vm-pilotd-3ab94d1deb8a</code> &nbsp;<sub>Published 3 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -129,7 +129,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-e8b8bfdec470"><b>vm-pilotd-e8b8bfdec470</b></a> &nbsp;<code>vm-pilotd-e8b8bfdec470</code> &nbsp;<sub>Published 3 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-e8b8bfdec470"><b>vm-pilotd-e8b8bfdec470</b></a> &nbsp;<code>vm-pilotd-e8b8bfdec470</code> &nbsp;<sub>Published 4 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -143,7 +143,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-2a66c0a1573b"><b>vm-pilotd-2a66c0a1573b</b></a> &nbsp;<code>vm-pilotd-2a66c0a1573b</code> &nbsp;<sub>Published 10 days ago · 4 assets · 10 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-2a66c0a1573b"><b>vm-pilotd-2a66c0a1573b</b></a> &nbsp;<code>vm-pilotd-2a66c0a1573b</code> &nbsp;<sub>Published 11 days ago · 4 assets · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -157,7 +157,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-855abb9decd3"><b>vm-pilotd-855abb9decd3</b></a> &nbsp;<code>vm-pilotd-855abb9decd3</code> &nbsp;<sub>Published 13 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-855abb9decd3"><b>vm-pilotd-855abb9decd3</b></a> &nbsp;<code>vm-pilotd-855abb9decd3</code> &nbsp;<sub>Published 14 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -171,7 +171,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-139afffd406f"><b>vm-pilotd-139afffd406f</b></a> &nbsp;<code>vm-pilotd-139afffd406f</code> &nbsp;<sub>Published 14 days ago · 4 assets · 10 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-t-infra/releases/tag/vm-pilotd-139afffd406f"><b>vm-pilotd-139afffd406f</b></a> &nbsp;<code>vm-pilotd-139afffd406f</code> &nbsp;<sub>Published 16 days ago · 4 assets · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -200,24 +200,24 @@
 
 ---
 
-### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases">cloudy-u-android</a> &nbsp;<sup>1813 releases · 58,420 downloads</sup>
+### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases">cloudy-u-android</a> &nbsp;<sup>1813 releases · 78,209 downloads</sup>
 
 <details>
-<summary>📝 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/untagged-c9d6a2d65a0f38d5edd0"><b>Cloud Mail · 20261217.151926</b></a> &nbsp;<code>cloud-comms-mail-20261217.151926</code> &nbsp;<sub>Published 9 days ago · 0 assets · draft</sub></summary>
+<summary>📝 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/untagged-c9d6a2d65a0f38d5edd0"><b>Cloud Mail · 20261217.151926</b></a> &nbsp;<code>cloud-comms-mail-20261217.151926</code> &nbsp;<sub>Published 11 days ago · 0 assets · draft</sub></summary>
 
 *No binary assets — source archives only.*
 
 </details>
 
 <details>
-<summary>📝 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/untagged-d47dcd31faaa291eda47"><b>Cloud Chat · 20261217.151926</b></a> &nbsp;<code>cloud-comms-chat-20261217.151926</code> &nbsp;<sub>Published 9 days ago · 0 assets · draft</sub></summary>
+<summary>📝 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/untagged-d47dcd31faaa291eda47"><b>Cloud Chat · 20261217.151926</b></a> &nbsp;<code>cloud-comms-chat-20261217.151926</code> &nbsp;<sub>Published 11 days ago · 0 assets · draft</sub></summary>
 
 *No binary assets — source archives only.*
 
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261226.013916"><b>firestack netstack aar firestack-aar-20261226.013916</b></a> &nbsp;<code>firestack-aar-20261226.013916</code> &nbsp;<sub>Published yesterday · 2 assets · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261226.013916"><b>firestack netstack aar firestack-aar-20261226.013916</b></a> &nbsp;<code>firestack-aar-20261226.013916</code> &nbsp;<sub>Published 2 days ago · 2 assets · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -229,7 +229,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261226.025034"><b>Cloud Matrix · 20261226.025034</b></a> &nbsp;<code>cloud-comms-matrix-20261226.025034</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261226.025034"><b>Cloud Matrix · 20261226.025034</b></a> &nbsp;<code>cloud-comms-matrix-20261226.025034</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -240,7 +240,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261226.072213"><b>Cloud Mail · 20261226.072213</b></a> &nbsp;<code>cloud-comms-mail-20261226.072213</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261226.072213"><b>Cloud Mail · 20261226.072213</b></a> &nbsp;<code>cloud-comms-mail-20261226.072213</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -251,7 +251,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261226.025034"><b>Cloud Mail · 20261226.025034</b></a> &nbsp;<code>cloud-comms-mail-20261226.025034</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261226.025034"><b>Cloud Mail · 20261226.025034</b></a> &nbsp;<code>cloud-comms-mail-20261226.025034</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -262,7 +262,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.102007"><b>Cloud Dialer · 20261226.102007</b></a> &nbsp;<code>cloud-comms-dialer-20261226.102007</code> &nbsp;<sub>Published yesterday · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.102007"><b>Cloud Dialer · 20261226.102007</b></a> &nbsp;<code>cloud-comms-dialer-20261226.102007</code> &nbsp;<sub>Published 2 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -273,7 +273,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.100649"><b>Cloud Dialer · 20261226.100649</b></a> &nbsp;<code>cloud-comms-dialer-20261226.100649</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.100649"><b>Cloud Dialer · 20261226.100649</b></a> &nbsp;<code>cloud-comms-dialer-20261226.100649</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -284,7 +284,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.064356"><b>Cloud Dialer · 20261226.064356</b></a> &nbsp;<code>cloud-comms-dialer-20261226.064356</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.064356"><b>Cloud Dialer · 20261226.064356</b></a> &nbsp;<code>cloud-comms-dialer-20261226.064356</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -295,7 +295,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.025034"><b>Cloud Dialer · 20261226.025034</b></a> &nbsp;<code>cloud-comms-dialer-20261226.025034</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261226.025034"><b>Cloud Dialer · 20261226.025034</b></a> &nbsp;<code>cloud-comms-dialer-20261226.025034</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -306,7 +306,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.101616"><b>Cloud Chat · 20261226.101616</b></a> &nbsp;<code>cloud-comms-chat-20261226.101616</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.101616"><b>Cloud Chat · 20261226.101616</b></a> &nbsp;<code>cloud-comms-chat-20261226.101616</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -317,7 +317,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.092352"><b>Cloud Chat · 20261226.092352</b></a> &nbsp;<code>cloud-comms-chat-20261226.092352</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.092352"><b>Cloud Chat · 20261226.092352</b></a> &nbsp;<code>cloud-comms-chat-20261226.092352</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -328,7 +328,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.065028"><b>Cloud Chat · 20261226.065028</b></a> &nbsp;<code>cloud-comms-chat-20261226.065028</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.065028"><b>Cloud Chat · 20261226.065028</b></a> &nbsp;<code>cloud-comms-chat-20261226.065028</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -339,7 +339,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.061803"><b>Cloud Chat · 20261226.061803</b></a> &nbsp;<code>cloud-comms-chat-20261226.061803</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.061803"><b>Cloud Chat · 20261226.061803</b></a> &nbsp;<code>cloud-comms-chat-20261226.061803</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -350,7 +350,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.025034"><b>Cloud Chat · 20261226.025034</b></a> &nbsp;<code>cloud-comms-chat-20261226.025034</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261226.025034"><b>Cloud Chat · 20261226.025034</b></a> &nbsp;<code>cloud-comms-chat-20261226.025034</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -361,7 +361,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261225.085006"><b>Cloud-Lib-Calc native engine lib-calc-native-20261225.085006</b></a> &nbsp;<code>lib-calc-native-20261225.085006</code> &nbsp;<sub>Published 2 days ago · 2 assets</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261225.085006"><b>Cloud-Lib-Calc native engine lib-calc-native-20261225.085006</b></a> &nbsp;<code>lib-calc-native-20261225.085006</code> &nbsp;<sub>Published 3 days ago · 2 assets</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -373,7 +373,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261225.161030"><b>Cloud Mail · 20261225.161030</b></a> &nbsp;<code>cloud-comms-mail-20261225.161030</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261225.161030"><b>Cloud Mail · 20261225.161030</b></a> &nbsp;<code>cloud-comms-mail-20261225.161030</code> &nbsp;<sub>Published 3 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -384,7 +384,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261225.232801"><b>Cloud Dialer · 20261225.232801</b></a> &nbsp;<code>cloud-comms-dialer-20261225.232801</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261225.232801"><b>Cloud Dialer · 20261225.232801</b></a> &nbsp;<code>cloud-comms-dialer-20261225.232801</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -395,7 +395,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261225.223912"><b>Cloud Dialer · 20261225.223912</b></a> &nbsp;<code>cloud-comms-dialer-20261225.223912</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261225.223912"><b>Cloud Dialer · 20261225.223912</b></a> &nbsp;<code>cloud-comms-dialer-20261225.223912</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -406,7 +406,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.232801"><b>Cloud Chat · 20261225.232801</b></a> &nbsp;<code>cloud-comms-chat-20261225.232801</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.232801"><b>Cloud Chat · 20261225.232801</b></a> &nbsp;<code>cloud-comms-chat-20261225.232801</code> &nbsp;<sub>Published 2 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -417,7 +417,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.155112"><b>Cloud Chat · 20261225.155112</b></a> &nbsp;<code>cloud-comms-chat-20261225.155112</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.155112"><b>Cloud Chat · 20261225.155112</b></a> &nbsp;<code>cloud-comms-chat-20261225.155112</code> &nbsp;<sub>Published 3 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -428,7 +428,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.153840"><b>Cloud Chat · 20261225.153840</b></a> &nbsp;<code>cloud-comms-chat-20261225.153840</code> &nbsp;<sub>Published yesterday · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.153840"><b>Cloud Chat · 20261225.153840</b></a> &nbsp;<code>cloud-comms-chat-20261225.153840</code> &nbsp;<sub>Published 3 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -439,7 +439,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.052138"><b>Cloud Chat · 20261225.052138</b></a> &nbsp;<code>cloud-comms-chat-20261225.052138</code> &nbsp;<sub>Published 2 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261225.052138"><b>Cloud Chat · 20261225.052138</b></a> &nbsp;<code>cloud-comms-chat-20261225.052138</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -450,7 +450,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.152527"><b>Cloud Matrix · 20261224.152527</b></a> &nbsp;<code>cloud-comms-matrix-20261224.152527</code> &nbsp;<sub>Published 2 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.152527"><b>Cloud Matrix · 20261224.152527</b></a> &nbsp;<code>cloud-comms-matrix-20261224.152527</code> &nbsp;<sub>Published 4 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -461,7 +461,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.121137"><b>Cloud Matrix · 20261224.121137</b></a> &nbsp;<code>cloud-comms-matrix-20261224.121137</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.121137"><b>Cloud Matrix · 20261224.121137</b></a> &nbsp;<code>cloud-comms-matrix-20261224.121137</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -472,7 +472,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.111213"><b>Cloud Matrix · 20261224.111213</b></a> &nbsp;<code>cloud-comms-matrix-20261224.111213</code> &nbsp;<sub>Published 3 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.111213"><b>Cloud Matrix · 20261224.111213</b></a> &nbsp;<code>cloud-comms-matrix-20261224.111213</code> &nbsp;<sub>Published 4 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -483,7 +483,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.101223"><b>Cloud Matrix · 20261224.101223</b></a> &nbsp;<code>cloud-comms-matrix-20261224.101223</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.101223"><b>Cloud Matrix · 20261224.101223</b></a> &nbsp;<code>cloud-comms-matrix-20261224.101223</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -494,7 +494,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.093121"><b>Cloud Matrix · 20261224.093121</b></a> &nbsp;<code>cloud-comms-matrix-20261224.093121</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.093121"><b>Cloud Matrix · 20261224.093121</b></a> &nbsp;<code>cloud-comms-matrix-20261224.093121</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -505,7 +505,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.074229"><b>Cloud Matrix · 20261224.074229</b></a> &nbsp;<code>cloud-comms-matrix-20261224.074229</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261224.074229"><b>Cloud Matrix · 20261224.074229</b></a> &nbsp;<code>cloud-comms-matrix-20261224.074229</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -516,7 +516,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.152527"><b>Cloud Mail · 20261224.152527</b></a> &nbsp;<code>cloud-comms-mail-20261224.152527</code> &nbsp;<sub>Published 2 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.152527"><b>Cloud Mail · 20261224.152527</b></a> &nbsp;<code>cloud-comms-mail-20261224.152527</code> &nbsp;<sub>Published 3 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -527,7 +527,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.121137"><b>Cloud Mail · 20261224.121137</b></a> &nbsp;<code>cloud-comms-mail-20261224.121137</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.121137"><b>Cloud Mail · 20261224.121137</b></a> &nbsp;<code>cloud-comms-mail-20261224.121137</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -538,7 +538,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.092253"><b>Cloud Mail · 20261224.092253</b></a> &nbsp;<code>cloud-comms-mail-20261224.092253</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.092253"><b>Cloud Mail · 20261224.092253</b></a> &nbsp;<code>cloud-comms-mail-20261224.092253</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -549,7 +549,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.074229"><b>Cloud Mail · 20261224.074229</b></a> &nbsp;<code>cloud-comms-mail-20261224.074229</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.074229"><b>Cloud Mail · 20261224.074229</b></a> &nbsp;<code>cloud-comms-mail-20261224.074229</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -560,7 +560,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.065451"><b>Cloud Mail · 20261224.065451</b></a> &nbsp;<code>cloud-comms-mail-20261224.065451</code> &nbsp;<sub>Published 3 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261224.065451"><b>Cloud Mail · 20261224.065451</b></a> &nbsp;<code>cloud-comms-mail-20261224.065451</code> &nbsp;<sub>Published 4 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -571,7 +571,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.121137"><b>Cloud Dialer · 20261224.121137</b></a> &nbsp;<code>cloud-comms-dialer-20261224.121137</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.121137"><b>Cloud Dialer · 20261224.121137</b></a> &nbsp;<code>cloud-comms-dialer-20261224.121137</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -582,7 +582,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.111213"><b>Cloud Dialer · 20261224.111213</b></a> &nbsp;<code>cloud-comms-dialer-20261224.111213</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.111213"><b>Cloud Dialer · 20261224.111213</b></a> &nbsp;<code>cloud-comms-dialer-20261224.111213</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -593,7 +593,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.105843"><b>Cloud Dialer · 20261224.105843</b></a> &nbsp;<code>cloud-comms-dialer-20261224.105843</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.105843"><b>Cloud Dialer · 20261224.105843</b></a> &nbsp;<code>cloud-comms-dialer-20261224.105843</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -604,7 +604,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.101223"><b>Cloud Dialer · 20261224.101223</b></a> &nbsp;<code>cloud-comms-dialer-20261224.101223</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.101223"><b>Cloud Dialer · 20261224.101223</b></a> &nbsp;<code>cloud-comms-dialer-20261224.101223</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -615,7 +615,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.093121"><b>Cloud Dialer · 20261224.093121</b></a> &nbsp;<code>cloud-comms-dialer-20261224.093121</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.093121"><b>Cloud Dialer · 20261224.093121</b></a> &nbsp;<code>cloud-comms-dialer-20261224.093121</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -626,7 +626,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.074229"><b>Cloud Dialer · 20261224.074229</b></a> &nbsp;<code>cloud-comms-dialer-20261224.074229</code> &nbsp;<sub>Published 3 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261224.074229"><b>Cloud Dialer · 20261224.074229</b></a> &nbsp;<code>cloud-comms-dialer-20261224.074229</code> &nbsp;<sub>Published 4 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -637,7 +637,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.142407"><b>Cloud Chat · 20261224.142407</b></a> &nbsp;<code>cloud-comms-chat-20261224.142407</code> &nbsp;<sub>Published 2 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.142407"><b>Cloud Chat · 20261224.142407</b></a> &nbsp;<code>cloud-comms-chat-20261224.142407</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -648,7 +648,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.121137"><b>Cloud Chat · 20261224.121137</b></a> &nbsp;<code>cloud-comms-chat-20261224.121137</code> &nbsp;<sub>Published 2 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.121137"><b>Cloud Chat · 20261224.121137</b></a> &nbsp;<code>cloud-comms-chat-20261224.121137</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -659,7 +659,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.115957"><b>Cloud Chat · 20261224.115957</b></a> &nbsp;<code>cloud-comms-chat-20261224.115957</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.115957"><b>Cloud Chat · 20261224.115957</b></a> &nbsp;<code>cloud-comms-chat-20261224.115957</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -670,7 +670,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.093121"><b>Cloud Chat · 20261224.093121</b></a> &nbsp;<code>cloud-comms-chat-20261224.093121</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.093121"><b>Cloud Chat · 20261224.093121</b></a> &nbsp;<code>cloud-comms-chat-20261224.093121</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -681,7 +681,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.074229"><b>Cloud Chat · 20261224.074229</b></a> &nbsp;<code>cloud-comms-chat-20261224.074229</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.074229"><b>Cloud Chat · 20261224.074229</b></a> &nbsp;<code>cloud-comms-chat-20261224.074229</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -692,7 +692,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.065702"><b>Cloud Chat · 20261224.065702</b></a> &nbsp;<code>cloud-comms-chat-20261224.065702</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261224.065702"><b>Cloud Chat · 20261224.065702</b></a> &nbsp;<code>cloud-comms-chat-20261224.065702</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -703,7 +703,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.170341"><b>Cloud Matrix · 20261223.170341</b></a> &nbsp;<code>cloud-comms-matrix-20261223.170341</code> &nbsp;<sub>Published 3 days ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.170341"><b>Cloud Matrix · 20261223.170341</b></a> &nbsp;<code>cloud-comms-matrix-20261223.170341</code> &nbsp;<sub>Published 4 days ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -714,7 +714,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.165202"><b>Cloud Matrix · 20261223.165202</b></a> &nbsp;<code>cloud-comms-matrix-20261223.165202</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.165202"><b>Cloud Matrix · 20261223.165202</b></a> &nbsp;<code>cloud-comms-matrix-20261223.165202</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -725,7 +725,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.070444"><b>Cloud Matrix · 20261223.070444</b></a> &nbsp;<code>cloud-comms-matrix-20261223.070444</code> &nbsp;<sub>Published 4 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.070444"><b>Cloud Matrix · 20261223.070444</b></a> &nbsp;<code>cloud-comms-matrix-20261223.070444</code> &nbsp;<sub>Published 5 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -736,7 +736,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.033859"><b>Cloud Matrix · 20261223.033859</b></a> &nbsp;<code>cloud-comms-matrix-20261223.033859</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261223.033859"><b>Cloud Matrix · 20261223.033859</b></a> &nbsp;<code>cloud-comms-matrix-20261223.033859</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -747,7 +747,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.170341"><b>Cloud Mail · 20261223.170341</b></a> &nbsp;<code>cloud-comms-mail-20261223.170341</code> &nbsp;<sub>Published 3 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.170341"><b>Cloud Mail · 20261223.170341</b></a> &nbsp;<code>cloud-comms-mail-20261223.170341</code> &nbsp;<sub>Published 4 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -758,7 +758,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.165202"><b>Cloud Mail · 20261223.165202</b></a> &nbsp;<code>cloud-comms-mail-20261223.165202</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.165202"><b>Cloud Mail · 20261223.165202</b></a> &nbsp;<code>cloud-comms-mail-20261223.165202</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -769,7 +769,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.070444"><b>Cloud Mail · 20261223.070444</b></a> &nbsp;<code>cloud-comms-mail-20261223.070444</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.070444"><b>Cloud Mail · 20261223.070444</b></a> &nbsp;<code>cloud-comms-mail-20261223.070444</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -780,7 +780,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.033859"><b>Cloud Mail · 20261223.033859</b></a> &nbsp;<code>cloud-comms-mail-20261223.033859</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.033859"><b>Cloud Mail · 20261223.033859</b></a> &nbsp;<code>cloud-comms-mail-20261223.033859</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -791,7 +791,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.031857"><b>Cloud Mail · 20261223.031857</b></a> &nbsp;<code>cloud-comms-mail-20261223.031857</code> &nbsp;<sub>Published 4 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.031857"><b>Cloud Mail · 20261223.031857</b></a> &nbsp;<code>cloud-comms-mail-20261223.031857</code> &nbsp;<sub>Published 5 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -802,7 +802,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.020205"><b>Cloud Mail · 20261223.020205</b></a> &nbsp;<code>cloud-comms-mail-20261223.020205</code> &nbsp;<sub>Published 4 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.020205"><b>Cloud Mail · 20261223.020205</b></a> &nbsp;<code>cloud-comms-mail-20261223.020205</code> &nbsp;<sub>Published 5 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -813,7 +813,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.000852"><b>Cloud Mail · 20261223.000852</b></a> &nbsp;<code>cloud-comms-mail-20261223.000852</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261223.000852"><b>Cloud Mail · 20261223.000852</b></a> &nbsp;<code>cloud-comms-mail-20261223.000852</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -824,7 +824,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.170341"><b>Cloud Dialer · 20261223.170341</b></a> &nbsp;<code>cloud-comms-dialer-20261223.170341</code> &nbsp;<sub>Published 3 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.170341"><b>Cloud Dialer · 20261223.170341</b></a> &nbsp;<code>cloud-comms-dialer-20261223.170341</code> &nbsp;<sub>Published 4 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -835,7 +835,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.165202"><b>Cloud Dialer · 20261223.165202</b></a> &nbsp;<code>cloud-comms-dialer-20261223.165202</code> &nbsp;<sub>Published 3 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.165202"><b>Cloud Dialer · 20261223.165202</b></a> &nbsp;<code>cloud-comms-dialer-20261223.165202</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -846,7 +846,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.070444"><b>Cloud Dialer · 20261223.070444</b></a> &nbsp;<code>cloud-comms-dialer-20261223.070444</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.070444"><b>Cloud Dialer · 20261223.070444</b></a> &nbsp;<code>cloud-comms-dialer-20261223.070444</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -857,7 +857,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.033859"><b>Cloud Dialer · 20261223.033859</b></a> &nbsp;<code>cloud-comms-dialer-20261223.033859</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.033859"><b>Cloud Dialer · 20261223.033859</b></a> &nbsp;<code>cloud-comms-dialer-20261223.033859</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -868,7 +868,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.020205"><b>Cloud Dialer · 20261223.020205</b></a> &nbsp;<code>cloud-comms-dialer-20261223.020205</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261223.020205"><b>Cloud Dialer · 20261223.020205</b></a> &nbsp;<code>cloud-comms-dialer-20261223.020205</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -879,7 +879,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.170341"><b>Cloud Chat · 20261223.170341</b></a> &nbsp;<code>cloud-comms-chat-20261223.170341</code> &nbsp;<sub>Published 3 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.170341"><b>Cloud Chat · 20261223.170341</b></a> &nbsp;<code>cloud-comms-chat-20261223.170341</code> &nbsp;<sub>Published 4 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -890,7 +890,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.101742"><b>Cloud Chat · 20261223.101742</b></a> &nbsp;<code>cloud-comms-chat-20261223.101742</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.101742"><b>Cloud Chat · 20261223.101742</b></a> &nbsp;<code>cloud-comms-chat-20261223.101742</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -901,7 +901,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.091052"><b>Cloud Chat · 20261223.091052</b></a> &nbsp;<code>cloud-comms-chat-20261223.091052</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.091052"><b>Cloud Chat · 20261223.091052</b></a> &nbsp;<code>cloud-comms-chat-20261223.091052</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -912,7 +912,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.083414"><b>Cloud Chat · 20261223.083414</b></a> &nbsp;<code>cloud-comms-chat-20261223.083414</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.083414"><b>Cloud Chat · 20261223.083414</b></a> &nbsp;<code>cloud-comms-chat-20261223.083414</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -923,7 +923,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.075223"><b>Cloud Chat · 20261223.075223</b></a> &nbsp;<code>cloud-comms-chat-20261223.075223</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.075223"><b>Cloud Chat · 20261223.075223</b></a> &nbsp;<code>cloud-comms-chat-20261223.075223</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -934,7 +934,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.070444"><b>Cloud Chat · 20261223.070444</b></a> &nbsp;<code>cloud-comms-chat-20261223.070444</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.070444"><b>Cloud Chat · 20261223.070444</b></a> &nbsp;<code>cloud-comms-chat-20261223.070444</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -945,7 +945,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.033859"><b>Cloud Chat · 20261223.033859</b></a> &nbsp;<code>cloud-comms-chat-20261223.033859</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261223.033859"><b>Cloud Chat · 20261223.033859</b></a> &nbsp;<code>cloud-comms-chat-20261223.033859</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -956,7 +956,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261222.220321"><b>Cloud Matrix · 20261222.220321</b></a> &nbsp;<code>cloud-comms-matrix-20261222.220321</code> &nbsp;<sub>Published 4 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261222.220321"><b>Cloud Matrix · 20261222.220321</b></a> &nbsp;<code>cloud-comms-matrix-20261222.220321</code> &nbsp;<sub>Published 5 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -967,7 +967,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261222.193428"><b>Cloud Matrix · 20261222.193428</b></a> &nbsp;<code>cloud-comms-matrix-20261222.193428</code> &nbsp;<sub>Published 4 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261222.193428"><b>Cloud Matrix · 20261222.193428</b></a> &nbsp;<code>cloud-comms-matrix-20261222.193428</code> &nbsp;<sub>Published 5 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -978,7 +978,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261222.171041"><b>Cloud Matrix · 20261222.171041</b></a> &nbsp;<code>cloud-comms-matrix-20261222.171041</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261222.171041"><b>Cloud Matrix · 20261222.171041</b></a> &nbsp;<code>cloud-comms-matrix-20261222.171041</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -989,7 +989,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.221414"><b>Cloud Mail · 20261222.221414</b></a> &nbsp;<code>cloud-comms-mail-20261222.221414</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.221414"><b>Cloud Mail · 20261222.221414</b></a> &nbsp;<code>cloud-comms-mail-20261222.221414</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1000,7 +1000,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.214127"><b>Cloud Mail · 20261222.214127</b></a> &nbsp;<code>cloud-comms-mail-20261222.214127</code> &nbsp;<sub>Published 4 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.214127"><b>Cloud Mail · 20261222.214127</b></a> &nbsp;<code>cloud-comms-mail-20261222.214127</code> &nbsp;<sub>Published 5 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1011,7 +1011,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.200407"><b>Cloud Mail · 20261222.200407</b></a> &nbsp;<code>cloud-comms-mail-20261222.200407</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.200407"><b>Cloud Mail · 20261222.200407</b></a> &nbsp;<code>cloud-comms-mail-20261222.200407</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1022,7 +1022,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.171041"><b>Cloud Mail · 20261222.171041</b></a> &nbsp;<code>cloud-comms-mail-20261222.171041</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261222.171041"><b>Cloud Mail · 20261222.171041</b></a> &nbsp;<code>cloud-comms-mail-20261222.171041</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1033,7 +1033,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261222.220321"><b>Cloud Dialer · 20261222.220321</b></a> &nbsp;<code>cloud-comms-dialer-20261222.220321</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261222.220321"><b>Cloud Dialer · 20261222.220321</b></a> &nbsp;<code>cloud-comms-dialer-20261222.220321</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1044,7 +1044,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261222.193428"><b>Cloud Dialer · 20261222.193428</b></a> &nbsp;<code>cloud-comms-dialer-20261222.193428</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261222.193428"><b>Cloud Dialer · 20261222.193428</b></a> &nbsp;<code>cloud-comms-dialer-20261222.193428</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1055,7 +1055,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261222.171041"><b>Cloud Dialer · 20261222.171041</b></a> &nbsp;<code>cloud-comms-dialer-20261222.171041</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261222.171041"><b>Cloud Dialer · 20261222.171041</b></a> &nbsp;<code>cloud-comms-dialer-20261222.171041</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1066,7 +1066,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261222.220321"><b>Cloud Chat · 20261222.220321</b></a> &nbsp;<code>cloud-comms-chat-20261222.220321</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261222.220321"><b>Cloud Chat · 20261222.220321</b></a> &nbsp;<code>cloud-comms-chat-20261222.220321</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1077,7 +1077,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261222.193428"><b>Cloud Chat · 20261222.193428</b></a> &nbsp;<code>cloud-comms-chat-20261222.193428</code> &nbsp;<sub>Published 4 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261222.193428"><b>Cloud Chat · 20261222.193428</b></a> &nbsp;<code>cloud-comms-chat-20261222.193428</code> &nbsp;<sub>Published 5 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261219.073613"><b>Cloud-Lib-Calc native engine lib-calc-native-20261219.073613</b></a> &nbsp;<code>lib-calc-native-20261219.073613</code> &nbsp;<sub>Published 8 days ago · 2 assets · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261219.073613"><b>Cloud-Lib-Calc native engine lib-calc-native-20261219.073613</b></a> &nbsp;<code>lib-calc-native-20261219.073613</code> &nbsp;<sub>Published 9 days ago · 2 assets · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1100,7 +1100,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261219.073216"><b>firestack netstack aar firestack-aar-20261219.073216</b></a> &nbsp;<code>firestack-aar-20261219.073216</code> &nbsp;<sub>Published 8 days ago · 2 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261219.073216"><b>firestack netstack aar firestack-aar-20261219.073216</b></a> &nbsp;<code>firestack-aar-20261219.073216</code> &nbsp;<sub>Published 9 days ago · 2 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1112,18 +1112,18 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261219.154753"><b>Cloud Matrix · 20261219.154753</b></a> &nbsp;<code>cloud-comms-matrix-20261219.154753</code> &nbsp;<sub>Published 7 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261219.154753"><b>Cloud Matrix · 20261219.154753</b></a> &nbsp;<code>cloud-comms-matrix-20261219.154753</code> &nbsp;<sub>Published 9 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-matrix.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-matrix-20261219.154753/cloud-comms-matrix.apk) | 106.5 MB | 4 | Dec 19, 2026 |
+| [`cloud-comms-matrix.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-matrix-20261219.154753/cloud-comms-matrix.apk) | 106.5 MB | 5 | Dec 19, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-matrix-20261219.154753.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-matrix-20261219.154753.tar.gz)</sub>
 
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261219.072821"><b>Cloud Matrix · 20261219.072821</b></a> &nbsp;<code>cloud-comms-matrix-20261219.072821</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261219.072821"><b>Cloud Matrix · 20261219.072821</b></a> &nbsp;<code>cloud-comms-matrix-20261219.072821</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1134,7 +1134,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.191935"><b>Cloud Mail · 20261219.191935</b></a> &nbsp;<code>cloud-comms-mail-20261219.191935</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.191935"><b>Cloud Mail · 20261219.191935</b></a> &nbsp;<code>cloud-comms-mail-20261219.191935</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1145,7 +1145,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.154753"><b>Cloud Mail · 20261219.154753</b></a> &nbsp;<code>cloud-comms-mail-20261219.154753</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.154753"><b>Cloud Mail · 20261219.154753</b></a> &nbsp;<code>cloud-comms-mail-20261219.154753</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1156,7 +1156,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.152042"><b>Cloud Mail · 20261219.152042</b></a> &nbsp;<code>cloud-comms-mail-20261219.152042</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.152042"><b>Cloud Mail · 20261219.152042</b></a> &nbsp;<code>cloud-comms-mail-20261219.152042</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1167,7 +1167,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.125205"><b>Cloud Mail · 20261219.125205</b></a> &nbsp;<code>cloud-comms-mail-20261219.125205</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.125205"><b>Cloud Mail · 20261219.125205</b></a> &nbsp;<code>cloud-comms-mail-20261219.125205</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1178,7 +1178,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.121911"><b>Cloud Mail · 20261219.121911</b></a> &nbsp;<code>cloud-comms-mail-20261219.121911</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.121911"><b>Cloud Mail · 20261219.121911</b></a> &nbsp;<code>cloud-comms-mail-20261219.121911</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1189,7 +1189,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.085018"><b>Cloud Mail · 20261219.085018</b></a> &nbsp;<code>cloud-comms-mail-20261219.085018</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.085018"><b>Cloud Mail · 20261219.085018</b></a> &nbsp;<code>cloud-comms-mail-20261219.085018</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1200,7 +1200,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.072821"><b>Cloud Mail · 20261219.072821</b></a> &nbsp;<code>cloud-comms-mail-20261219.072821</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.072821"><b>Cloud Mail · 20261219.072821</b></a> &nbsp;<code>cloud-comms-mail-20261219.072821</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1211,7 +1211,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.071231"><b>Cloud Mail · 20261219.071231</b></a> &nbsp;<code>cloud-comms-mail-20261219.071231</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.071231"><b>Cloud Mail · 20261219.071231</b></a> &nbsp;<code>cloud-comms-mail-20261219.071231</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1222,7 +1222,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.065346"><b>Cloud Mail · 20261219.065346</b></a> &nbsp;<code>cloud-comms-mail-20261219.065346</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.065346"><b>Cloud Mail · 20261219.065346</b></a> &nbsp;<code>cloud-comms-mail-20261219.065346</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1233,7 +1233,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.054849"><b>Cloud Mail · 20261219.054849</b></a> &nbsp;<code>cloud-comms-mail-20261219.054849</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.054849"><b>Cloud Mail · 20261219.054849</b></a> &nbsp;<code>cloud-comms-mail-20261219.054849</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1244,7 +1244,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.050254"><b>Cloud Mail · 20261219.050254</b></a> &nbsp;<code>cloud-comms-mail-20261219.050254</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.050254"><b>Cloud Mail · 20261219.050254</b></a> &nbsp;<code>cloud-comms-mail-20261219.050254</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1255,7 +1255,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.043036"><b>Cloud Mail · 20261219.043036</b></a> &nbsp;<code>cloud-comms-mail-20261219.043036</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261219.043036"><b>Cloud Mail · 20261219.043036</b></a> &nbsp;<code>cloud-comms-mail-20261219.043036</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1266,7 +1266,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.191935"><b>Cloud Dialer · 20261219.191935</b></a> &nbsp;<code>cloud-comms-dialer-20261219.191935</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.191935"><b>Cloud Dialer · 20261219.191935</b></a> &nbsp;<code>cloud-comms-dialer-20261219.191935</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1277,7 +1277,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.154753"><b>Cloud Dialer · 20261219.154753</b></a> &nbsp;<code>cloud-comms-dialer-20261219.154753</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.154753"><b>Cloud Dialer · 20261219.154753</b></a> &nbsp;<code>cloud-comms-dialer-20261219.154753</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1288,7 +1288,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.152042"><b>Cloud Dialer · 20261219.152042</b></a> &nbsp;<code>cloud-comms-dialer-20261219.152042</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.152042"><b>Cloud Dialer · 20261219.152042</b></a> &nbsp;<code>cloud-comms-dialer-20261219.152042</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1299,7 +1299,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.072821"><b>Cloud Dialer · 20261219.072821</b></a> &nbsp;<code>cloud-comms-dialer-20261219.072821</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261219.072821"><b>Cloud Dialer · 20261219.072821</b></a> &nbsp;<code>cloud-comms-dialer-20261219.072821</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1310,7 +1310,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.194642"><b>Cloud Chat · 20261219.194642</b></a> &nbsp;<code>cloud-comms-chat-20261219.194642</code> &nbsp;<sub>Published 7 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.194642"><b>Cloud Chat · 20261219.194642</b></a> &nbsp;<code>cloud-comms-chat-20261219.194642</code> &nbsp;<sub>Published 8 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1321,7 +1321,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.191935"><b>Cloud Chat · 20261219.191935</b></a> &nbsp;<code>cloud-comms-chat-20261219.191935</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.191935"><b>Cloud Chat · 20261219.191935</b></a> &nbsp;<code>cloud-comms-chat-20261219.191935</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1332,7 +1332,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.154753"><b>Cloud Chat · 20261219.154753</b></a> &nbsp;<code>cloud-comms-chat-20261219.154753</code> &nbsp;<sub>Published 7 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.154753"><b>Cloud Chat · 20261219.154753</b></a> &nbsp;<code>cloud-comms-chat-20261219.154753</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1343,7 +1343,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.093800"><b>Cloud Chat · 20261219.093800</b></a> &nbsp;<code>cloud-comms-chat-20261219.093800</code> &nbsp;<sub>Published 8 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.093800"><b>Cloud Chat · 20261219.093800</b></a> &nbsp;<code>cloud-comms-chat-20261219.093800</code> &nbsp;<sub>Published 9 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1354,7 +1354,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.093751"><b>Cloud Chat · 20261219.093751</b></a> &nbsp;<code>cloud-comms-chat-20261219.093751</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.093751"><b>Cloud Chat · 20261219.093751</b></a> &nbsp;<code>cloud-comms-chat-20261219.093751</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1365,7 +1365,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.084517"><b>Cloud Chat · 20261219.084517</b></a> &nbsp;<code>cloud-comms-chat-20261219.084517</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.084517"><b>Cloud Chat · 20261219.084517</b></a> &nbsp;<code>cloud-comms-chat-20261219.084517</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1376,18 +1376,18 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.072821"><b>Cloud Chat · 20261219.072821</b></a> &nbsp;<code>cloud-comms-chat-20261219.072821</code> &nbsp;<sub>Published 8 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261219.072821"><b>Cloud Chat · 20261219.072821</b></a> &nbsp;<code>cloud-comms-chat-20261219.072821</code> &nbsp;<sub>Published 9 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-chat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-chat-20261219.072821/cloud-comms-chat.apk) | 187.6 MB | 3 | Dec 19, 2026 |
+| [`cloud-comms-chat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-chat-20261219.072821/cloud-comms-chat.apk) | 187.6 MB | 4 | Dec 19, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-chat-20261219.072821.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-chat-20261219.072821.tar.gz)</sub>
 
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261218.111604"><b>Cloud Matrix · 20261218.111604</b></a> &nbsp;<code>cloud-comms-matrix-20261218.111604</code> &nbsp;<sub>Published 9 days ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261218.111604"><b>Cloud Matrix · 20261218.111604</b></a> &nbsp;<code>cloud-comms-matrix-20261218.111604</code> &nbsp;<sub>Published 10 days ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1398,7 +1398,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261218.071306"><b>Cloud Matrix · 20261218.071306</b></a> &nbsp;<code>cloud-comms-matrix-20261218.071306</code> &nbsp;<sub>Published 9 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261218.071306"><b>Cloud Matrix · 20261218.071306</b></a> &nbsp;<code>cloud-comms-matrix-20261218.071306</code> &nbsp;<sub>Published 10 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1409,7 +1409,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261218.062901"><b>Cloud Matrix · 20261218.062901</b></a> &nbsp;<code>cloud-comms-matrix-20261218.062901</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261218.062901"><b>Cloud Matrix · 20261218.062901</b></a> &nbsp;<code>cloud-comms-matrix-20261218.062901</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1420,7 +1420,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.191310"><b>Cloud Mail · 20261218.191310</b></a> &nbsp;<code>cloud-comms-mail-20261218.191310</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.191310"><b>Cloud Mail · 20261218.191310</b></a> &nbsp;<code>cloud-comms-mail-20261218.191310</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1431,7 +1431,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.191300"><b>Cloud Mail · 20261218.191300</b></a> &nbsp;<code>cloud-comms-mail-20261218.191300</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.191300"><b>Cloud Mail · 20261218.191300</b></a> &nbsp;<code>cloud-comms-mail-20261218.191300</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1442,7 +1442,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.172735"><b>Cloud Mail · 20261218.172735</b></a> &nbsp;<code>cloud-comms-mail-20261218.172735</code> &nbsp;<sub>Published 8 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.172735"><b>Cloud Mail · 20261218.172735</b></a> &nbsp;<code>cloud-comms-mail-20261218.172735</code> &nbsp;<sub>Published 9 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1453,7 +1453,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.152449"><b>Cloud Mail · 20261218.152449</b></a> &nbsp;<code>cloud-comms-mail-20261218.152449</code> &nbsp;<sub>Published 8 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.152449"><b>Cloud Mail · 20261218.152449</b></a> &nbsp;<code>cloud-comms-mail-20261218.152449</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1464,7 +1464,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.111604"><b>Cloud Mail · 20261218.111604</b></a> &nbsp;<code>cloud-comms-mail-20261218.111604</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.111604"><b>Cloud Mail · 20261218.111604</b></a> &nbsp;<code>cloud-comms-mail-20261218.111604</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1475,7 +1475,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.110300"><b>Cloud Mail · 20261218.110300</b></a> &nbsp;<code>cloud-comms-mail-20261218.110300</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.110300"><b>Cloud Mail · 20261218.110300</b></a> &nbsp;<code>cloud-comms-mail-20261218.110300</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1486,7 +1486,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.071306"><b>Cloud Mail · 20261218.071306</b></a> &nbsp;<code>cloud-comms-mail-20261218.071306</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261218.071306"><b>Cloud Mail · 20261218.071306</b></a> &nbsp;<code>cloud-comms-mail-20261218.071306</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1497,7 +1497,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.111604"><b>Cloud Dialer · 20261218.111604</b></a> &nbsp;<code>cloud-comms-dialer-20261218.111604</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.111604"><b>Cloud Dialer · 20261218.111604</b></a> &nbsp;<code>cloud-comms-dialer-20261218.111604</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1508,7 +1508,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.082035"><b>Cloud Dialer · 20261218.082035</b></a> &nbsp;<code>cloud-comms-dialer-20261218.082035</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.082035"><b>Cloud Dialer · 20261218.082035</b></a> &nbsp;<code>cloud-comms-dialer-20261218.082035</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1519,7 +1519,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.071306"><b>Cloud Dialer · 20261218.071306</b></a> &nbsp;<code>cloud-comms-dialer-20261218.071306</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.071306"><b>Cloud Dialer · 20261218.071306</b></a> &nbsp;<code>cloud-comms-dialer-20261218.071306</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1530,7 +1530,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.062901"><b>Cloud Dialer · 20261218.062901</b></a> &nbsp;<code>cloud-comms-dialer-20261218.062901</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261218.062901"><b>Cloud Dialer · 20261218.062901</b></a> &nbsp;<code>cloud-comms-dialer-20261218.062901</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1541,7 +1541,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.125713"><b>Cloud Chat · 20261218.125713</b></a> &nbsp;<code>cloud-comms-chat-20261218.125713</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.125713"><b>Cloud Chat · 20261218.125713</b></a> &nbsp;<code>cloud-comms-chat-20261218.125713</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1552,7 +1552,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.123709"><b>Cloud Chat · 20261218.123709</b></a> &nbsp;<code>cloud-comms-chat-20261218.123709</code> &nbsp;<sub>Published 9 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.123709"><b>Cloud Chat · 20261218.123709</b></a> &nbsp;<code>cloud-comms-chat-20261218.123709</code> &nbsp;<sub>Published 10 days ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1563,7 +1563,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.120042"><b>Cloud Chat · 20261218.120042</b></a> &nbsp;<code>cloud-comms-chat-20261218.120042</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.120042"><b>Cloud Chat · 20261218.120042</b></a> &nbsp;<code>cloud-comms-chat-20261218.120042</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1574,7 +1574,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.111604"><b>Cloud Chat · 20261218.111604</b></a> &nbsp;<code>cloud-comms-chat-20261218.111604</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.111604"><b>Cloud Chat · 20261218.111604</b></a> &nbsp;<code>cloud-comms-chat-20261218.111604</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1585,7 +1585,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.111040"><b>Cloud Chat · 20261218.111040</b></a> &nbsp;<code>cloud-comms-chat-20261218.111040</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.111040"><b>Cloud Chat · 20261218.111040</b></a> &nbsp;<code>cloud-comms-chat-20261218.111040</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1596,7 +1596,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.100354"><b>Cloud Chat · 20261218.100354</b></a> &nbsp;<code>cloud-comms-chat-20261218.100354</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.100354"><b>Cloud Chat · 20261218.100354</b></a> &nbsp;<code>cloud-comms-chat-20261218.100354</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1607,7 +1607,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.071306"><b>Cloud Chat · 20261218.071306</b></a> &nbsp;<code>cloud-comms-chat-20261218.071306</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.071306"><b>Cloud Chat · 20261218.071306</b></a> &nbsp;<code>cloud-comms-chat-20261218.071306</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1618,7 +1618,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.062901"><b>Cloud Chat · 20261218.062901</b></a> &nbsp;<code>cloud-comms-chat-20261218.062901</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261218.062901"><b>Cloud Chat · 20261218.062901</b></a> &nbsp;<code>cloud-comms-chat-20261218.062901</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1629,7 +1629,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.180814"><b>Cloud Matrix · 20261217.180814</b></a> &nbsp;<code>cloud-comms-matrix-20261217.180814</code> &nbsp;<sub>Published 9 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.180814"><b>Cloud Matrix · 20261217.180814</b></a> &nbsp;<code>cloud-comms-matrix-20261217.180814</code> &nbsp;<sub>Published 10 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1640,7 +1640,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.171142"><b>Cloud Matrix · 20261217.171142</b></a> &nbsp;<code>cloud-comms-matrix-20261217.171142</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.171142"><b>Cloud Matrix · 20261217.171142</b></a> &nbsp;<code>cloud-comms-matrix-20261217.171142</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1651,7 +1651,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.164902"><b>Cloud Matrix · 20261217.164902</b></a> &nbsp;<code>cloud-comms-matrix-20261217.164902</code> &nbsp;<sub>Published 9 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.164902"><b>Cloud Matrix · 20261217.164902</b></a> &nbsp;<code>cloud-comms-matrix-20261217.164902</code> &nbsp;<sub>Published 10 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1662,7 +1662,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.151926"><b>Cloud Matrix · 20261217.151926</b></a> &nbsp;<code>cloud-comms-matrix-20261217.151926</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.151926"><b>Cloud Matrix · 20261217.151926</b></a> &nbsp;<code>cloud-comms-matrix-20261217.151926</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1673,7 +1673,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.150436"><b>Cloud Matrix · 20261217.150436</b></a> &nbsp;<code>cloud-comms-matrix-20261217.150436</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.150436"><b>Cloud Matrix · 20261217.150436</b></a> &nbsp;<code>cloud-comms-matrix-20261217.150436</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1684,7 +1684,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.122812"><b>Cloud Matrix · 20261217.122812</b></a> &nbsp;<code>cloud-comms-matrix-20261217.122812</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.122812"><b>Cloud Matrix · 20261217.122812</b></a> &nbsp;<code>cloud-comms-matrix-20261217.122812</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1695,7 +1695,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.055825"><b>Cloud Matrix · 20261217.055825</b></a> &nbsp;<code>cloud-comms-matrix-20261217.055825</code> &nbsp;<sub>Published 10 days ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261217.055825"><b>Cloud Matrix · 20261217.055825</b></a> &nbsp;<code>cloud-comms-matrix-20261217.055825</code> &nbsp;<sub>Published 11 days ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1706,7 +1706,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.180814"><b>Cloud Mail · 20261217.180814</b></a> &nbsp;<code>cloud-comms-mail-20261217.180814</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.180814"><b>Cloud Mail · 20261217.180814</b></a> &nbsp;<code>cloud-comms-mail-20261217.180814</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1717,7 +1717,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.171142"><b>Cloud Mail · 20261217.171142</b></a> &nbsp;<code>cloud-comms-mail-20261217.171142</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.171142"><b>Cloud Mail · 20261217.171142</b></a> &nbsp;<code>cloud-comms-mail-20261217.171142</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1728,7 +1728,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.163827"><b>Cloud Mail · 20261217.163827</b></a> &nbsp;<code>cloud-comms-mail-20261217.163827</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.163827"><b>Cloud Mail · 20261217.163827</b></a> &nbsp;<code>cloud-comms-mail-20261217.163827</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1739,7 +1739,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.122812"><b>Cloud Mail · 20261217.122812</b></a> &nbsp;<code>cloud-comms-mail-20261217.122812</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.122812"><b>Cloud Mail · 20261217.122812</b></a> &nbsp;<code>cloud-comms-mail-20261217.122812</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1750,7 +1750,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.121856"><b>Cloud Mail · 20261217.121856</b></a> &nbsp;<code>cloud-comms-mail-20261217.121856</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.121856"><b>Cloud Mail · 20261217.121856</b></a> &nbsp;<code>cloud-comms-mail-20261217.121856</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1761,7 +1761,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.055851"><b>Cloud Mail · 20261217.055851</b></a> &nbsp;<code>cloud-comms-mail-20261217.055851</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.055851"><b>Cloud Mail · 20261217.055851</b></a> &nbsp;<code>cloud-comms-mail-20261217.055851</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1772,7 +1772,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.055825"><b>Cloud Mail · 20261217.055825</b></a> &nbsp;<code>cloud-comms-mail-20261217.055825</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261217.055825"><b>Cloud Mail · 20261217.055825</b></a> &nbsp;<code>cloud-comms-mail-20261217.055825</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1783,7 +1783,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.180814"><b>Cloud Dialer · 20261217.180814</b></a> &nbsp;<code>cloud-comms-dialer-20261217.180814</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.180814"><b>Cloud Dialer · 20261217.180814</b></a> &nbsp;<code>cloud-comms-dialer-20261217.180814</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1794,7 +1794,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.171142"><b>Cloud Dialer · 20261217.171142</b></a> &nbsp;<code>cloud-comms-dialer-20261217.171142</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.171142"><b>Cloud Dialer · 20261217.171142</b></a> &nbsp;<code>cloud-comms-dialer-20261217.171142</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1805,7 +1805,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.162257"><b>Cloud Dialer · 20261217.162257</b></a> &nbsp;<code>cloud-comms-dialer-20261217.162257</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.162257"><b>Cloud Dialer · 20261217.162257</b></a> &nbsp;<code>cloud-comms-dialer-20261217.162257</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1816,7 +1816,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.151926"><b>Cloud Dialer · 20261217.151926</b></a> &nbsp;<code>cloud-comms-dialer-20261217.151926</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.151926"><b>Cloud Dialer · 20261217.151926</b></a> &nbsp;<code>cloud-comms-dialer-20261217.151926</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1827,7 +1827,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.150436"><b>Cloud Dialer · 20261217.150436</b></a> &nbsp;<code>cloud-comms-dialer-20261217.150436</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.150436"><b>Cloud Dialer · 20261217.150436</b></a> &nbsp;<code>cloud-comms-dialer-20261217.150436</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1838,7 +1838,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.122812"><b>Cloud Dialer · 20261217.122812</b></a> &nbsp;<code>cloud-comms-dialer-20261217.122812</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.122812"><b>Cloud Dialer · 20261217.122812</b></a> &nbsp;<code>cloud-comms-dialer-20261217.122812</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1849,7 +1849,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.115020"><b>Cloud Dialer · 20261217.115020</b></a> &nbsp;<code>cloud-comms-dialer-20261217.115020</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.115020"><b>Cloud Dialer · 20261217.115020</b></a> &nbsp;<code>cloud-comms-dialer-20261217.115020</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1860,7 +1860,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.055825"><b>Cloud Dialer · 20261217.055825</b></a> &nbsp;<code>cloud-comms-dialer-20261217.055825</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261217.055825"><b>Cloud Dialer · 20261217.055825</b></a> &nbsp;<code>cloud-comms-dialer-20261217.055825</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1871,7 +1871,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.180814"><b>Cloud Chat · 20261217.180814</b></a> &nbsp;<code>cloud-comms-chat-20261217.180814</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.180814"><b>Cloud Chat · 20261217.180814</b></a> &nbsp;<code>cloud-comms-chat-20261217.180814</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1882,7 +1882,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.171142"><b>Cloud Chat · 20261217.171142</b></a> &nbsp;<code>cloud-comms-chat-20261217.171142</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.171142"><b>Cloud Chat · 20261217.171142</b></a> &nbsp;<code>cloud-comms-chat-20261217.171142</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1893,7 +1893,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.150436"><b>Cloud Chat · 20261217.150436</b></a> &nbsp;<code>cloud-comms-chat-20261217.150436</code> &nbsp;<sub>Published 9 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.150436"><b>Cloud Chat · 20261217.150436</b></a> &nbsp;<code>cloud-comms-chat-20261217.150436</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1904,7 +1904,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.122812"><b>Cloud Chat · 20261217.122812</b></a> &nbsp;<code>cloud-comms-chat-20261217.122812</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.122812"><b>Cloud Chat · 20261217.122812</b></a> &nbsp;<code>cloud-comms-chat-20261217.122812</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1915,7 +1915,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.121856"><b>Cloud Chat · 20261217.121856</b></a> &nbsp;<code>cloud-comms-chat-20261217.121856</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.121856"><b>Cloud Chat · 20261217.121856</b></a> &nbsp;<code>cloud-comms-chat-20261217.121856</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1926,7 +1926,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.115020"><b>Cloud Chat · 20261217.115020</b></a> &nbsp;<code>cloud-comms-chat-20261217.115020</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.115020"><b>Cloud Chat · 20261217.115020</b></a> &nbsp;<code>cloud-comms-chat-20261217.115020</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1937,7 +1937,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.071317"><b>Cloud Chat · 20261217.071317</b></a> &nbsp;<code>cloud-comms-chat-20261217.071317</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.071317"><b>Cloud Chat · 20261217.071317</b></a> &nbsp;<code>cloud-comms-chat-20261217.071317</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1948,7 +1948,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.055825"><b>Cloud Chat · 20261217.055825</b></a> &nbsp;<code>cloud-comms-chat-20261217.055825</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261217.055825"><b>Cloud Chat · 20261217.055825</b></a> &nbsp;<code>cloud-comms-chat-20261217.055825</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1959,7 +1959,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.153943"><b>Cloud Matrix · 20261216.153943</b></a> &nbsp;<code>cloud-comms-matrix-20261216.153943</code> &nbsp;<sub>Published 10 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.153943"><b>Cloud Matrix · 20261216.153943</b></a> &nbsp;<code>cloud-comms-matrix-20261216.153943</code> &nbsp;<sub>Published 12 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1970,7 +1970,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.083813"><b>Cloud Matrix · 20261216.083813</b></a> &nbsp;<code>cloud-comms-matrix-20261216.083813</code> &nbsp;<sub>Published 11 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.083813"><b>Cloud Matrix · 20261216.083813</b></a> &nbsp;<code>cloud-comms-matrix-20261216.083813</code> &nbsp;<sub>Published 12 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1981,7 +1981,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.081520"><b>Cloud Matrix · 20261216.081520</b></a> &nbsp;<code>cloud-comms-matrix-20261216.081520</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.081520"><b>Cloud Matrix · 20261216.081520</b></a> &nbsp;<code>cloud-comms-matrix-20261216.081520</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -1992,7 +1992,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.055557"><b>Cloud Matrix · 20261216.055557</b></a> &nbsp;<code>cloud-comms-matrix-20261216.055557</code> &nbsp;<sub>Published 11 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.055557"><b>Cloud Matrix · 20261216.055557</b></a> &nbsp;<code>cloud-comms-matrix-20261216.055557</code> &nbsp;<sub>Published 12 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2003,7 +2003,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.042449"><b>Cloud Matrix · 20261216.042449</b></a> &nbsp;<code>cloud-comms-matrix-20261216.042449</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.042449"><b>Cloud Matrix · 20261216.042449</b></a> &nbsp;<code>cloud-comms-matrix-20261216.042449</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2014,7 +2014,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.040357"><b>Cloud Matrix · 20261216.040357</b></a> &nbsp;<code>cloud-comms-matrix-20261216.040357</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261216.040357"><b>Cloud Matrix · 20261216.040357</b></a> &nbsp;<code>cloud-comms-matrix-20261216.040357</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2025,7 +2025,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.153943"><b>Cloud Mail · 20261216.153943</b></a> &nbsp;<code>cloud-comms-mail-20261216.153943</code> &nbsp;<sub>Published 10 days ago · 1 asset · 12 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.153943"><b>Cloud Mail · 20261216.153943</b></a> &nbsp;<code>cloud-comms-mail-20261216.153943</code> &nbsp;<sub>Published 12 days ago · 1 asset · 12 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2036,7 +2036,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.083813"><b>Cloud Mail · 20261216.083813</b></a> &nbsp;<code>cloud-comms-mail-20261216.083813</code> &nbsp;<sub>Published 11 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.083813"><b>Cloud Mail · 20261216.083813</b></a> &nbsp;<code>cloud-comms-mail-20261216.083813</code> &nbsp;<sub>Published 12 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2047,7 +2047,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.081520"><b>Cloud Mail · 20261216.081520</b></a> &nbsp;<code>cloud-comms-mail-20261216.081520</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.081520"><b>Cloud Mail · 20261216.081520</b></a> &nbsp;<code>cloud-comms-mail-20261216.081520</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2058,18 +2058,18 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.065545"><b>Cloud Mail · 20261216.065545</b></a> &nbsp;<code>cloud-comms-mail-20261216.065545</code> &nbsp;<sub>Published 11 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.065545"><b>Cloud Mail · 20261216.065545</b></a> &nbsp;<code>cloud-comms-mail-20261216.065545</code> &nbsp;<sub>Published 12 days ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-mail.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-mail-20261216.065545/cloud-comms-mail.apk) | 14.2 MB | 6 | Dec 16, 2026 |
+| [`cloud-comms-mail.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-mail-20261216.065545/cloud-comms-mail.apk) | 14.2 MB | 7 | Dec 16, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-mail-20261216.065545.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-mail-20261216.065545.tar.gz)</sub>
 
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.055557"><b>Cloud Mail · 20261216.055557</b></a> &nbsp;<code>cloud-comms-mail-20261216.055557</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.055557"><b>Cloud Mail · 20261216.055557</b></a> &nbsp;<code>cloud-comms-mail-20261216.055557</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2080,7 +2080,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.042449"><b>Cloud Mail · 20261216.042449</b></a> &nbsp;<code>cloud-comms-mail-20261216.042449</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.042449"><b>Cloud Mail · 20261216.042449</b></a> &nbsp;<code>cloud-comms-mail-20261216.042449</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2091,7 +2091,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.040357"><b>Cloud Mail · 20261216.040357</b></a> &nbsp;<code>cloud-comms-mail-20261216.040357</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.040357"><b>Cloud Mail · 20261216.040357</b></a> &nbsp;<code>cloud-comms-mail-20261216.040357</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2102,7 +2102,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.022701"><b>Cloud Mail · 20261216.022701</b></a> &nbsp;<code>cloud-comms-mail-20261216.022701</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261216.022701"><b>Cloud Mail · 20261216.022701</b></a> &nbsp;<code>cloud-comms-mail-20261216.022701</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2113,7 +2113,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.153943"><b>Cloud Dialer · 20261216.153943</b></a> &nbsp;<code>cloud-comms-dialer-20261216.153943</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.153943"><b>Cloud Dialer · 20261216.153943</b></a> &nbsp;<code>cloud-comms-dialer-20261216.153943</code> &nbsp;<sub>Published 12 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2124,7 +2124,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.083813"><b>Cloud Dialer · 20261216.083813</b></a> &nbsp;<code>cloud-comms-dialer-20261216.083813</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.083813"><b>Cloud Dialer · 20261216.083813</b></a> &nbsp;<code>cloud-comms-dialer-20261216.083813</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2135,7 +2135,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.081520"><b>Cloud Dialer · 20261216.081520</b></a> &nbsp;<code>cloud-comms-dialer-20261216.081520</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.081520"><b>Cloud Dialer · 20261216.081520</b></a> &nbsp;<code>cloud-comms-dialer-20261216.081520</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2146,7 +2146,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.055557"><b>Cloud Dialer · 20261216.055557</b></a> &nbsp;<code>cloud-comms-dialer-20261216.055557</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.055557"><b>Cloud Dialer · 20261216.055557</b></a> &nbsp;<code>cloud-comms-dialer-20261216.055557</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2157,7 +2157,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.042449"><b>Cloud Dialer · 20261216.042449</b></a> &nbsp;<code>cloud-comms-dialer-20261216.042449</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.042449"><b>Cloud Dialer · 20261216.042449</b></a> &nbsp;<code>cloud-comms-dialer-20261216.042449</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2168,7 +2168,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.040357"><b>Cloud Dialer · 20261216.040357</b></a> &nbsp;<code>cloud-comms-dialer-20261216.040357</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261216.040357"><b>Cloud Dialer · 20261216.040357</b></a> &nbsp;<code>cloud-comms-dialer-20261216.040357</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2179,7 +2179,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.153943"><b>Cloud Chat · 20261216.153943</b></a> &nbsp;<code>cloud-comms-chat-20261216.153943</code> &nbsp;<sub>Published 10 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.153943"><b>Cloud Chat · 20261216.153943</b></a> &nbsp;<code>cloud-comms-chat-20261216.153943</code> &nbsp;<sub>Published 12 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2190,7 +2190,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.083813"><b>Cloud Chat · 20261216.083813</b></a> &nbsp;<code>cloud-comms-chat-20261216.083813</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.083813"><b>Cloud Chat · 20261216.083813</b></a> &nbsp;<code>cloud-comms-chat-20261216.083813</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2201,7 +2201,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.081520"><b>Cloud Chat · 20261216.081520</b></a> &nbsp;<code>cloud-comms-chat-20261216.081520</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.081520"><b>Cloud Chat · 20261216.081520</b></a> &nbsp;<code>cloud-comms-chat-20261216.081520</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2212,7 +2212,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.055557"><b>Cloud Chat · 20261216.055557</b></a> &nbsp;<code>cloud-comms-chat-20261216.055557</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.055557"><b>Cloud Chat · 20261216.055557</b></a> &nbsp;<code>cloud-comms-chat-20261216.055557</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2223,7 +2223,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.042449"><b>Cloud Chat · 20261216.042449</b></a> &nbsp;<code>cloud-comms-chat-20261216.042449</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.042449"><b>Cloud Chat · 20261216.042449</b></a> &nbsp;<code>cloud-comms-chat-20261216.042449</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2234,7 +2234,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.040357"><b>Cloud Chat · 20261216.040357</b></a> &nbsp;<code>cloud-comms-chat-20261216.040357</code> &nbsp;<sub>Published 11 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261216.040357"><b>Cloud Chat · 20261216.040357</b></a> &nbsp;<code>cloud-comms-chat-20261216.040357</code> &nbsp;<sub>Published 12 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2245,7 +2245,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261215.174153"><b>Cloud Matrix · 20261215.174153</b></a> &nbsp;<code>cloud-comms-matrix-20261215.174153</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261215.174153"><b>Cloud Matrix · 20261215.174153</b></a> &nbsp;<code>cloud-comms-matrix-20261215.174153</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2256,7 +2256,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261215.173213"><b>Cloud Matrix · 20261215.173213</b></a> &nbsp;<code>cloud-comms-matrix-20261215.173213</code> &nbsp;<sub>Published 11 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261215.173213"><b>Cloud Matrix · 20261215.173213</b></a> &nbsp;<code>cloud-comms-matrix-20261215.173213</code> &nbsp;<sub>Published 12 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2267,7 +2267,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261215.181123"><b>Cloud Mail · 20261215.181123</b></a> &nbsp;<code>cloud-comms-mail-20261215.181123</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261215.181123"><b>Cloud Mail · 20261215.181123</b></a> &nbsp;<code>cloud-comms-mail-20261215.181123</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2278,7 +2278,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261215.173213"><b>Cloud Mail · 20261215.173213</b></a> &nbsp;<code>cloud-comms-mail-20261215.173213</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261215.173213"><b>Cloud Mail · 20261215.173213</b></a> &nbsp;<code>cloud-comms-mail-20261215.173213</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2289,7 +2289,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261215.174153"><b>Cloud Dialer · 20261215.174153</b></a> &nbsp;<code>cloud-comms-dialer-20261215.174153</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261215.174153"><b>Cloud Dialer · 20261215.174153</b></a> &nbsp;<code>cloud-comms-dialer-20261215.174153</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2300,7 +2300,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261215.173213"><b>Cloud Dialer · 20261215.173213</b></a> &nbsp;<code>cloud-comms-dialer-20261215.173213</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261215.173213"><b>Cloud Dialer · 20261215.173213</b></a> &nbsp;<code>cloud-comms-dialer-20261215.173213</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2311,7 +2311,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261215.174153"><b>Cloud Chat · 20261215.174153</b></a> &nbsp;<code>cloud-comms-chat-20261215.174153</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261215.174153"><b>Cloud Chat · 20261215.174153</b></a> &nbsp;<code>cloud-comms-chat-20261215.174153</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2322,7 +2322,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261215.173213"><b>Cloud Chat · 20261215.173213</b></a> &nbsp;<code>cloud-comms-chat-20261215.173213</code> &nbsp;<sub>Published 11 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261215.173213"><b>Cloud Chat · 20261215.173213</b></a> &nbsp;<code>cloud-comms-chat-20261215.173213</code> &nbsp;<sub>Published 12 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2333,7 +2333,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261214.064235"><b>Cloud Matrix · 20261214.064235</b></a> &nbsp;<code>cloud-comms-matrix-20261214.064235</code> &nbsp;<sub>Published 13 days ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261214.064235"><b>Cloud Matrix · 20261214.064235</b></a> &nbsp;<code>cloud-comms-matrix-20261214.064235</code> &nbsp;<sub>Published 14 days ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2344,7 +2344,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261214.051744"><b>Cloud Matrix · 20261214.051744</b></a> &nbsp;<code>cloud-comms-matrix-20261214.051744</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261214.051744"><b>Cloud Matrix · 20261214.051744</b></a> &nbsp;<code>cloud-comms-matrix-20261214.051744</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2355,7 +2355,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261214.035930"><b>Cloud Matrix · 20261214.035930</b></a> &nbsp;<code>cloud-comms-matrix-20261214.035930</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261214.035930"><b>Cloud Matrix · 20261214.035930</b></a> &nbsp;<code>cloud-comms-matrix-20261214.035930</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2366,7 +2366,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261214.064235"><b>Cloud Mail · 20261214.064235</b></a> &nbsp;<code>cloud-comms-mail-20261214.064235</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261214.064235"><b>Cloud Mail · 20261214.064235</b></a> &nbsp;<code>cloud-comms-mail-20261214.064235</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2377,7 +2377,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261214.064235"><b>Cloud Dialer · 20261214.064235</b></a> &nbsp;<code>cloud-comms-dialer-20261214.064235</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261214.064235"><b>Cloud Dialer · 20261214.064235</b></a> &nbsp;<code>cloud-comms-dialer-20261214.064235</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2388,7 +2388,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261214.051744"><b>Cloud Dialer · 20261214.051744</b></a> &nbsp;<code>cloud-comms-dialer-20261214.051744</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261214.051744"><b>Cloud Dialer · 20261214.051744</b></a> &nbsp;<code>cloud-comms-dialer-20261214.051744</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2399,7 +2399,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261214.035930"><b>Cloud Dialer · 20261214.035930</b></a> &nbsp;<code>cloud-comms-dialer-20261214.035930</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261214.035930"><b>Cloud Dialer · 20261214.035930</b></a> &nbsp;<code>cloud-comms-dialer-20261214.035930</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2410,7 +2410,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261214.064235"><b>Cloud Chat · 20261214.064235</b></a> &nbsp;<code>cloud-comms-chat-20261214.064235</code> &nbsp;<sub>Published 13 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261214.064235"><b>Cloud Chat · 20261214.064235</b></a> &nbsp;<code>cloud-comms-chat-20261214.064235</code> &nbsp;<sub>Published 14 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2421,7 +2421,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261214.051744"><b>Cloud Chat · 20261214.051744</b></a> &nbsp;<code>cloud-comms-chat-20261214.051744</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261214.051744"><b>Cloud Chat · 20261214.051744</b></a> &nbsp;<code>cloud-comms-chat-20261214.051744</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2432,7 +2432,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261214.035930"><b>Cloud Chat · 20261214.035930</b></a> &nbsp;<code>cloud-comms-chat-20261214.035930</code> &nbsp;<sub>Published 13 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261214.035930"><b>Cloud Chat · 20261214.035930</b></a> &nbsp;<code>cloud-comms-chat-20261214.035930</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2443,7 +2443,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195931"><b>Cloud Matrix · 20261212.195931</b></a> &nbsp;<code>cloud-comms-matrix-20261212.195931</code> &nbsp;<sub>Published 14 days ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195931"><b>Cloud Matrix · 20261212.195931</b></a> &nbsp;<code>cloud-comms-matrix-20261212.195931</code> &nbsp;<sub>Published 15 days ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2454,7 +2454,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195207"><b>Cloud Matrix · 20261212.195207</b></a> &nbsp;<code>cloud-comms-matrix-20261212.195207</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.195207"><b>Cloud Matrix · 20261212.195207</b></a> &nbsp;<code>cloud-comms-matrix-20261212.195207</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2465,7 +2465,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.182116"><b>Cloud Matrix · 20261212.182116</b></a> &nbsp;<code>cloud-comms-matrix-20261212.182116</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.182116"><b>Cloud Matrix · 20261212.182116</b></a> &nbsp;<code>cloud-comms-matrix-20261212.182116</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2476,7 +2476,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.163050"><b>Cloud Matrix · 20261212.163050</b></a> &nbsp;<code>cloud-comms-matrix-20261212.163050</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.163050"><b>Cloud Matrix · 20261212.163050</b></a> &nbsp;<code>cloud-comms-matrix-20261212.163050</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2487,7 +2487,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.090914"><b>Cloud Matrix · 20261212.090914</b></a> &nbsp;<code>cloud-comms-matrix-20261212.090914</code> &nbsp;<sub>Published 15 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.090914"><b>Cloud Matrix · 20261212.090914</b></a> &nbsp;<code>cloud-comms-matrix-20261212.090914</code> &nbsp;<sub>Published 16 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2498,7 +2498,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.085653"><b>Cloud Matrix · 20261212.085653</b></a> &nbsp;<code>cloud-comms-matrix-20261212.085653</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.085653"><b>Cloud Matrix · 20261212.085653</b></a> &nbsp;<code>cloud-comms-matrix-20261212.085653</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2509,7 +2509,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.081746"><b>Cloud Matrix · 20261212.081746</b></a> &nbsp;<code>cloud-comms-matrix-20261212.081746</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.081746"><b>Cloud Matrix · 20261212.081746</b></a> &nbsp;<code>cloud-comms-matrix-20261212.081746</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2520,7 +2520,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.063845"><b>Cloud Matrix · 20261212.063845</b></a> &nbsp;<code>cloud-comms-matrix-20261212.063845</code> &nbsp;<sub>Published 15 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.063845"><b>Cloud Matrix · 20261212.063845</b></a> &nbsp;<code>cloud-comms-matrix-20261212.063845</code> &nbsp;<sub>Published 16 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2531,7 +2531,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.055026"><b>Cloud Matrix · 20261212.055026</b></a> &nbsp;<code>cloud-comms-matrix-20261212.055026</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261212.055026"><b>Cloud Matrix · 20261212.055026</b></a> &nbsp;<code>cloud-comms-matrix-20261212.055026</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2542,7 +2542,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195828"><b>Cloud Mail · 20261212.195828</b></a> &nbsp;<code>cloud-comms-mail-20261212.195828</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195828"><b>Cloud Mail · 20261212.195828</b></a> &nbsp;<code>cloud-comms-mail-20261212.195828</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2553,7 +2553,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195207"><b>Cloud Mail · 20261212.195207</b></a> &nbsp;<code>cloud-comms-mail-20261212.195207</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.195207"><b>Cloud Mail · 20261212.195207</b></a> &nbsp;<code>cloud-comms-mail-20261212.195207</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2564,7 +2564,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.185829"><b>Cloud Mail · 20261212.185829</b></a> &nbsp;<code>cloud-comms-mail-20261212.185829</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.185829"><b>Cloud Mail · 20261212.185829</b></a> &nbsp;<code>cloud-comms-mail-20261212.185829</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2575,7 +2575,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.163050"><b>Cloud Mail · 20261212.163050</b></a> &nbsp;<code>cloud-comms-mail-20261212.163050</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.163050"><b>Cloud Mail · 20261212.163050</b></a> &nbsp;<code>cloud-comms-mail-20261212.163050</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2586,7 +2586,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.104327"><b>Cloud Mail · 20261212.104327</b></a> &nbsp;<code>cloud-comms-mail-20261212.104327</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.104327"><b>Cloud Mail · 20261212.104327</b></a> &nbsp;<code>cloud-comms-mail-20261212.104327</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2597,7 +2597,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.090914"><b>Cloud Mail · 20261212.090914</b></a> &nbsp;<code>cloud-comms-mail-20261212.090914</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.090914"><b>Cloud Mail · 20261212.090914</b></a> &nbsp;<code>cloud-comms-mail-20261212.090914</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2608,7 +2608,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.072047"><b>Cloud Mail · 20261212.072047</b></a> &nbsp;<code>cloud-comms-mail-20261212.072047</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.072047"><b>Cloud Mail · 20261212.072047</b></a> &nbsp;<code>cloud-comms-mail-20261212.072047</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2619,7 +2619,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.071412"><b>Cloud Mail · 20261212.071412</b></a> &nbsp;<code>cloud-comms-mail-20261212.071412</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.071412"><b>Cloud Mail · 20261212.071412</b></a> &nbsp;<code>cloud-comms-mail-20261212.071412</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2630,7 +2630,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.041324"><b>Cloud Mail · 20261212.041324</b></a> &nbsp;<code>cloud-comms-mail-20261212.041324</code> &nbsp;<sub>Published 15 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261212.041324"><b>Cloud Mail · 20261212.041324</b></a> &nbsp;<code>cloud-comms-mail-20261212.041324</code> &nbsp;<sub>Published 16 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2641,7 +2641,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195725"><b>Cloud Dialer · 20261212.195725</b></a> &nbsp;<code>cloud-comms-dialer-20261212.195725</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195725"><b>Cloud Dialer · 20261212.195725</b></a> &nbsp;<code>cloud-comms-dialer-20261212.195725</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2652,7 +2652,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195207"><b>Cloud Dialer · 20261212.195207</b></a> &nbsp;<code>cloud-comms-dialer-20261212.195207</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.195207"><b>Cloud Dialer · 20261212.195207</b></a> &nbsp;<code>cloud-comms-dialer-20261212.195207</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2663,7 +2663,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.182116"><b>Cloud Dialer · 20261212.182116</b></a> &nbsp;<code>cloud-comms-dialer-20261212.182116</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.182116"><b>Cloud Dialer · 20261212.182116</b></a> &nbsp;<code>cloud-comms-dialer-20261212.182116</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2674,7 +2674,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.181036"><b>Cloud Dialer · 20261212.181036</b></a> &nbsp;<code>cloud-comms-dialer-20261212.181036</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.181036"><b>Cloud Dialer · 20261212.181036</b></a> &nbsp;<code>cloud-comms-dialer-20261212.181036</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2685,7 +2685,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.173737"><b>Cloud Dialer · 20261212.173737</b></a> &nbsp;<code>cloud-comms-dialer-20261212.173737</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.173737"><b>Cloud Dialer · 20261212.173737</b></a> &nbsp;<code>cloud-comms-dialer-20261212.173737</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2696,7 +2696,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.102139"><b>Cloud Dialer · 20261212.102139</b></a> &nbsp;<code>cloud-comms-dialer-20261212.102139</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.102139"><b>Cloud Dialer · 20261212.102139</b></a> &nbsp;<code>cloud-comms-dialer-20261212.102139</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2707,7 +2707,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.085653"><b>Cloud Dialer · 20261212.085653</b></a> &nbsp;<code>cloud-comms-dialer-20261212.085653</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.085653"><b>Cloud Dialer · 20261212.085653</b></a> &nbsp;<code>cloud-comms-dialer-20261212.085653</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2718,7 +2718,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.081746"><b>Cloud Dialer · 20261212.081746</b></a> &nbsp;<code>cloud-comms-dialer-20261212.081746</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.081746"><b>Cloud Dialer · 20261212.081746</b></a> &nbsp;<code>cloud-comms-dialer-20261212.081746</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2729,7 +2729,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.072347"><b>Cloud Dialer · 20261212.072347</b></a> &nbsp;<code>cloud-comms-dialer-20261212.072347</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.072347"><b>Cloud Dialer · 20261212.072347</b></a> &nbsp;<code>cloud-comms-dialer-20261212.072347</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2740,7 +2740,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.063845"><b>Cloud Dialer · 20261212.063845</b></a> &nbsp;<code>cloud-comms-dialer-20261212.063845</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.063845"><b>Cloud Dialer · 20261212.063845</b></a> &nbsp;<code>cloud-comms-dialer-20261212.063845</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2751,7 +2751,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.055026"><b>Cloud Dialer · 20261212.055026</b></a> &nbsp;<code>cloud-comms-dialer-20261212.055026</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261212.055026"><b>Cloud Dialer · 20261212.055026</b></a> &nbsp;<code>cloud-comms-dialer-20261212.055026</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2762,7 +2762,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195725"><b>Cloud Chat · 20261212.195725</b></a> &nbsp;<code>cloud-comms-chat-20261212.195725</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195725"><b>Cloud Chat · 20261212.195725</b></a> &nbsp;<code>cloud-comms-chat-20261212.195725</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2773,7 +2773,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195207"><b>Cloud Chat · 20261212.195207</b></a> &nbsp;<code>cloud-comms-chat-20261212.195207</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.195207"><b>Cloud Chat · 20261212.195207</b></a> &nbsp;<code>cloud-comms-chat-20261212.195207</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2784,7 +2784,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.182116"><b>Cloud Chat · 20261212.182116</b></a> &nbsp;<code>cloud-comms-chat-20261212.182116</code> &nbsp;<sub>Published 14 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.182116"><b>Cloud Chat · 20261212.182116</b></a> &nbsp;<code>cloud-comms-chat-20261212.182116</code> &nbsp;<sub>Published 15 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2795,7 +2795,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.165450"><b>Cloud Chat · 20261212.165450</b></a> &nbsp;<code>cloud-comms-chat-20261212.165450</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.165450"><b>Cloud Chat · 20261212.165450</b></a> &nbsp;<code>cloud-comms-chat-20261212.165450</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2806,7 +2806,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.163050"><b>Cloud Chat · 20261212.163050</b></a> &nbsp;<code>cloud-comms-chat-20261212.163050</code> &nbsp;<sub>Published 14 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.163050"><b>Cloud Chat · 20261212.163050</b></a> &nbsp;<code>cloud-comms-chat-20261212.163050</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2817,7 +2817,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.090914"><b>Cloud Chat · 20261212.090914</b></a> &nbsp;<code>cloud-comms-chat-20261212.090914</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.090914"><b>Cloud Chat · 20261212.090914</b></a> &nbsp;<code>cloud-comms-chat-20261212.090914</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2828,7 +2828,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.085653"><b>Cloud Chat · 20261212.085653</b></a> &nbsp;<code>cloud-comms-chat-20261212.085653</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.085653"><b>Cloud Chat · 20261212.085653</b></a> &nbsp;<code>cloud-comms-chat-20261212.085653</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2839,7 +2839,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.081746"><b>Cloud Chat · 20261212.081746</b></a> &nbsp;<code>cloud-comms-chat-20261212.081746</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.081746"><b>Cloud Chat · 20261212.081746</b></a> &nbsp;<code>cloud-comms-chat-20261212.081746</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2850,7 +2850,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.063845"><b>Cloud Chat · 20261212.063845</b></a> &nbsp;<code>cloud-comms-chat-20261212.063845</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.063845"><b>Cloud Chat · 20261212.063845</b></a> &nbsp;<code>cloud-comms-chat-20261212.063845</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2861,7 +2861,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.055026"><b>Cloud Chat · 20261212.055026</b></a> &nbsp;<code>cloud-comms-chat-20261212.055026</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.055026"><b>Cloud Chat · 20261212.055026</b></a> &nbsp;<code>cloud-comms-chat-20261212.055026</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2872,7 +2872,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.053040"><b>Cloud Chat · 20261212.053040</b></a> &nbsp;<code>cloud-comms-chat-20261212.053040</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261212.053040"><b>Cloud Chat · 20261212.053040</b></a> &nbsp;<code>cloud-comms-chat-20261212.053040</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2883,7 +2883,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.145223"><b>Cloud Matrix · 20261211.145223</b></a> &nbsp;<code>cloud-comms-matrix-20261211.145223</code> &nbsp;<sub>Published 15 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.145223"><b>Cloud Matrix · 20261211.145223</b></a> &nbsp;<code>cloud-comms-matrix-20261211.145223</code> &nbsp;<sub>Published 17 days ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2894,7 +2894,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.133115"><b>Cloud Matrix · 20261211.133115</b></a> &nbsp;<code>cloud-comms-matrix-20261211.133115</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261211.133115"><b>Cloud Matrix · 20261211.133115</b></a> &nbsp;<code>cloud-comms-matrix-20261211.133115</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2905,7 +2905,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.181308"><b>Cloud Mail · 20261211.181308</b></a> &nbsp;<code>cloud-comms-mail-20261211.181308</code> &nbsp;<sub>Published 15 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.181308"><b>Cloud Mail · 20261211.181308</b></a> &nbsp;<code>cloud-comms-mail-20261211.181308</code> &nbsp;<sub>Published 16 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2916,7 +2916,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.155618"><b>Cloud Mail · 20261211.155618</b></a> &nbsp;<code>cloud-comms-mail-20261211.155618</code> &nbsp;<sub>Published 15 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.155618"><b>Cloud Mail · 20261211.155618</b></a> &nbsp;<code>cloud-comms-mail-20261211.155618</code> &nbsp;<sub>Published 17 days ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2927,7 +2927,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.145223"><b>Cloud Mail · 20261211.145223</b></a> &nbsp;<code>cloud-comms-mail-20261211.145223</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.145223"><b>Cloud Mail · 20261211.145223</b></a> &nbsp;<code>cloud-comms-mail-20261211.145223</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2938,7 +2938,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.143325"><b>Cloud Mail · 20261211.143325</b></a> &nbsp;<code>cloud-comms-mail-20261211.143325</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.143325"><b>Cloud Mail · 20261211.143325</b></a> &nbsp;<code>cloud-comms-mail-20261211.143325</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2949,7 +2949,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.135747"><b>Cloud Mail · 20261211.135747</b></a> &nbsp;<code>cloud-comms-mail-20261211.135747</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.135747"><b>Cloud Mail · 20261211.135747</b></a> &nbsp;<code>cloud-comms-mail-20261211.135747</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2960,7 +2960,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.074118"><b>Cloud Mail · 20261211.074118</b></a> &nbsp;<code>cloud-comms-mail-20261211.074118</code> &nbsp;<sub>Published 16 days ago · 1 asset · 17 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.074118"><b>Cloud Mail · 20261211.074118</b></a> &nbsp;<code>cloud-comms-mail-20261211.074118</code> &nbsp;<sub>Published 17 days ago · 1 asset · 17 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2971,7 +2971,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051306"><b>Cloud Mail · 20261211.051306</b></a> &nbsp;<code>cloud-comms-mail-20261211.051306</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051306"><b>Cloud Mail · 20261211.051306</b></a> &nbsp;<code>cloud-comms-mail-20261211.051306</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2982,7 +2982,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051021"><b>Cloud Mail · 20261211.051021</b></a> &nbsp;<code>cloud-comms-mail-20261211.051021</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.051021"><b>Cloud Mail · 20261211.051021</b></a> &nbsp;<code>cloud-comms-mail-20261211.051021</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -2993,7 +2993,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.043849"><b>Cloud Mail · 20261211.043849</b></a> &nbsp;<code>cloud-comms-mail-20261211.043849</code> &nbsp;<sub>Published 16 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261211.043849"><b>Cloud Mail · 20261211.043849</b></a> &nbsp;<code>cloud-comms-mail-20261211.043849</code> &nbsp;<sub>Published 17 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3004,7 +3004,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.145223"><b>Cloud Dialer · 20261211.145223</b></a> &nbsp;<code>cloud-comms-dialer-20261211.145223</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.145223"><b>Cloud Dialer · 20261211.145223</b></a> &nbsp;<code>cloud-comms-dialer-20261211.145223</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3015,7 +3015,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.125529"><b>Cloud Dialer · 20261211.125529</b></a> &nbsp;<code>cloud-comms-dialer-20261211.125529</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.125529"><b>Cloud Dialer · 20261211.125529</b></a> &nbsp;<code>cloud-comms-dialer-20261211.125529</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3026,7 +3026,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.054927"><b>Cloud Dialer · 20261211.054927</b></a> &nbsp;<code>cloud-comms-dialer-20261211.054927</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261211.054927"><b>Cloud Dialer · 20261211.054927</b></a> &nbsp;<code>cloud-comms-dialer-20261211.054927</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3037,7 +3037,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.151821"><b>Cloud Chat · 20261211.151821</b></a> &nbsp;<code>cloud-comms-chat-20261211.151821</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.151821"><b>Cloud Chat · 20261211.151821</b></a> &nbsp;<code>cloud-comms-chat-20261211.151821</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3048,7 +3048,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125954"><b>Cloud Chat · 20261211.125954</b></a> &nbsp;<code>cloud-comms-chat-20261211.125954</code> &nbsp;<sub>Published 15 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125954"><b>Cloud Chat · 20261211.125954</b></a> &nbsp;<code>cloud-comms-chat-20261211.125954</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3059,7 +3059,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125529"><b>Cloud Chat · 20261211.125529</b></a> &nbsp;<code>cloud-comms-chat-20261211.125529</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.125529"><b>Cloud Chat · 20261211.125529</b></a> &nbsp;<code>cloud-comms-chat-20261211.125529</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3070,7 +3070,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.070118"><b>Cloud Chat · 20261211.070118</b></a> &nbsp;<code>cloud-comms-chat-20261211.070118</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.070118"><b>Cloud Chat · 20261211.070118</b></a> &nbsp;<code>cloud-comms-chat-20261211.070118</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3081,7 +3081,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.064211"><b>Cloud Chat · 20261211.064211</b></a> &nbsp;<code>cloud-comms-chat-20261211.064211</code> &nbsp;<sub>Published 16 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261211.064211"><b>Cloud Chat · 20261211.064211</b></a> &nbsp;<code>cloud-comms-chat-20261211.064211</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3092,7 +3092,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.131631"><b>Cloud Mail · 20261210.131631</b></a> &nbsp;<code>cloud-comms-mail-20261210.131631</code> &nbsp;<sub>Published 17 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.131631"><b>Cloud Mail · 20261210.131631</b></a> &nbsp;<code>cloud-comms-mail-20261210.131631</code> &nbsp;<sub>Published 18 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3103,7 +3103,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.071802"><b>Cloud Mail · 20261210.071802</b></a> &nbsp;<code>cloud-comms-mail-20261210.071802</code> &nbsp;<sub>Published 17 days ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.071802"><b>Cloud Mail · 20261210.071802</b></a> &nbsp;<code>cloud-comms-mail-20261210.071802</code> &nbsp;<sub>Published 18 days ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3114,7 +3114,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.055221"><b>Cloud Mail · 20261210.055221</b></a> &nbsp;<code>cloud-comms-mail-20261210.055221</code> &nbsp;<sub>Published 17 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261210.055221"><b>Cloud Mail · 20261210.055221</b></a> &nbsp;<code>cloud-comms-mail-20261210.055221</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3125,7 +3125,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.115612"><b>Cloud Mail · 20261209.115612</b></a> &nbsp;<code>cloud-comms-mail-20261209.115612</code> &nbsp;<sub>Published 18 days ago · 1 asset · 19 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.115612"><b>Cloud Mail · 20261209.115612</b></a> &nbsp;<code>cloud-comms-mail-20261209.115612</code> &nbsp;<sub>Published 19 days ago · 1 asset · 19 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3136,7 +3136,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.112523"><b>Cloud Mail · 20261209.112523</b></a> &nbsp;<code>cloud-comms-mail-20261209.112523</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.112523"><b>Cloud Mail · 20261209.112523</b></a> &nbsp;<code>cloud-comms-mail-20261209.112523</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3147,7 +3147,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.110046"><b>Cloud Mail · 20261209.110046</b></a> &nbsp;<code>cloud-comms-mail-20261209.110046</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.110046"><b>Cloud Mail · 20261209.110046</b></a> &nbsp;<code>cloud-comms-mail-20261209.110046</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3158,7 +3158,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.102419"><b>Cloud Mail · 20261209.102419</b></a> &nbsp;<code>cloud-comms-mail-20261209.102419</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.102419"><b>Cloud Mail · 20261209.102419</b></a> &nbsp;<code>cloud-comms-mail-20261209.102419</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3169,7 +3169,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.091945"><b>Cloud Mail · 20261209.091945</b></a> &nbsp;<code>cloud-comms-mail-20261209.091945</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.091945"><b>Cloud Mail · 20261209.091945</b></a> &nbsp;<code>cloud-comms-mail-20261209.091945</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3180,7 +3180,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.081249"><b>Cloud Mail · 20261209.081249</b></a> &nbsp;<code>cloud-comms-mail-20261209.081249</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.081249"><b>Cloud Mail · 20261209.081249</b></a> &nbsp;<code>cloud-comms-mail-20261209.081249</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3191,7 +3191,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.075201"><b>Cloud Mail · 20261209.075201</b></a> &nbsp;<code>cloud-comms-mail-20261209.075201</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.075201"><b>Cloud Mail · 20261209.075201</b></a> &nbsp;<code>cloud-comms-mail-20261209.075201</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3202,7 +3202,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.072513"><b>Cloud Mail · 20261209.072513</b></a> &nbsp;<code>cloud-comms-mail-20261209.072513</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.072513"><b>Cloud Mail · 20261209.072513</b></a> &nbsp;<code>cloud-comms-mail-20261209.072513</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3213,7 +3213,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.070725"><b>Cloud Mail · 20261209.070725</b></a> &nbsp;<code>cloud-comms-mail-20261209.070725</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.070725"><b>Cloud Mail · 20261209.070725</b></a> &nbsp;<code>cloud-comms-mail-20261209.070725</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3224,7 +3224,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.064531"><b>Cloud Mail · 20261209.064531</b></a> &nbsp;<code>cloud-comms-mail-20261209.064531</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.064531"><b>Cloud Mail · 20261209.064531</b></a> &nbsp;<code>cloud-comms-mail-20261209.064531</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3235,7 +3235,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.051548"><b>Cloud Mail · 20261209.051548</b></a> &nbsp;<code>cloud-comms-mail-20261209.051548</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.051548"><b>Cloud Mail · 20261209.051548</b></a> &nbsp;<code>cloud-comms-mail-20261209.051548</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3246,7 +3246,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.035704"><b>Cloud Mail · 20261209.035704</b></a> &nbsp;<code>cloud-comms-mail-20261209.035704</code> &nbsp;<sub>Published 18 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261209.035704"><b>Cloud Mail · 20261209.035704</b></a> &nbsp;<code>cloud-comms-mail-20261209.035704</code> &nbsp;<sub>Published 19 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3257,7 +3257,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.032805"><b>Cloud Matrix · 20261205.032805</b></a> &nbsp;<code>cloud-comms-matrix-20261205.032805</code> &nbsp;<sub>Published 22 days ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.032805"><b>Cloud Matrix · 20261205.032805</b></a> &nbsp;<code>cloud-comms-matrix-20261205.032805</code> &nbsp;<sub>Published 23 days ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3268,7 +3268,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.005056"><b>Cloud Matrix · 20261205.005056</b></a> &nbsp;<code>cloud-comms-matrix-20261205.005056</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261205.005056"><b>Cloud Matrix · 20261205.005056</b></a> &nbsp;<code>cloud-comms-matrix-20261205.005056</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3279,7 +3279,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.053733"><b>Cloud Mail · 20261205.053733</b></a> &nbsp;<code>cloud-comms-mail-20261205.053733</code> &nbsp;<sub>Published 22 days ago · 1 asset · 52 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.053733"><b>Cloud Mail · 20261205.053733</b></a> &nbsp;<code>cloud-comms-mail-20261205.053733</code> &nbsp;<sub>Published 23 days ago · 1 asset · 52 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3290,7 +3290,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.043534"><b>Cloud Mail · 20261205.043534</b></a> &nbsp;<code>cloud-comms-mail-20261205.043534</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.043534"><b>Cloud Mail · 20261205.043534</b></a> &nbsp;<code>cloud-comms-mail-20261205.043534</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3301,7 +3301,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.030849"><b>Cloud Mail · 20261205.030849</b></a> &nbsp;<code>cloud-comms-mail-20261205.030849</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.030849"><b>Cloud Mail · 20261205.030849</b></a> &nbsp;<code>cloud-comms-mail-20261205.030849</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3312,7 +3312,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.005056"><b>Cloud Mail · 20261205.005056</b></a> &nbsp;<code>cloud-comms-mail-20261205.005056</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261205.005056"><b>Cloud Mail · 20261205.005056</b></a> &nbsp;<code>cloud-comms-mail-20261205.005056</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3323,7 +3323,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.032805"><b>Cloud Dialer · 20261205.032805</b></a> &nbsp;<code>cloud-comms-dialer-20261205.032805</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.032805"><b>Cloud Dialer · 20261205.032805</b></a> &nbsp;<code>cloud-comms-dialer-20261205.032805</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3334,7 +3334,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.005056"><b>Cloud Dialer · 20261205.005056</b></a> &nbsp;<code>cloud-comms-dialer-20261205.005056</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261205.005056"><b>Cloud Dialer · 20261205.005056</b></a> &nbsp;<code>cloud-comms-dialer-20261205.005056</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3345,7 +3345,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.032805"><b>Cloud Chat · 20261205.032805</b></a> &nbsp;<code>cloud-comms-chat-20261205.032805</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.032805"><b>Cloud Chat · 20261205.032805</b></a> &nbsp;<code>cloud-comms-chat-20261205.032805</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3356,7 +3356,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.005056"><b>Cloud Chat · 20261205.005056</b></a> &nbsp;<code>cloud-comms-chat-20261205.005056</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261205.005056"><b>Cloud Chat · 20261205.005056</b></a> &nbsp;<code>cloud-comms-chat-20261205.005056</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3367,7 +3367,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.221723"><b>Cloud Matrix · 20261204.221723</b></a> &nbsp;<code>cloud-comms-matrix-20261204.221723</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.221723"><b>Cloud Matrix · 20261204.221723</b></a> &nbsp;<code>cloud-comms-matrix-20261204.221723</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3378,7 +3378,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.211422"><b>Cloud Matrix · 20261204.211422</b></a> &nbsp;<code>cloud-comms-matrix-20261204.211422</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.211422"><b>Cloud Matrix · 20261204.211422</b></a> &nbsp;<code>cloud-comms-matrix-20261204.211422</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3389,7 +3389,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.205521"><b>Cloud Matrix · 20261204.205521</b></a> &nbsp;<code>cloud-comms-matrix-20261204.205521</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.205521"><b>Cloud Matrix · 20261204.205521</b></a> &nbsp;<code>cloud-comms-matrix-20261204.205521</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3400,7 +3400,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.182843"><b>Cloud Matrix · 20261204.182843</b></a> &nbsp;<code>cloud-comms-matrix-20261204.182843</code> &nbsp;<sub>Published 22 days ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.182843"><b>Cloud Matrix · 20261204.182843</b></a> &nbsp;<code>cloud-comms-matrix-20261204.182843</code> &nbsp;<sub>Published 23 days ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3411,7 +3411,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.115448"><b>Cloud Matrix · 20261204.115448</b></a> &nbsp;<code>cloud-comms-matrix-20261204.115448</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.115448"><b>Cloud Matrix · 20261204.115448</b></a> &nbsp;<code>cloud-comms-matrix-20261204.115448</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3422,7 +3422,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.104529"><b>Cloud Matrix · 20261204.104529</b></a> &nbsp;<code>cloud-comms-matrix-20261204.104529</code> &nbsp;<sub>Published 23 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.104529"><b>Cloud Matrix · 20261204.104529</b></a> &nbsp;<code>cloud-comms-matrix-20261204.104529</code> &nbsp;<sub>Published 24 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3433,7 +3433,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.083101"><b>Cloud Matrix · 20261204.083101</b></a> &nbsp;<code>cloud-comms-matrix-20261204.083101</code> &nbsp;<sub>Published 23 days ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.083101"><b>Cloud Matrix · 20261204.083101</b></a> &nbsp;<code>cloud-comms-matrix-20261204.083101</code> &nbsp;<sub>Published 24 days ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3444,7 +3444,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.065916"><b>Cloud Matrix · 20261204.065916</b></a> &nbsp;<code>cloud-comms-matrix-20261204.065916</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.065916"><b>Cloud Matrix · 20261204.065916</b></a> &nbsp;<code>cloud-comms-matrix-20261204.065916</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3455,7 +3455,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.055116"><b>Cloud Matrix · 20261204.055116</b></a> &nbsp;<code>cloud-comms-matrix-20261204.055116</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261204.055116"><b>Cloud Matrix · 20261204.055116</b></a> &nbsp;<code>cloud-comms-matrix-20261204.055116</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3466,7 +3466,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.221723"><b>Cloud Mail · 20261204.221723</b></a> &nbsp;<code>cloud-comms-mail-20261204.221723</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.221723"><b>Cloud Mail · 20261204.221723</b></a> &nbsp;<code>cloud-comms-mail-20261204.221723</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3477,7 +3477,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.211422"><b>Cloud Mail · 20261204.211422</b></a> &nbsp;<code>cloud-comms-mail-20261204.211422</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.211422"><b>Cloud Mail · 20261204.211422</b></a> &nbsp;<code>cloud-comms-mail-20261204.211422</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3488,7 +3488,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.182843"><b>Cloud Mail · 20261204.182843</b></a> &nbsp;<code>cloud-comms-mail-20261204.182843</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.182843"><b>Cloud Mail · 20261204.182843</b></a> &nbsp;<code>cloud-comms-mail-20261204.182843</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3499,7 +3499,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.115051"><b>Cloud Mail · 20261204.115051</b></a> &nbsp;<code>cloud-comms-mail-20261204.115051</code> &nbsp;<sub>Published 23 days ago · 1 asset · 11 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.115051"><b>Cloud Mail · 20261204.115051</b></a> &nbsp;<code>cloud-comms-mail-20261204.115051</code> &nbsp;<sub>Published 24 days ago · 1 asset · 11 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3510,7 +3510,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.104529"><b>Cloud Mail · 20261204.104529</b></a> &nbsp;<code>cloud-comms-mail-20261204.104529</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.104529"><b>Cloud Mail · 20261204.104529</b></a> &nbsp;<code>cloud-comms-mail-20261204.104529</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3521,7 +3521,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.100311"><b>Cloud Mail · 20261204.100311</b></a> &nbsp;<code>cloud-comms-mail-20261204.100311</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.100311"><b>Cloud Mail · 20261204.100311</b></a> &nbsp;<code>cloud-comms-mail-20261204.100311</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3532,7 +3532,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.083101"><b>Cloud Mail · 20261204.083101</b></a> &nbsp;<code>cloud-comms-mail-20261204.083101</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.083101"><b>Cloud Mail · 20261204.083101</b></a> &nbsp;<code>cloud-comms-mail-20261204.083101</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3543,7 +3543,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.075909"><b>Cloud Mail · 20261204.075909</b></a> &nbsp;<code>cloud-comms-mail-20261204.075909</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.075909"><b>Cloud Mail · 20261204.075909</b></a> &nbsp;<code>cloud-comms-mail-20261204.075909</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3554,7 +3554,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.055116"><b>Cloud Mail · 20261204.055116</b></a> &nbsp;<code>cloud-comms-mail-20261204.055116</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261204.055116"><b>Cloud Mail · 20261204.055116</b></a> &nbsp;<code>cloud-comms-mail-20261204.055116</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3565,7 +3565,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221723"><b>Cloud Dialer · 20261204.221723</b></a> &nbsp;<code>cloud-comms-dialer-20261204.221723</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221723"><b>Cloud Dialer · 20261204.221723</b></a> &nbsp;<code>cloud-comms-dialer-20261204.221723</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3576,7 +3576,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221239"><b>Cloud Dialer · 20261204.221239</b></a> &nbsp;<code>cloud-comms-dialer-20261204.221239</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.221239"><b>Cloud Dialer · 20261204.221239</b></a> &nbsp;<code>cloud-comms-dialer-20261204.221239</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3587,7 +3587,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.211422"><b>Cloud Dialer · 20261204.211422</b></a> &nbsp;<code>cloud-comms-dialer-20261204.211422</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.211422"><b>Cloud Dialer · 20261204.211422</b></a> &nbsp;<code>cloud-comms-dialer-20261204.211422</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3598,7 +3598,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.182843"><b>Cloud Dialer · 20261204.182843</b></a> &nbsp;<code>cloud-comms-dialer-20261204.182843</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.182843"><b>Cloud Dialer · 20261204.182843</b></a> &nbsp;<code>cloud-comms-dialer-20261204.182843</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3609,7 +3609,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.104529"><b>Cloud Dialer · 20261204.104529</b></a> &nbsp;<code>cloud-comms-dialer-20261204.104529</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.104529"><b>Cloud Dialer · 20261204.104529</b></a> &nbsp;<code>cloud-comms-dialer-20261204.104529</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3620,7 +3620,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.100311"><b>Cloud Dialer · 20261204.100311</b></a> &nbsp;<code>cloud-comms-dialer-20261204.100311</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.100311"><b>Cloud Dialer · 20261204.100311</b></a> &nbsp;<code>cloud-comms-dialer-20261204.100311</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3631,7 +3631,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.083101"><b>Cloud Dialer · 20261204.083101</b></a> &nbsp;<code>cloud-comms-dialer-20261204.083101</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.083101"><b>Cloud Dialer · 20261204.083101</b></a> &nbsp;<code>cloud-comms-dialer-20261204.083101</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3642,7 +3642,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.065916"><b>Cloud Dialer · 20261204.065916</b></a> &nbsp;<code>cloud-comms-dialer-20261204.065916</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.065916"><b>Cloud Dialer · 20261204.065916</b></a> &nbsp;<code>cloud-comms-dialer-20261204.065916</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3653,7 +3653,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.055116"><b>Cloud Dialer · 20261204.055116</b></a> &nbsp;<code>cloud-comms-dialer-20261204.055116</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261204.055116"><b>Cloud Dialer · 20261204.055116</b></a> &nbsp;<code>cloud-comms-dialer-20261204.055116</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3664,7 +3664,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.221723"><b>Cloud Chat · 20261204.221723</b></a> &nbsp;<code>cloud-comms-chat-20261204.221723</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.221723"><b>Cloud Chat · 20261204.221723</b></a> &nbsp;<code>cloud-comms-chat-20261204.221723</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3675,7 +3675,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.211422"><b>Cloud Chat · 20261204.211422</b></a> &nbsp;<code>cloud-comms-chat-20261204.211422</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.211422"><b>Cloud Chat · 20261204.211422</b></a> &nbsp;<code>cloud-comms-chat-20261204.211422</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3686,7 +3686,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.182843"><b>Cloud Chat · 20261204.182843</b></a> &nbsp;<code>cloud-comms-chat-20261204.182843</code> &nbsp;<sub>Published 22 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.182843"><b>Cloud Chat · 20261204.182843</b></a> &nbsp;<code>cloud-comms-chat-20261204.182843</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3697,7 +3697,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.104529"><b>Cloud Chat · 20261204.104529</b></a> &nbsp;<code>cloud-comms-chat-20261204.104529</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.104529"><b>Cloud Chat · 20261204.104529</b></a> &nbsp;<code>cloud-comms-chat-20261204.104529</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3708,7 +3708,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.083101"><b>Cloud Chat · 20261204.083101</b></a> &nbsp;<code>cloud-comms-chat-20261204.083101</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.083101"><b>Cloud Chat · 20261204.083101</b></a> &nbsp;<code>cloud-comms-chat-20261204.083101</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3719,7 +3719,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.065916"><b>Cloud Chat · 20261204.065916</b></a> &nbsp;<code>cloud-comms-chat-20261204.065916</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.065916"><b>Cloud Chat · 20261204.065916</b></a> &nbsp;<code>cloud-comms-chat-20261204.065916</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3730,7 +3730,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.055116"><b>Cloud Chat · 20261204.055116</b></a> &nbsp;<code>cloud-comms-chat-20261204.055116</code> &nbsp;<sub>Published 23 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261204.055116"><b>Cloud Chat · 20261204.055116</b></a> &nbsp;<code>cloud-comms-chat-20261204.055116</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3741,7 +3741,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261203.021120"><b>Cloud Matrix · 20261203.021120</b></a> &nbsp;<code>cloud-comms-matrix-20261203.021120</code> &nbsp;<sub>Published 24 days ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261203.021120"><b>Cloud Matrix · 20261203.021120</b></a> &nbsp;<code>cloud-comms-matrix-20261203.021120</code> &nbsp;<sub>Published 25 days ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3752,7 +3752,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261203.000214"><b>Cloud Mail · 20261203.000214</b></a> &nbsp;<code>cloud-comms-mail-20261203.000214</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261203.000214"><b>Cloud Mail · 20261203.000214</b></a> &nbsp;<code>cloud-comms-mail-20261203.000214</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3763,7 +3763,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.005627"><b>Cloud Dialer · 20261203.005627</b></a> &nbsp;<code>cloud-comms-dialer-20261203.005627</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.005627"><b>Cloud Dialer · 20261203.005627</b></a> &nbsp;<code>cloud-comms-dialer-20261203.005627</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3774,7 +3774,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.002944"><b>Cloud Dialer · 20261203.002944</b></a> &nbsp;<code>cloud-comms-dialer-20261203.002944</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261203.002944"><b>Cloud Dialer · 20261203.002944</b></a> &nbsp;<code>cloud-comms-dialer-20261203.002944</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3785,7 +3785,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261203.020949"><b>Cloud Chat · 20261203.020949</b></a> &nbsp;<code>cloud-comms-chat-20261203.020949</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261203.020949"><b>Cloud Chat · 20261203.020949</b></a> &nbsp;<code>cloud-comms-chat-20261203.020949</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3796,7 +3796,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.231553"><b>Cloud Matrix · 20261202.231553</b></a> &nbsp;<code>cloud-comms-matrix-20261202.231553</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.231553"><b>Cloud Matrix · 20261202.231553</b></a> &nbsp;<code>cloud-comms-matrix-20261202.231553</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3807,7 +3807,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.223742"><b>Cloud Matrix · 20261202.223742</b></a> &nbsp;<code>cloud-comms-matrix-20261202.223742</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.223742"><b>Cloud Matrix · 20261202.223742</b></a> &nbsp;<code>cloud-comms-matrix-20261202.223742</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3818,7 +3818,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.214400"><b>Cloud Matrix · 20261202.214400</b></a> &nbsp;<code>cloud-comms-matrix-20261202.214400</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.214400"><b>Cloud Matrix · 20261202.214400</b></a> &nbsp;<code>cloud-comms-matrix-20261202.214400</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3829,7 +3829,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.194828"><b>Cloud Matrix · 20261202.194828</b></a> &nbsp;<code>cloud-comms-matrix-20261202.194828</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.194828"><b>Cloud Matrix · 20261202.194828</b></a> &nbsp;<code>cloud-comms-matrix-20261202.194828</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3840,7 +3840,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.183817"><b>Cloud Matrix · 20261202.183817</b></a> &nbsp;<code>cloud-comms-matrix-20261202.183817</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.183817"><b>Cloud Matrix · 20261202.183817</b></a> &nbsp;<code>cloud-comms-matrix-20261202.183817</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3851,7 +3851,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.173224"><b>Cloud Matrix · 20261202.173224</b></a> &nbsp;<code>cloud-comms-matrix-20261202.173224</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261202.173224"><b>Cloud Matrix · 20261202.173224</b></a> &nbsp;<code>cloud-comms-matrix-20261202.173224</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3862,7 +3862,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.231553"><b>Cloud Mail · 20261202.231553</b></a> &nbsp;<code>cloud-comms-mail-20261202.231553</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.231553"><b>Cloud Mail · 20261202.231553</b></a> &nbsp;<code>cloud-comms-mail-20261202.231553</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3873,7 +3873,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.223742"><b>Cloud Mail · 20261202.223742</b></a> &nbsp;<code>cloud-comms-mail-20261202.223742</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.223742"><b>Cloud Mail · 20261202.223742</b></a> &nbsp;<code>cloud-comms-mail-20261202.223742</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3884,7 +3884,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.214400"><b>Cloud Mail · 20261202.214400</b></a> &nbsp;<code>cloud-comms-mail-20261202.214400</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.214400"><b>Cloud Mail · 20261202.214400</b></a> &nbsp;<code>cloud-comms-mail-20261202.214400</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3895,7 +3895,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.205534"><b>Cloud Mail · 20261202.205534</b></a> &nbsp;<code>cloud-comms-mail-20261202.205534</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.205534"><b>Cloud Mail · 20261202.205534</b></a> &nbsp;<code>cloud-comms-mail-20261202.205534</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3906,7 +3906,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.194828"><b>Cloud Mail · 20261202.194828</b></a> &nbsp;<code>cloud-comms-mail-20261202.194828</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.194828"><b>Cloud Mail · 20261202.194828</b></a> &nbsp;<code>cloud-comms-mail-20261202.194828</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3917,7 +3917,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185716"><b>Cloud Mail · 20261202.185716</b></a> &nbsp;<code>cloud-comms-mail-20261202.185716</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185716"><b>Cloud Mail · 20261202.185716</b></a> &nbsp;<code>cloud-comms-mail-20261202.185716</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3928,7 +3928,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185113"><b>Cloud Mail · 20261202.185113</b></a> &nbsp;<code>cloud-comms-mail-20261202.185113</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261202.185113"><b>Cloud Mail · 20261202.185113</b></a> &nbsp;<code>cloud-comms-mail-20261202.185113</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3939,7 +3939,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.231553"><b>Cloud Dialer · 20261202.231553</b></a> &nbsp;<code>cloud-comms-dialer-20261202.231553</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.231553"><b>Cloud Dialer · 20261202.231553</b></a> &nbsp;<code>cloud-comms-dialer-20261202.231553</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3950,7 +3950,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.223742"><b>Cloud Dialer · 20261202.223742</b></a> &nbsp;<code>cloud-comms-dialer-20261202.223742</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.223742"><b>Cloud Dialer · 20261202.223742</b></a> &nbsp;<code>cloud-comms-dialer-20261202.223742</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3961,7 +3961,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.214626"><b>Cloud Dialer · 20261202.214626</b></a> &nbsp;<code>cloud-comms-dialer-20261202.214626</code> &nbsp;<sub>Published 24 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.214626"><b>Cloud Dialer · 20261202.214626</b></a> &nbsp;<code>cloud-comms-dialer-20261202.214626</code> &nbsp;<sub>Published 25 days ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3972,7 +3972,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.214400"><b>Cloud Dialer · 20261202.214400</b></a> &nbsp;<code>cloud-comms-dialer-20261202.214400</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.214400"><b>Cloud Dialer · 20261202.214400</b></a> &nbsp;<code>cloud-comms-dialer-20261202.214400</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3983,7 +3983,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.210457"><b>Cloud Dialer · 20261202.210457</b></a> &nbsp;<code>cloud-comms-dialer-20261202.210457</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.210457"><b>Cloud Dialer · 20261202.210457</b></a> &nbsp;<code>cloud-comms-dialer-20261202.210457</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -3994,7 +3994,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.194828"><b>Cloud Dialer · 20261202.194828</b></a> &nbsp;<code>cloud-comms-dialer-20261202.194828</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.194828"><b>Cloud Dialer · 20261202.194828</b></a> &nbsp;<code>cloud-comms-dialer-20261202.194828</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4005,7 +4005,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.183817"><b>Cloud Dialer · 20261202.183817</b></a> &nbsp;<code>cloud-comms-dialer-20261202.183817</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.183817"><b>Cloud Dialer · 20261202.183817</b></a> &nbsp;<code>cloud-comms-dialer-20261202.183817</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4016,7 +4016,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.173224"><b>Cloud Dialer · 20261202.173224</b></a> &nbsp;<code>cloud-comms-dialer-20261202.173224</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261202.173224"><b>Cloud Dialer · 20261202.173224</b></a> &nbsp;<code>cloud-comms-dialer-20261202.173224</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4027,7 +4027,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.231553"><b>Cloud Chat · 20261202.231553</b></a> &nbsp;<code>cloud-comms-chat-20261202.231553</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.231553"><b>Cloud Chat · 20261202.231553</b></a> &nbsp;<code>cloud-comms-chat-20261202.231553</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4038,7 +4038,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.223742"><b>Cloud Chat · 20261202.223742</b></a> &nbsp;<code>cloud-comms-chat-20261202.223742</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.223742"><b>Cloud Chat · 20261202.223742</b></a> &nbsp;<code>cloud-comms-chat-20261202.223742</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4049,7 +4049,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.214400"><b>Cloud Chat · 20261202.214400</b></a> &nbsp;<code>cloud-comms-chat-20261202.214400</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.214400"><b>Cloud Chat · 20261202.214400</b></a> &nbsp;<code>cloud-comms-chat-20261202.214400</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4060,7 +4060,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.194828"><b>Cloud Chat · 20261202.194828</b></a> &nbsp;<code>cloud-comms-chat-20261202.194828</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.194828"><b>Cloud Chat · 20261202.194828</b></a> &nbsp;<code>cloud-comms-chat-20261202.194828</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4071,7 +4071,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.183817"><b>Cloud Chat · 20261202.183817</b></a> &nbsp;<code>cloud-comms-chat-20261202.183817</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.183817"><b>Cloud Chat · 20261202.183817</b></a> &nbsp;<code>cloud-comms-chat-20261202.183817</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4082,7 +4082,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.173224"><b>Cloud Chat · 20261202.173224</b></a> &nbsp;<code>cloud-comms-chat-20261202.173224</code> &nbsp;<sub>Published 24 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261202.173224"><b>Cloud Chat · 20261202.173224</b></a> &nbsp;<code>cloud-comms-chat-20261202.173224</code> &nbsp;<sub>Published 25 days ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4093,7 +4093,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261201.071302"><b>Cloud Dialer · 20261201.071302</b></a> &nbsp;<code>cloud-comms-dialer-20261201.071302</code> &nbsp;<sub>Published 26 days ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261201.071302"><b>Cloud Dialer · 20261201.071302</b></a> &nbsp;<code>cloud-comms-dialer-20261201.071302</code> &nbsp;<sub>Published 27 days ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4104,7 +4104,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261201.071302"><b>Cloud Chat · 20261201.071302</b></a> &nbsp;<code>cloud-comms-chat-20261201.071302</code> &nbsp;<sub>Published 26 days ago · 1 asset · 22 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261201.071302"><b>Cloud Chat · 20261201.071302</b></a> &nbsp;<code>cloud-comms-chat-20261201.071302</code> &nbsp;<sub>Published 27 days ago · 1 asset · 22 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4115,7 +4115,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.140030"><b>Cloud Mail · 20261128.140030</b></a> &nbsp;<code>cloud-comms-mail-20261128.140030</code> &nbsp;<sub>Published 28 days ago · 1 asset · 25 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.140030"><b>Cloud Mail · 20261128.140030</b></a> &nbsp;<code>cloud-comms-mail-20261128.140030</code> &nbsp;<sub>Published 1 month ago · 1 asset · 25 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4126,7 +4126,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130715"><b>Cloud Mail · 20261128.130715</b></a> &nbsp;<code>cloud-comms-mail-20261128.130715</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130715"><b>Cloud Mail · 20261128.130715</b></a> &nbsp;<code>cloud-comms-mail-20261128.130715</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4137,7 +4137,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130653"><b>Cloud Mail · 20261128.130653</b></a> &nbsp;<code>cloud-comms-mail-20261128.130653</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.130653"><b>Cloud Mail · 20261128.130653</b></a> &nbsp;<code>cloud-comms-mail-20261128.130653</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4148,7 +4148,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.122827"><b>Cloud Mail · 20261128.122827</b></a> &nbsp;<code>cloud-comms-mail-20261128.122827</code> &nbsp;<sub>Published 29 days ago · 1 asset · 9 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.122827"><b>Cloud Mail · 20261128.122827</b></a> &nbsp;<code>cloud-comms-mail-20261128.122827</code> &nbsp;<sub>Published 1 month ago · 1 asset · 9 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4159,7 +4159,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114921"><b>Cloud Mail · 20261128.114921</b></a> &nbsp;<code>cloud-comms-mail-20261128.114921</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114921"><b>Cloud Mail · 20261128.114921</b></a> &nbsp;<code>cloud-comms-mail-20261128.114921</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4170,7 +4170,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114820"><b>Cloud Mail · 20261128.114820</b></a> &nbsp;<code>cloud-comms-mail-20261128.114820</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.114820"><b>Cloud Mail · 20261128.114820</b></a> &nbsp;<code>cloud-comms-mail-20261128.114820</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4181,7 +4181,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.110012"><b>Cloud Mail · 20261128.110012</b></a> &nbsp;<code>cloud-comms-mail-20261128.110012</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.110012"><b>Cloud Mail · 20261128.110012</b></a> &nbsp;<code>cloud-comms-mail-20261128.110012</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4192,7 +4192,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082344"><b>Cloud Mail · 20261128.082344</b></a> &nbsp;<code>cloud-comms-mail-20261128.082344</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082344"><b>Cloud Mail · 20261128.082344</b></a> &nbsp;<code>cloud-comms-mail-20261128.082344</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4203,7 +4203,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082301"><b>Cloud Mail · 20261128.082301</b></a> &nbsp;<code>cloud-comms-mail-20261128.082301</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.082301"><b>Cloud Mail · 20261128.082301</b></a> &nbsp;<code>cloud-comms-mail-20261128.082301</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4214,7 +4214,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.055435"><b>Cloud Mail · 20261128.055435</b></a> &nbsp;<code>cloud-comms-mail-20261128.055435</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.055435"><b>Cloud Mail · 20261128.055435</b></a> &nbsp;<code>cloud-comms-mail-20261128.055435</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4225,7 +4225,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.035418"><b>Cloud Mail · 20261128.035418</b></a> &nbsp;<code>cloud-comms-mail-20261128.035418</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.035418"><b>Cloud Mail · 20261128.035418</b></a> &nbsp;<code>cloud-comms-mail-20261128.035418</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4236,7 +4236,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031825"><b>Cloud Mail · 20261128.031825</b></a> &nbsp;<code>cloud-comms-mail-20261128.031825</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031825"><b>Cloud Mail · 20261128.031825</b></a> &nbsp;<code>cloud-comms-mail-20261128.031825</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4247,7 +4247,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031302"><b>Cloud Mail · 20261128.031302</b></a> &nbsp;<code>cloud-comms-mail-20261128.031302</code> &nbsp;<sub>Published 29 days ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.031302"><b>Cloud Mail · 20261128.031302</b></a> &nbsp;<code>cloud-comms-mail-20261128.031302</code> &nbsp;<sub>Published 1 month ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4258,7 +4258,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.000708"><b>Cloud Mail · 20261128.000708</b></a> &nbsp;<code>cloud-comms-mail-20261128.000708</code> &nbsp;<sub>Published 29 days ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261128.000708"><b>Cloud Mail · 20261128.000708</b></a> &nbsp;<code>cloud-comms-mail-20261128.000708</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4269,7 +4269,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.214906"><b>Cloud Matrix · 20261127.214906</b></a> &nbsp;<code>cloud-comms-matrix-20261127.214906</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.214906"><b>Cloud Matrix · 20261127.214906</b></a> &nbsp;<code>cloud-comms-matrix-20261127.214906</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4280,7 +4280,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.180915"><b>Cloud Matrix · 20261127.180915</b></a> &nbsp;<code>cloud-comms-matrix-20261127.180915</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261127.180915"><b>Cloud Matrix · 20261127.180915</b></a> &nbsp;<code>cloud-comms-matrix-20261127.180915</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4291,7 +4291,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.232247"><b>Cloud Mail · 20261127.232247</b></a> &nbsp;<code>cloud-comms-mail-20261127.232247</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.232247"><b>Cloud Mail · 20261127.232247</b></a> &nbsp;<code>cloud-comms-mail-20261127.232247</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4302,7 +4302,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.213609"><b>Cloud Mail · 20261127.213609</b></a> &nbsp;<code>cloud-comms-mail-20261127.213609</code> &nbsp;<sub>Published 29 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.213609"><b>Cloud Mail · 20261127.213609</b></a> &nbsp;<code>cloud-comms-mail-20261127.213609</code> &nbsp;<sub>Published 1 month ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4313,7 +4313,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.205025"><b>Cloud Mail · 20261127.205025</b></a> &nbsp;<code>cloud-comms-mail-20261127.205025</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.205025"><b>Cloud Mail · 20261127.205025</b></a> &nbsp;<code>cloud-comms-mail-20261127.205025</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4324,7 +4324,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.203907"><b>Cloud Mail · 20261127.203907</b></a> &nbsp;<code>cloud-comms-mail-20261127.203907</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.203907"><b>Cloud Mail · 20261127.203907</b></a> &nbsp;<code>cloud-comms-mail-20261127.203907</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4335,7 +4335,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.194744"><b>Cloud Mail · 20261127.194744</b></a> &nbsp;<code>cloud-comms-mail-20261127.194744</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.194744"><b>Cloud Mail · 20261127.194744</b></a> &nbsp;<code>cloud-comms-mail-20261127.194744</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4346,7 +4346,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.192350"><b>Cloud Mail · 20261127.192350</b></a> &nbsp;<code>cloud-comms-mail-20261127.192350</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.192350"><b>Cloud Mail · 20261127.192350</b></a> &nbsp;<code>cloud-comms-mail-20261127.192350</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4357,7 +4357,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.180915"><b>Cloud Mail · 20261127.180915</b></a> &nbsp;<code>cloud-comms-mail-20261127.180915</code> &nbsp;<sub>Published 29 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.180915"><b>Cloud Mail · 20261127.180915</b></a> &nbsp;<code>cloud-comms-mail-20261127.180915</code> &nbsp;<sub>Published 1 month ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4368,7 +4368,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.152244"><b>Cloud Mail · 20261127.152244</b></a> &nbsp;<code>cloud-comms-mail-20261127.152244</code> &nbsp;<sub>Published 29 days ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.152244"><b>Cloud Mail · 20261127.152244</b></a> &nbsp;<code>cloud-comms-mail-20261127.152244</code> &nbsp;<sub>Published 1 month ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4379,7 +4379,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.133508"><b>Cloud Mail · 20261127.133508</b></a> &nbsp;<code>cloud-comms-mail-20261127.133508</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.133508"><b>Cloud Mail · 20261127.133508</b></a> &nbsp;<code>cloud-comms-mail-20261127.133508</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4390,7 +4390,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.131018"><b>Cloud Mail · 20261127.131018</b></a> &nbsp;<code>cloud-comms-mail-20261127.131018</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261127.131018"><b>Cloud Mail · 20261127.131018</b></a> &nbsp;<code>cloud-comms-mail-20261127.131018</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4401,7 +4401,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.214906"><b>Cloud Dialer · 20261127.214906</b></a> &nbsp;<code>cloud-comms-dialer-20261127.214906</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.214906"><b>Cloud Dialer · 20261127.214906</b></a> &nbsp;<code>cloud-comms-dialer-20261127.214906</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4412,7 +4412,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.180915"><b>Cloud Dialer · 20261127.180915</b></a> &nbsp;<code>cloud-comms-dialer-20261127.180915</code> &nbsp;<sub>Published 29 days ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261127.180915"><b>Cloud Dialer · 20261127.180915</b></a> &nbsp;<code>cloud-comms-dialer-20261127.180915</code> &nbsp;<sub>Published 1 month ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4423,7 +4423,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.214906"><b>Cloud Chat · 20261127.214906</b></a> &nbsp;<code>cloud-comms-chat-20261127.214906</code> &nbsp;<sub>Published 29 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.214906"><b>Cloud Chat · 20261127.214906</b></a> &nbsp;<code>cloud-comms-chat-20261127.214906</code> &nbsp;<sub>Published 1 month ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4434,7 +4434,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.180915"><b>Cloud Chat · 20261127.180915</b></a> &nbsp;<code>cloud-comms-chat-20261127.180915</code> &nbsp;<sub>Published 29 days ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261127.180915"><b>Cloud Chat · 20261127.180915</b></a> &nbsp;<code>cloud-comms-chat-20261127.180915</code> &nbsp;<sub>Published 1 month ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -4701,11 +4701,11 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261124.220901"><b>firestack netstack aar firestack-aar-20261124.220901</b></a> &nbsp;<code>firestack-aar-20261124.220901</code> &nbsp;<sub>Published 1 month ago · 2 assets · 3,624 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/firestack-aar-20261124.220901"><b>firestack netstack aar firestack-aar-20261124.220901</b></a> &nbsp;<code>firestack-aar-20261124.220901</code> &nbsp;<sub>Published 1 month ago · 2 assets · 3,631 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`firestack-arm64.aar`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/firestack-aar-20261124.220901/firestack-arm64.aar) | 6.9 MB | 1,872 | Nov 24, 2026 |
+| [`firestack-arm64.aar`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/firestack-aar-20261124.220901/firestack-arm64.aar) | 6.9 MB | 1,879 | Nov 24, 2026 |
 | [`firestack-x86_64.aar`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/firestack-aar-20261124.220901/firestack-x86_64.aar) | 7.4 MB | 1,752 | Nov 24, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/firestack-aar-20261124.220901.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/firestack-aar-20261124.220901.tar.gz)</sub>
@@ -4713,13 +4713,13 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/engines-16k-r1"><b>Engines 16 KB (r1)</b></a> &nbsp;<code>engines-16k-r1</code> &nbsp;<sub>Published 1 month ago · 3 assets · 1,196 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/engines-16k-r1"><b>Engines 16 KB (r1)</b></a> &nbsp;<code>engines-16k-r1</code> &nbsp;<sub>Published 1 month ago · 3 assets · 1,199 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`unison-2.53.8-linux-x86_64-musl-static-16k.tar.gz`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/unison-2.53.8-linux-x86_64-musl-static-16k.tar.gz) | 1.1 MB | 456 | Nov 24, 2026 |
-| [`gh_2.101.0_linux_amd64_16k.tar.gz`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/gh_2.101.0_linux_amd64_16k.tar.gz) | 14.3 MB | 372 | Nov 24, 2026 |
-| [`rclone-v1.75.1-linux-amd64-16k.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/rclone-v1.75.1-linux-amd64-16k.zip) | 27.8 MB | 368 | Nov 24, 2026 |
+| [`unison-2.53.8-linux-x86_64-musl-static-16k.tar.gz`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/unison-2.53.8-linux-x86_64-musl-static-16k.tar.gz) | 1.1 MB | 457 | Nov 24, 2026 |
+| [`gh_2.101.0_linux_amd64_16k.tar.gz`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/gh_2.101.0_linux_amd64_16k.tar.gz) | 14.3 MB | 373 | Nov 24, 2026 |
+| [`rclone-v1.75.1-linux-amd64-16k.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/engines-16k-r1/rclone-v1.75.1-linux-amd64-16k.zip) | 27.8 MB | 369 | Nov 24, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/engines-16k-r1.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/engines-16k-r1.tar.gz)</sub>
 
@@ -11746,7 +11746,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.115909"><b>Cloud Matrix · 20261029.115909</b></a> &nbsp;<code>cloud-comms-matrix-20261029.115909</code> &nbsp;<sub>Published 1 month ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.115909"><b>Cloud Matrix · 20261029.115909</b></a> &nbsp;<code>cloud-comms-matrix-20261029.115909</code> &nbsp;<sub>Published 2 months ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11757,7 +11757,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.105718"><b>Cloud Matrix · 20261029.105718</b></a> &nbsp;<code>cloud-comms-matrix-20261029.105718</code> &nbsp;<sub>Published 1 month ago · 1 asset · 10 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.105718"><b>Cloud Matrix · 20261029.105718</b></a> &nbsp;<code>cloud-comms-matrix-20261029.105718</code> &nbsp;<sub>Published 2 months ago · 1 asset · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11768,7 +11768,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.102505"><b>Cloud Matrix · 20261029.102505</b></a> &nbsp;<code>cloud-comms-matrix-20261029.102505</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.102505"><b>Cloud Matrix · 20261029.102505</b></a> &nbsp;<code>cloud-comms-matrix-20261029.102505</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11779,7 +11779,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.012553"><b>Cloud Matrix · 20261029.012553</b></a> &nbsp;<code>cloud-comms-matrix-20261029.012553</code> &nbsp;<sub>Published 1 month ago · 1 asset · 10 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.012553"><b>Cloud Matrix · 20261029.012553</b></a> &nbsp;<code>cloud-comms-matrix-20261029.012553</code> &nbsp;<sub>Published 2 months ago · 1 asset · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11790,7 +11790,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.005505"><b>Cloud Matrix · 20261029.005505</b></a> &nbsp;<code>cloud-comms-matrix-20261029.005505</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261029.005505"><b>Cloud Matrix · 20261029.005505</b></a> &nbsp;<code>cloud-comms-matrix-20261029.005505</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11823,7 +11823,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.120353"><b>Cloud Mail · 20261029.120353</b></a> &nbsp;<code>cloud-comms-mail-20261029.120353</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.120353"><b>Cloud Mail · 20261029.120353</b></a> &nbsp;<code>cloud-comms-mail-20261029.120353</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11834,7 +11834,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.104621"><b>Cloud Mail · 20261029.104621</b></a> &nbsp;<code>cloud-comms-mail-20261029.104621</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.104621"><b>Cloud Mail · 20261029.104621</b></a> &nbsp;<code>cloud-comms-mail-20261029.104621</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11845,7 +11845,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.102354"><b>Cloud Mail · 20261029.102354</b></a> &nbsp;<code>cloud-comms-mail-20261029.102354</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.102354"><b>Cloud Mail · 20261029.102354</b></a> &nbsp;<code>cloud-comms-mail-20261029.102354</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11856,7 +11856,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.050420"><b>Cloud Mail · 20261029.050420</b></a> &nbsp;<code>cloud-comms-mail-20261029.050420</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.050420"><b>Cloud Mail · 20261029.050420</b></a> &nbsp;<code>cloud-comms-mail-20261029.050420</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11867,7 +11867,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.040458"><b>Cloud Mail · 20261029.040458</b></a> &nbsp;<code>cloud-comms-mail-20261029.040458</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.040458"><b>Cloud Mail · 20261029.040458</b></a> &nbsp;<code>cloud-comms-mail-20261029.040458</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11878,7 +11878,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.014909"><b>Cloud Mail · 20261029.014909</b></a> &nbsp;<code>cloud-comms-mail-20261029.014909</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.014909"><b>Cloud Mail · 20261029.014909</b></a> &nbsp;<code>cloud-comms-mail-20261029.014909</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11889,7 +11889,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.011053"><b>Cloud Mail · 20261029.011053</b></a> &nbsp;<code>cloud-comms-mail-20261029.011053</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20261029.011053"><b>Cloud Mail · 20261029.011053</b></a> &nbsp;<code>cloud-comms-mail-20261029.011053</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11922,7 +11922,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.120338"><b>Cloud Dialer · 20261029.120338</b></a> &nbsp;<code>cloud-comms-dialer-20261029.120338</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.120338"><b>Cloud Dialer · 20261029.120338</b></a> &nbsp;<code>cloud-comms-dialer-20261029.120338</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11933,7 +11933,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.104226"><b>Cloud Dialer · 20261029.104226</b></a> &nbsp;<code>cloud-comms-dialer-20261029.104226</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.104226"><b>Cloud Dialer · 20261029.104226</b></a> &nbsp;<code>cloud-comms-dialer-20261029.104226</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11944,7 +11944,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.102604"><b>Cloud Dialer · 20261029.102604</b></a> &nbsp;<code>cloud-comms-dialer-20261029.102604</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.102604"><b>Cloud Dialer · 20261029.102604</b></a> &nbsp;<code>cloud-comms-dialer-20261029.102604</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11955,7 +11955,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.051335"><b>Cloud Dialer · 20261029.051335</b></a> &nbsp;<code>cloud-comms-dialer-20261029.051335</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.051335"><b>Cloud Dialer · 20261029.051335</b></a> &nbsp;<code>cloud-comms-dialer-20261029.051335</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11966,7 +11966,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.041140"><b>Cloud Dialer · 20261029.041140</b></a> &nbsp;<code>cloud-comms-dialer-20261029.041140</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.041140"><b>Cloud Dialer · 20261029.041140</b></a> &nbsp;<code>cloud-comms-dialer-20261029.041140</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11977,7 +11977,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.015259"><b>Cloud Dialer · 20261029.015259</b></a> &nbsp;<code>cloud-comms-dialer-20261029.015259</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.015259"><b>Cloud Dialer · 20261029.015259</b></a> &nbsp;<code>cloud-comms-dialer-20261029.015259</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11988,7 +11988,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.012447"><b>Cloud Dialer · 20261029.012447</b></a> &nbsp;<code>cloud-comms-dialer-20261029.012447</code> &nbsp;<sub>Published 1 month ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.012447"><b>Cloud Dialer · 20261029.012447</b></a> &nbsp;<code>cloud-comms-dialer-20261029.012447</code> &nbsp;<sub>Published 2 months ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -11999,7 +11999,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.005944"><b>Cloud Dialer · 20261029.005944</b></a> &nbsp;<code>cloud-comms-dialer-20261029.005944</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.005944"><b>Cloud Dialer · 20261029.005944</b></a> &nbsp;<code>cloud-comms-dialer-20261029.005944</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12021,7 +12021,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.115924"><b>Cloud Chat · 20261029.115924</b></a> &nbsp;<code>cloud-comms-chat-20261029.115924</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.115924"><b>Cloud Chat · 20261029.115924</b></a> &nbsp;<code>cloud-comms-chat-20261029.115924</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12032,7 +12032,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.105223"><b>Cloud Chat · 20261029.105223</b></a> &nbsp;<code>cloud-comms-chat-20261029.105223</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.105223"><b>Cloud Chat · 20261029.105223</b></a> &nbsp;<code>cloud-comms-chat-20261029.105223</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12043,7 +12043,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.103155"><b>Cloud Chat · 20261029.103155</b></a> &nbsp;<code>cloud-comms-chat-20261029.103155</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.103155"><b>Cloud Chat · 20261029.103155</b></a> &nbsp;<code>cloud-comms-chat-20261029.103155</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12054,7 +12054,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.012200"><b>Cloud Chat · 20261029.012200</b></a> &nbsp;<code>cloud-comms-chat-20261029.012200</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.012200"><b>Cloud Chat · 20261029.012200</b></a> &nbsp;<code>cloud-comms-chat-20261029.012200</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12065,7 +12065,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.005714"><b>Cloud Chat · 20261029.005714</b></a> &nbsp;<code>cloud-comms-chat-20261029.005714</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261029.005714"><b>Cloud Chat · 20261029.005714</b></a> &nbsp;<code>cloud-comms-chat-20261029.005714</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12076,7 +12076,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261028.235232"><b>Cloud Matrix · 20261028.235232</b></a> &nbsp;<code>cloud-comms-matrix-20261028.235232</code> &nbsp;<sub>Published 1 month ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261028.235232"><b>Cloud Matrix · 20261028.235232</b></a> &nbsp;<code>cloud-comms-matrix-20261028.235232</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12087,7 +12087,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261028.232943"><b>Cloud Matrix · 20261028.232943</b></a> &nbsp;<code>cloud-comms-matrix-20261028.232943</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261028.232943"><b>Cloud Matrix · 20261028.232943</b></a> &nbsp;<code>cloud-comms-matrix-20261028.232943</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12098,7 +12098,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261028.171216"><b>Cloud Matrix · 20261028.171216</b></a> &nbsp;<code>cloud-comms-matrix-20261028.171216</code> &nbsp;<sub>Published 1 month ago · 1 asset · 10 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261028.171216"><b>Cloud Matrix · 20261028.171216</b></a> &nbsp;<code>cloud-comms-matrix-20261028.171216</code> &nbsp;<sub>Published 2 months ago · 1 asset · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12131,7 +12131,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.000422"><b>Cloud Dialer · 20261029.000422</b></a> &nbsp;<code>cloud-comms-dialer-20261029.000422</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261029.000422"><b>Cloud Dialer · 20261029.000422</b></a> &nbsp;<code>cloud-comms-dialer-20261029.000422</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12142,7 +12142,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261028.234006"><b>Cloud Dialer · 20261028.234006</b></a> &nbsp;<code>cloud-comms-dialer-20261028.234006</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261028.234006"><b>Cloud Dialer · 20261028.234006</b></a> &nbsp;<code>cloud-comms-dialer-20261028.234006</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12153,7 +12153,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261028.172526"><b>Cloud Dialer · 20261028.172526</b></a> &nbsp;<code>cloud-comms-dialer-20261028.172526</code> &nbsp;<sub>Published 1 month ago · 1 asset · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261028.172526"><b>Cloud Dialer · 20261028.172526</b></a> &nbsp;<code>cloud-comms-dialer-20261028.172526</code> &nbsp;<sub>Published 2 months ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12175,7 +12175,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261028.235306"><b>Cloud Chat · 20261028.235306</b></a> &nbsp;<code>cloud-comms-chat-20261028.235306</code> &nbsp;<sub>Published 1 month ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261028.235306"><b>Cloud Chat · 20261028.235306</b></a> &nbsp;<code>cloud-comms-chat-20261028.235306</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12186,7 +12186,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261028.232954"><b>Cloud Chat · 20261028.232954</b></a> &nbsp;<code>cloud-comms-chat-20261028.232954</code> &nbsp;<sub>Published 1 month ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261028.232954"><b>Cloud Chat · 20261028.232954</b></a> &nbsp;<code>cloud-comms-chat-20261028.232954</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -12197,7 +12197,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261028.171203"><b>Cloud Chat · 20261028.171203</b></a> &nbsp;<code>cloud-comms-chat-20261028.171203</code> &nbsp;<sub>Published 1 month ago · 1 asset · 9 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261028.171203"><b>Cloud Chat · 20261028.171203</b></a> &nbsp;<code>cloud-comms-chat-20261028.171203</code> &nbsp;<sub>Published 2 months ago · 1 asset · 9 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -14650,11 +14650,11 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/unison-static-2.53.8-r1"><b>Unison 2.53.8 static arm64 (r1)</b></a> &nbsp;<code>unison-static-2.53.8-r1</code> &nbsp;<sub>Published 2 months ago · 1 asset · 1,409 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/unison-static-2.53.8-r1"><b>Unison 2.53.8 static arm64 (r1)</b></a> &nbsp;<code>unison-static-2.53.8-r1</code> &nbsp;<sub>Published 2 months ago · 1 asset · 1,410 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`unison-2.53.8-linux-aarch64-musl-static.tar.gz`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/unison-static-2.53.8-r1/unison-2.53.8-linux-aarch64-musl-static.tar.gz) | 1.2 MB | 1,409 | Oct 21, 2026 |
+| [`unison-2.53.8-linux-aarch64-musl-static.tar.gz`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/unison-static-2.53.8-r1/unison-2.53.8-linux-aarch64-musl-static.tar.gz) | 1.2 MB | 1,410 | Oct 21, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/unison-static-2.53.8-r1.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/unison-static-2.53.8-r1.tar.gz)</sub>
 
@@ -16644,11 +16644,11 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261003.102331"><b>Cloud Matrix · 20261003.102331</b></a> &nbsp;<code>cloud-comms-matrix-20261003.102331</code> &nbsp;<sub>Published 2 months ago · 1 asset · 11 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20261003.102331"><b>Cloud Matrix · 20261003.102331</b></a> &nbsp;<code>cloud-comms-matrix-20261003.102331</code> &nbsp;<sub>Published 2 months ago · 1 asset · 12 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-matrix.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-matrix-20261003.102331/cloud-comms-matrix.apk) | 105.4 MB | 11 | Oct 3, 2026 |
+| [`cloud-comms-matrix.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-matrix-20261003.102331/cloud-comms-matrix.apk) | 105.4 MB | 12 | Oct 3, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-matrix-20261003.102331.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-matrix-20261003.102331.tar.gz)</sub>
 
@@ -16787,11 +16787,11 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261003.115611"><b>Cloud Dialer · 20261003.115611</b></a> &nbsp;<code>cloud-comms-dialer-20261003.115611</code> &nbsp;<sub>Published 2 months ago · 1 asset · 11 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261003.115611"><b>Cloud Dialer · 20261003.115611</b></a> &nbsp;<code>cloud-comms-dialer-20261003.115611</code> &nbsp;<sub>Published 2 months ago · 1 asset · 14 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-dialer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-dialer-20261003.115611/cloud-comms-dialer.apk) | 6.4 MB | 11 | Oct 3, 2026 |
+| [`cloud-comms-dialer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-dialer-20261003.115611/cloud-comms-dialer.apk) | 6.4 MB | 14 | Oct 3, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-dialer-20261003.115611.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-dialer-20261003.115611.tar.gz)</sub>
 
@@ -16809,11 +16809,11 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261003.102304"><b>Cloud Dialer · 20261003.102304</b></a> &nbsp;<code>cloud-comms-dialer-20261003.102304</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20261003.102304"><b>Cloud Dialer · 20261003.102304</b></a> &nbsp;<code>cloud-comms-dialer-20261003.102304</code> &nbsp;<sub>Published 2 months ago · 1 asset · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-dialer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-dialer-20261003.102304/cloud-comms-dialer.apk) | 6.4 MB | 7 | Oct 3, 2026 |
+| [`cloud-comms-dialer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-dialer-20261003.102304/cloud-comms-dialer.apk) | 6.4 MB | 10 | Oct 3, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-dialer-20261003.102304.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-dialer-20261003.102304.tar.gz)</sub>
 
@@ -16864,11 +16864,11 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261003.102352"><b>Cloud Chat · 20261003.102352</b></a> &nbsp;<code>cloud-comms-chat-20261003.102352</code> &nbsp;<sub>Published 2 months ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20261003.102352"><b>Cloud Chat · 20261003.102352</b></a> &nbsp;<code>cloud-comms-chat-20261003.102352</code> &nbsp;<sub>Published 2 months ago · 1 asset · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`cloud-comms-chat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-chat-20261003.102352/cloud-comms-chat.apk) | 179.5 MB | 6 | Oct 3, 2026 |
+| [`cloud-comms-chat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/cloud-comms-chat-20261003.102352/cloud-comms-chat.apk) | 179.5 MB | 8 | Oct 3, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-chat-20261003.102352.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/cloud-comms-chat-20261003.102352.tar.gz)</sub>
 
@@ -16901,12 +16901,12 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261002.105615"><b>Cloud-Lib-Calc native engine lib-calc-native-20261002.105615</b></a> &nbsp;<code>lib-calc-native-20261002.105615</code> &nbsp;<sub>Published 2 months ago · 2 assets · 576 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/lib-calc-native-20261002.105615"><b>Cloud-Lib-Calc native engine lib-calc-native-20261002.105615</b></a> &nbsp;<code>lib-calc-native-20261002.105615</code> &nbsp;<sub>Published 2 months ago · 2 assets · 578 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`libqalc-arm64-v8a.so`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/lib-calc-native-20261002.105615/libqalc-arm64-v8a.so) | 7.6 MB | 288 | Oct 2, 2026 |
-| [`libqalc-x86_64.so`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/lib-calc-native-20261002.105615/libqalc-x86_64.so) | 8.3 MB | 288 | Oct 2, 2026 |
+| [`libqalc-arm64-v8a.so`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/lib-calc-native-20261002.105615/libqalc-arm64-v8a.so) | 7.6 MB | 289 | Oct 2, 2026 |
+| [`libqalc-x86_64.so`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/lib-calc-native-20261002.105615/libqalc-x86_64.so) | 8.3 MB | 289 | Oct 2, 2026 |
 
 <sub>[Source (zip)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/lib-calc-native-20261002.105615.zip) · [Source (tar.gz)](https://github.com/diegonmarcos/cloudy-u-android/archive/refs/tags/lib-calc-native-20261002.105615.tar.gz)</sub>
 
@@ -17298,7 +17298,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260928.180648"><b>Cloud Matrix · 20260928.180648</b></a> &nbsp;<code>cloud-comms-matrix-20260928.180648</code> &nbsp;<sub>Published 2 months ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260928.180648"><b>Cloud Matrix · 20260928.180648</b></a> &nbsp;<code>cloud-comms-matrix-20260928.180648</code> &nbsp;<sub>Published 3 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17309,7 +17309,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260928.174710"><b>Cloud Matrix · 20260928.174710</b></a> &nbsp;<code>cloud-comms-matrix-20260928.174710</code> &nbsp;<sub>Published 2 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260928.174710"><b>Cloud Matrix · 20260928.174710</b></a> &nbsp;<code>cloud-comms-matrix-20260928.174710</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17320,7 +17320,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260928.172353"><b>Cloud Matrix · 20260928.172353</b></a> &nbsp;<code>cloud-comms-matrix-20260928.172353</code> &nbsp;<sub>Published 2 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-matrix-20260928.172353"><b>Cloud Matrix · 20260928.172353</b></a> &nbsp;<code>cloud-comms-matrix-20260928.172353</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17331,7 +17331,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260928.180645"><b>Cloud Mail · 20260928.180645</b></a> &nbsp;<code>cloud-comms-mail-20260928.180645</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260928.180645"><b>Cloud Mail · 20260928.180645</b></a> &nbsp;<code>cloud-comms-mail-20260928.180645</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17342,7 +17342,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260928.152256"><b>Cloud Mail · 20260928.152256</b></a> &nbsp;<code>cloud-comms-mail-20260928.152256</code> &nbsp;<sub>Published 2 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260928.152256"><b>Cloud Mail · 20260928.152256</b></a> &nbsp;<code>cloud-comms-mail-20260928.152256</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17375,7 +17375,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260928.180650"><b>Cloud Dialer · 20260928.180650</b></a> &nbsp;<code>cloud-comms-dialer-20260928.180650</code> &nbsp;<sub>Published 2 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260928.180650"><b>Cloud Dialer · 20260928.180650</b></a> &nbsp;<code>cloud-comms-dialer-20260928.180650</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17386,7 +17386,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260928.174715"><b>Cloud Dialer · 20260928.174715</b></a> &nbsp;<code>cloud-comms-dialer-20260928.174715</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260928.174715"><b>Cloud Dialer · 20260928.174715</b></a> &nbsp;<code>cloud-comms-dialer-20260928.174715</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17397,7 +17397,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260928.172355"><b>Cloud Dialer · 20260928.172355</b></a> &nbsp;<code>cloud-comms-dialer-20260928.172355</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260928.172355"><b>Cloud Dialer · 20260928.172355</b></a> &nbsp;<code>cloud-comms-dialer-20260928.172355</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17408,7 +17408,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260928.181421"><b>Cloud Chat · 20260928.181421</b></a> &nbsp;<code>cloud-comms-chat-20260928.181421</code> &nbsp;<sub>Published 2 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260928.181421"><b>Cloud Chat · 20260928.181421</b></a> &nbsp;<code>cloud-comms-chat-20260928.181421</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17419,7 +17419,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260928.174727"><b>Cloud Chat · 20260928.174727</b></a> &nbsp;<code>cloud-comms-chat-20260928.174727</code> &nbsp;<sub>Published 2 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260928.174727"><b>Cloud Chat · 20260928.174727</b></a> &nbsp;<code>cloud-comms-chat-20260928.174727</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -17430,7 +17430,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260928.172413"><b>Cloud Chat · 20260928.172413</b></a> &nbsp;<code>cloud-comms-chat-20260928.172413</code> &nbsp;<sub>Published 2 months ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260928.172413"><b>Cloud Chat · 20260928.172413</b></a> &nbsp;<code>cloud-comms-chat-20260928.172413</code> &nbsp;<sub>Published 3 months ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19237,7 +19237,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.161750"><b>Cloud Mail · 20260830.161750</b></a> &nbsp;<code>cloud-comms-mail-20260830.161750</code> &nbsp;<sub>Published 3 months ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.161750"><b>Cloud Mail · 20260830.161750</b></a> &nbsp;<code>cloud-comms-mail-20260830.161750</code> &nbsp;<sub>Published 4 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19248,7 +19248,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.161256"><b>Cloud Mail · 20260830.161256</b></a> &nbsp;<code>cloud-comms-mail-20260830.161256</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.161256"><b>Cloud Mail · 20260830.161256</b></a> &nbsp;<code>cloud-comms-mail-20260830.161256</code> &nbsp;<sub>Published 4 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19259,7 +19259,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.154632"><b>Cloud Mail · 20260830.154632</b></a> &nbsp;<code>cloud-comms-mail-20260830.154632</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.154632"><b>Cloud Mail · 20260830.154632</b></a> &nbsp;<code>cloud-comms-mail-20260830.154632</code> &nbsp;<sub>Published 4 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19270,7 +19270,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.130825"><b>Cloud Mail · 20260830.130825</b></a> &nbsp;<code>cloud-comms-mail-20260830.130825</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.130825"><b>Cloud Mail · 20260830.130825</b></a> &nbsp;<code>cloud-comms-mail-20260830.130825</code> &nbsp;<sub>Published 4 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19281,7 +19281,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.130434"><b>Cloud Mail · 20260830.130434</b></a> &nbsp;<code>cloud-comms-mail-20260830.130434</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.130434"><b>Cloud Mail · 20260830.130434</b></a> &nbsp;<code>cloud-comms-mail-20260830.130434</code> &nbsp;<sub>Published 4 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19292,7 +19292,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.123319"><b>Cloud Mail · 20260830.123319</b></a> &nbsp;<code>cloud-comms-mail-20260830.123319</code> &nbsp;<sub>Published 3 months ago · 1 asset · 7 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.123319"><b>Cloud Mail · 20260830.123319</b></a> &nbsp;<code>cloud-comms-mail-20260830.123319</code> &nbsp;<sub>Published 4 months ago · 1 asset · 7 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19303,7 +19303,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.115110"><b>Cloud Mail · 20260830.115110</b></a> &nbsp;<code>cloud-comms-mail-20260830.115110</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.115110"><b>Cloud Mail · 20260830.115110</b></a> &nbsp;<code>cloud-comms-mail-20260830.115110</code> &nbsp;<sub>Published 4 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19314,7 +19314,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.113152"><b>Cloud Mail · 20260830.113152</b></a> &nbsp;<code>cloud-comms-mail-20260830.113152</code> &nbsp;<sub>Published 3 months ago · 1 asset · 9 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.113152"><b>Cloud Mail · 20260830.113152</b></a> &nbsp;<code>cloud-comms-mail-20260830.113152</code> &nbsp;<sub>Published 4 months ago · 1 asset · 9 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19325,7 +19325,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.112343"><b>Cloud Mail · 20260830.112343</b></a> &nbsp;<code>cloud-comms-mail-20260830.112343</code> &nbsp;<sub>Published 3 months ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.112343"><b>Cloud Mail · 20260830.112343</b></a> &nbsp;<code>cloud-comms-mail-20260830.112343</code> &nbsp;<sub>Published 4 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19336,7 +19336,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.100903"><b>Cloud Mail · 20260830.100903</b></a> &nbsp;<code>cloud-comms-mail-20260830.100903</code> &nbsp;<sub>Published 3 months ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.100903"><b>Cloud Mail · 20260830.100903</b></a> &nbsp;<code>cloud-comms-mail-20260830.100903</code> &nbsp;<sub>Published 4 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19347,7 +19347,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.100435"><b>Cloud Mail · 20260830.100435</b></a> &nbsp;<code>cloud-comms-mail-20260830.100435</code> &nbsp;<sub>Published 3 months ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.100435"><b>Cloud Mail · 20260830.100435</b></a> &nbsp;<code>cloud-comms-mail-20260830.100435</code> &nbsp;<sub>Published 4 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19358,7 +19358,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.080032"><b>Cloud Mail · 20260830.080032</b></a> &nbsp;<code>cloud-comms-mail-20260830.080032</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.080032"><b>Cloud Mail · 20260830.080032</b></a> &nbsp;<code>cloud-comms-mail-20260830.080032</code> &nbsp;<sub>Published 4 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19369,7 +19369,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.075703"><b>Cloud Mail · 20260830.075703</b></a> &nbsp;<code>cloud-comms-mail-20260830.075703</code> &nbsp;<sub>Published 3 months ago · 1 asset · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.075703"><b>Cloud Mail · 20260830.075703</b></a> &nbsp;<code>cloud-comms-mail-20260830.075703</code> &nbsp;<sub>Published 4 months ago · 1 asset · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19380,7 +19380,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.074928"><b>Cloud Mail · 20260830.074928</b></a> &nbsp;<code>cloud-comms-mail-20260830.074928</code> &nbsp;<sub>Published 3 months ago · 1 asset · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.074928"><b>Cloud Mail · 20260830.074928</b></a> &nbsp;<code>cloud-comms-mail-20260830.074928</code> &nbsp;<sub>Published 4 months ago · 1 asset · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19391,7 +19391,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.073416"><b>Cloud Mail · 20260830.073416</b></a> &nbsp;<code>cloud-comms-mail-20260830.073416</code> &nbsp;<sub>Published 3 months ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.073416"><b>Cloud Mail · 20260830.073416</b></a> &nbsp;<code>cloud-comms-mail-20260830.073416</code> &nbsp;<sub>Published 4 months ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19402,7 +19402,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.065813"><b>Cloud Mail · 20260830.065813</b></a> &nbsp;<code>cloud-comms-mail-20260830.065813</code> &nbsp;<sub>Published 3 months ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.065813"><b>Cloud Mail · 20260830.065813</b></a> &nbsp;<code>cloud-comms-mail-20260830.065813</code> &nbsp;<sub>Published 4 months ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19413,7 +19413,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.065719"><b>Cloud Mail · 20260830.065719</b></a> &nbsp;<code>cloud-comms-mail-20260830.065719</code> &nbsp;<sub>Published 3 months ago · 1 asset · 5 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260830.065719"><b>Cloud Mail · 20260830.065719</b></a> &nbsp;<code>cloud-comms-mail-20260830.065719</code> &nbsp;<sub>Published 4 months ago · 1 asset · 5 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19424,7 +19424,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.130833"><b>Cloud Dialer · 20260830.130833</b></a> &nbsp;<code>cloud-comms-dialer-20260830.130833</code> &nbsp;<sub>Published 3 months ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.130833"><b>Cloud Dialer · 20260830.130833</b></a> &nbsp;<code>cloud-comms-dialer-20260830.130833</code> &nbsp;<sub>Published 4 months ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19435,7 +19435,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.130438"><b>Cloud Dialer · 20260830.130438</b></a> &nbsp;<code>cloud-comms-dialer-20260830.130438</code> &nbsp;<sub>Published 3 months ago · 1 asset · 3 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.130438"><b>Cloud Dialer · 20260830.130438</b></a> &nbsp;<code>cloud-comms-dialer-20260830.130438</code> &nbsp;<sub>Published 4 months ago · 1 asset · 3 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19446,7 +19446,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.115100"><b>Cloud Dialer · 20260830.115100</b></a> &nbsp;<code>cloud-comms-dialer-20260830.115100</code> &nbsp;<sub>Published 3 months ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.115100"><b>Cloud Dialer · 20260830.115100</b></a> &nbsp;<code>cloud-comms-dialer-20260830.115100</code> &nbsp;<sub>Published 4 months ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19457,7 +19457,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.091710"><b>Cloud Dialer · 20260830.091710</b></a> &nbsp;<code>cloud-comms-dialer-20260830.091710</code> &nbsp;<sub>Published 3 months ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-dialer-20260830.091710"><b>Cloud Dialer · 20260830.091710</b></a> &nbsp;<code>cloud-comms-dialer-20260830.091710</code> &nbsp;<sub>Published 4 months ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19468,7 +19468,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.131048"><b>Cloud Chat · 20260830.131048</b></a> &nbsp;<code>cloud-comms-chat-20260830.131048</code> &nbsp;<sub>Published 3 months ago · 1 asset</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.131048"><b>Cloud Chat · 20260830.131048</b></a> &nbsp;<code>cloud-comms-chat-20260830.131048</code> &nbsp;<sub>Published 4 months ago · 1 asset</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19479,7 +19479,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.130513"><b>Cloud Chat · 20260830.130513</b></a> &nbsp;<code>cloud-comms-chat-20260830.130513</code> &nbsp;<sub>Published 3 months ago · 1 asset</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.130513"><b>Cloud Chat · 20260830.130513</b></a> &nbsp;<code>cloud-comms-chat-20260830.130513</code> &nbsp;<sub>Published 4 months ago · 1 asset</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19490,7 +19490,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.115158"><b>Cloud Chat · 20260830.115158</b></a> &nbsp;<code>cloud-comms-chat-20260830.115158</code> &nbsp;<sub>Published 3 months ago · 1 asset</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.115158"><b>Cloud Chat · 20260830.115158</b></a> &nbsp;<code>cloud-comms-chat-20260830.115158</code> &nbsp;<sub>Published 4 months ago · 1 asset</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19501,7 +19501,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.091736"><b>Cloud Chat · 20260830.091736</b></a> &nbsp;<code>cloud-comms-chat-20260830.091736</code> &nbsp;<sub>Published 3 months ago · 1 asset</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-chat-20260830.091736"><b>Cloud Chat · 20260830.091736</b></a> &nbsp;<code>cloud-comms-chat-20260830.091736</code> &nbsp;<sub>Published 4 months ago · 1 asset</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19512,7 +19512,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.195743"><b>Cloud Mail · 20260829.195743</b></a> &nbsp;<code>cloud-comms-mail-20260829.195743</code> &nbsp;<sub>Published 3 months ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.195743"><b>Cloud Mail · 20260829.195743</b></a> &nbsp;<code>cloud-comms-mail-20260829.195743</code> &nbsp;<sub>Published 4 months ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19523,7 +19523,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.190718"><b>Cloud Mail · 20260829.190718</b></a> &nbsp;<code>cloud-comms-mail-20260829.190718</code> &nbsp;<sub>Published 3 months ago · 1 asset · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.190718"><b>Cloud Mail · 20260829.190718</b></a> &nbsp;<code>cloud-comms-mail-20260829.190718</code> &nbsp;<sub>Published 4 months ago · 1 asset · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19534,7 +19534,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.152111"><b>Cloud Mail · 20260829.152111</b></a> &nbsp;<code>cloud-comms-mail-20260829.152111</code> &nbsp;<sub>Published 3 months ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.152111"><b>Cloud Mail · 20260829.152111</b></a> &nbsp;<code>cloud-comms-mail-20260829.152111</code> &nbsp;<sub>Published 4 months ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -19545,7 +19545,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.151131"><b>Cloud Mail · 20260829.151131</b></a> &nbsp;<code>cloud-comms-mail-20260829.151131</code> &nbsp;<sub>Published 3 months ago · 1 asset · 1 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/cloud-comms-mail-20260829.151131"><b>Cloud Mail · 20260829.151131</b></a> &nbsp;<code>cloud-comms-mail-20260829.151131</code> &nbsp;<sub>Published 4 months ago · 1 asset · 1 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20029,315 +20029,329 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/latest"><b>latest</b></a> &nbsp;<code>latest</code> &nbsp;<sub>Published 4 months ago · 460 assets · 36,071 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-android/releases/tag/latest"><b>latest</b></a> &nbsp;<code>latest</code> &nbsp;<sub>Published 4 months ago · 460 assets · 55,835 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`Cloud-Unix-Termux-Boot.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk) | 565 KB | 3,045 | Dec 5, 2026 |
-| [`Cloud-Unix-Termux-Boot.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk.sha256) | 0 KB | 2,318 | Dec 5, 2026 |
-| [`Cloud-Tasks.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk) | 27.5 MB | 795 | Dec 24, 2026 |
-| [`Cloud-Tasks.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk.sha256) | 0 KB | 649 | Dec 24, 2026 |
-| [`Cloud-Keyboard-Libs.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk) | 92.2 MB | 437 | Dec 25, 2026 |
-| [`Cloud-Tasks-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk.source) | 0 KB | 410 | Dec 24, 2026 |
-| [`Cloud-Unix-Termux-Boot.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk.source) | 0 KB | 404 | Dec 5, 2026 |
-| [`Cloud-Tasks.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk.source) | 0 KB | 401 | Dec 24, 2026 |
-| [`Cloud-Keyboard-Libs.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk.source) | 0 KB | 353 | Dec 25, 2026 |
-| [`Cloud-Keyboard-Libs.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk.sha256) | 0 KB | 315 | Dec 25, 2026 |
-| [`cloud-comms-matrix.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk) | 106.6 MB | 310 | Dec 26, 2026 |
-| [`Cloud-Camera.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk) | 153.3 MB | 298 | Dec 26, 2026 |
-| [`cloud-comms-matrix.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk.sha256) | 0 KB | 273 | Dec 26, 2026 |
-| [`Cloud-Keyboard.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk) | 107.1 MB | 273 | Dec 26, 2026 |
-| [`Cloud-Camera.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk.sha256) | 0 KB | 265 | Dec 26, 2026 |
-| [`cloud-comms-mail.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk) | 14.4 MB | 257 | Dec 26, 2026 |
-| [`Cloud-Canvas.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk) | 65.6 MB | 253 | Dec 26, 2026 |
-| [`Cloud-Office.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk) | 252.5 MB | 249 | Dec 26, 2026 |
-| [`Cloud-News.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk) | 25.0 MB | 247 | Dec 26, 2026 |
-| [`Cloud-Keyboard.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk.sha256) | 0 KB | 246 | Dec 26, 2026 |
-| [`cloud-comms-mail.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk.sha256) | 0 KB | 227 | Dec 26, 2026 |
+| [`Cloud-Unix-Termux-Boot.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk) | 565 KB | 3,198 | Dec 5, 2026 |
+| [`Cloud-Unix-Termux-Boot.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk.sha256) | 0 KB | 2,470 | Dec 5, 2026 |
+| [`Cloud-Tasks.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk) | 27.5 MB | 947 | Dec 24, 2026 |
+| [`Cloud-Tasks.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk.sha256) | 0 KB | 798 | Dec 24, 2026 |
+| [`Cloud-Keyboard-Libs.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk) | 92.2 MB | 589 | Dec 25, 2026 |
+| [`Cloud-Camera.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk) | 153.3 MB | 486 | Dec 26, 2026 |
+| [`cloud-comms-matrix.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk) | 106.6 MB | 481 | Dec 26, 2026 |
+| [`Cloud-Keyboard-Libs.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk.sha256) | 0 KB | 465 | Dec 25, 2026 |
+| [`Cloud-Camera.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk.sha256) | 0 KB | 450 | Dec 26, 2026 |
+| [`Cloud-Keyboard.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk) | 107.1 MB | 447 | Dec 26, 2026 |
+| [`cloud-comms-matrix.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk.sha256) | 0 KB | 442 | Dec 26, 2026 |
+| [`cloud-comms-mail.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk) | 14.4 MB | 430 | Dec 26, 2026 |
+| [`Cloud-Canvas.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk) | 65.6 MB | 429 | Dec 26, 2026 |
+| [`Cloud-Keyboard.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk.sha256) | 0 KB | 418 | Dec 26, 2026 |
+| [`Cloud-Tasks-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk.source) | 0 KB | 416 | Dec 24, 2026 |
+| [`Cloud-Office.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk) | 252.5 MB | 413 | Dec 26, 2026 |
+| [`Cloud-Unix-Termux-Boot.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Unix-Termux-Boot.apk.source) | 0 KB | 408 | Dec 5, 2026 |
+| [`Cloud-News.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk) | 25.0 MB | 405 | Dec 26, 2026 |
+| [`Cloud-Tasks.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.apk.source) | 0 KB | 405 | Dec 24, 2026 |
+| [`Cloud-Canvas.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk.sha256) | 0 KB | 399 | Dec 26, 2026 |
+| [`cloud-comms-chat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk) | 14.4 MB | 397 | Dec 26, 2026 |
+| [`cloud-comms-mail.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk.sha256) | 0 KB | 397 | Dec 26, 2026 |
+| [`cloud-comms-chat.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk.sha256) | 0 KB | 386 | Dec 26, 2026 |
+| [`Cloud-Me.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk) | 59.9 MB | 386 | Dec 26, 2026 |
+| [`Cloud-SuperApp.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk) | 53.1 MB | 384 | Dec 26, 2026 |
+| [`cloud-comms-dialer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk) | 7.7 MB | 381 | Dec 26, 2026 |
+| [`Cloud-Office.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk.sha256) | 0 KB | 378 | Dec 26, 2026 |
+| [`Cloud-SuperApp.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk.sha256) | 0 KB | 372 | Dec 26, 2026 |
+| [`cloud-comms-dialer.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk.sha256) | 0 KB | 371 | Dec 26, 2026 |
+| [`Cloud-Contacts.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk) | 24.9 MB | 370 | Dec 26, 2026 |
+| [`Cloud-News.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk.sha256) | 0 KB | 370 | Dec 26, 2026 |
+| [`Cloud-C3-WebServer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk) | 9.2 MB | 364 | Dec 26, 2026 |
+| [`Cloud-Me.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk.sha256) | 0 KB | 361 | Dec 26, 2026 |
+| [`cloud-media-center.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk) | 4.9 MB | 360 | Dec 26, 2026 |
+| [`Cloud-C3-WebServer.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk.sha256) | 0 KB | 359 | Dec 26, 2026 |
+| [`Cloud-Contacts.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk.sha256) | 0 KB | 357 | Dec 26, 2026 |
+| [`Cloud-Keyboard-Libs.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard-Libs.apk.source) | 0 KB | 357 | Dec 25, 2026 |
+| [`Cloud-C3.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk) | 31.1 MB | 355 | Dec 26, 2026 |
+| [`Cloud-MyTerminal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk) | 27.6 MB | 355 | Dec 26, 2026 |
+| [`Cloud-Notes.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk) | 135.7 MB | 353 | Dec 26, 2026 |
+| [`Cloud-Shopping.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk) | 23.6 MB | 351 | Dec 26, 2026 |
+| [`C3-Morpheus.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk) | 22.1 MB | 348 | Dec 26, 2026 |
+| [`Cloud-MyTerminal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk.sha256) | 0 KB | 347 | Dec 26, 2026 |
+| [`C3-Morpheus.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk.sha256) | 0 KB | 345 | Dec 26, 2026 |
+| [`C3-Watchdog.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk) | 24.3 MB | 345 | Dec 26, 2026 |
+| [`C3-Watchdog.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk.sha256) | 0 KB | 343 | Dec 26, 2026 |
+| [`C3-WatchTower.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk) | 21.6 MB | 342 | Dec 26, 2026 |
+| [`cloud-media-center.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk.sha256) | 0 KB | 342 | Dec 26, 2026 |
+| [`C3-WatchTower.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk.sha256) | 0 KB | 340 | Dec 26, 2026 |
+| [`Cloud-C3.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk.sha256) | 0 KB | 340 | Dec 26, 2026 |
+| [`Cloud-Code.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk) | 46.2 MB | 340 | Dec 26, 2026 |
+| [`Cloud-Code.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk.sha256) | 0 KB | 338 | Dec 26, 2026 |
+| [`Cloud-Wallet.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk) | 25.0 MB | 336 | Dec 26, 2026 |
+| [`Cloud-Browser.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk) | 47.3 MB | 335 | Dec 26, 2026 |
+| [`Cloud-Notes.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk.sha256) | 0 KB | 335 | Dec 26, 2026 |
+| [`Hardtech-BioMed.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk) | 23.8 MB | 335 | Dec 26, 2026 |
+| [`cloud-nixdroid.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk) | 7.2 MB | 334 | Dec 26, 2026 |
+| [`Cloud-Tools-Small-LLMs.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk) | 24.1 MB | 334 | Dec 26, 2026 |
+| [`Cloud-Browser.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk.sha256) | 0 KB | 331 | Dec 26, 2026 |
+| [`Cloud-Search.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk) | 24.3 MB | 331 | Dec 26, 2026 |
+| [`cloud-gallery.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk) | 101.6 MB | 328 | Dec 26, 2026 |
+| [`cloud-nixdroid.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk.sha256) | 0 KB | 325 | Dec 26, 2026 |
+| [`Cloud-Calc.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk) | 30.3 MB | 324 | Dec 26, 2026 |
+| [`Cloud-Nav.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk) | 47.6 MB | 324 | Dec 26, 2026 |
+| [`Cloud-Calc.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk.sha256) | 0 KB | 323 | Dec 26, 2026 |
+| [`cloud-gallery.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk.sha256) | 0 KB | 323 | Dec 26, 2026 |
+| [`Cloud-Shopping.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk.sha256) | 0 KB | 323 | Dec 26, 2026 |
+| [`Cloud-Nav.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk.sha256) | 0 KB | 318 | Dec 26, 2026 |
+| [`Cloud-Drive.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk) | 45.2 MB | 316 | Dec 26, 2026 |
+| [`Cloud-SuperIntel.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk) | 54.6 MB | 316 | Dec 26, 2026 |
+| [`Cloud-Wiki.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk) | 27.2 MB | 315 | Dec 26, 2026 |
+| [`Cloud-Drive.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk.sha256) | 0 KB | 314 | Dec 26, 2026 |
+| [`Cloud-Search.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk.sha256) | 0 KB | 314 | Dec 26, 2026 |
+| [`Cloud-Tools-Small-LLMs.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk.sha256) | 0 KB | 309 | Dec 26, 2026 |
+| [`Cloud-Wallet.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk.sha256) | 0 KB | 309 | Dec 26, 2026 |
+| [`Hardtech-BioMed.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk.sha256) | 0 KB | 308 | Dec 26, 2026 |
+| [`Cloud-KG-Store.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk) | 26.8 MB | 303 | Dec 26, 2026 |
+| [`Cloud-SuperIntel.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk.sha256) | 0 KB | 303 | Dec 26, 2026 |
+| [`Cloud-KG-Store.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk.sha256) | 0 KB | 299 | Dec 26, 2026 |
+| [`Cloud-Wiki.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk.sha256) | 0 KB | 299 | Dec 26, 2026 |
+| [`cloud-terminal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk) | 35.6 MB | 292 | Dec 26, 2026 |
+| [`cloud-terminal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk.sha256) | 0 KB | 284 | Dec 26, 2026 |
+| [`Hardtech-CAD.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk) | 35.7 MB | 278 | Dec 26, 2026 |
+| [`Hardtech-CAD.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk.sha256) | 0 KB | 271 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Nixdroid.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid.apk) | 635.4 MB | 269 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Termux.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux.apk) | 456.2 MB | 268 | Dec 25, 2026 |
+| [`Cloud-Lib-Analytics-Sink.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk) | 11.2 MB | 267 | Dec 26, 2026 |
+| [`Cloud-Lib-Analytics-Sink.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk.sha256) | 0 KB | 266 | Dec 26, 2026 |
+| [`Cloud-Lib-Calc.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk) | 27.1 MB | 266 | Dec 26, 2026 |
+| [`Cloud-Lib-Cal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk) | 11.2 MB | 265 | Dec 26, 2026 |
+| [`Cloud-Lib-Calc.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk.sha256) | 0 KB | 265 | Dec 26, 2026 |
+| [`Cloud-Lib-Decisions-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk) | 11.3 MB | 263 | Dec 26, 2026 |
+| [`Cloud-Lib-Feed.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk) | 11.2 MB | 263 | Dec 26, 2026 |
+| [`Cloud-Lib-Feed.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk.sha256) | 0 KB | 263 | Dec 26, 2026 |
+| [`Cloud-Lib-Cal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk.sha256) | 0 KB | 262 | Dec 26, 2026 |
+| [`Cloud-Lib-Decisions-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk.sha256) | 0 KB | 262 | Dec 26, 2026 |
+| [`Cloud-Vault.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk) | 110.0 MB | 261 | Dec 26, 2026 |
+| [`Cloud-Vault.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk.sha256) | 0 KB | 261 | Dec 26, 2026 |
+| [`Capital-Stack-FinTerminal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk) | 26.5 MB | 258 | Dec 26, 2026 |
+| [`Cloud-Lib-Fleetconfig.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk) | 11.2 MB | 258 | Dec 26, 2026 |
+| [`Cloud-Lib-Gh.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk) | 41.2 MB | 258 | Dec 26, 2026 |
+| [`Cloud-Lib-Gh.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk.sha256) | 0 KB | 258 | Dec 26, 2026 |
+| [`CG-Omniverse.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk) | 26.5 MB | 257 | Dec 26, 2026 |
+| [`Cloud-Lib-Fleetconfig.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk.sha256) | 0 KB | 257 | Dec 26, 2026 |
+| [`Capital-Stack-FinTerminal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk.sha256) | 0 KB | 256 | Dec 26, 2026 |
+| [`CG-Omniverse.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk.sha256) | 0 KB | 256 | Dec 26, 2026 |
+| [`Cloud-Lib-Net-Wg.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk) | 46.4 MB | 256 | Dec 26, 2026 |
+| [`Cloud-Lib-Net-Wg.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk.sha256) | 0 KB | 256 | Dec 26, 2026 |
+| [`Cloud-Lib-News.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk) | 11.2 MB | 255 | Dec 26, 2026 |
+| [`Cloud-Lib-News.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk.sha256) | 0 KB | 254 | Dec 26, 2026 |
+| [`Cloud-Lib-Ops-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk) | 11.8 MB | 254 | Dec 26, 2026 |
+| [`Cloud-Lib-Ops-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk.sha256) | 0 KB | 254 | Dec 26, 2026 |
+| [`Cloud-Lib-Rclone-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk) | 83.0 MB | 254 | Dec 26, 2026 |
+| [`Cloud-Lib-Rclone-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk.sha256) | 0 KB | 254 | Dec 26, 2026 |
+| [`Cloud-Lib-Mounts-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk) | 22.3 MB | 253 | Dec 26, 2026 |
+| [`Cloud-Lib-Mounts-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk.sha256) | 0 KB | 253 | Dec 26, 2026 |
+| [`Cloud-Lib-Ml-L-Image-Mlkit.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk) | 115.6 MB | 252 | Dec 26, 2026 |
+| [`Cloud-Lib-Ml-L-Sound-Yamnet.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk.sha256) | 0 KB | 248 | Dec 26, 2026 |
+| [`Cloud-Lib-Ml-L-Image-Mlkit.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk.sha256) | 0 KB | 247 | Dec 26, 2026 |
+| [`Cloud-Lib-Ml-L-Sound-Yamnet.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk) | 25.1 MB | 247 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Nixdroid.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid.apk.sha256) | 0 KB | 230 | Dec 26, 2026 |
 | [`Cloud-C3.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.wasm.zip.source) | 0 KB | 225 | Oct 30, 2026 |
-| [`Cloud-Canvas.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk.sha256) | 0 KB | 224 | Dec 26, 2026 |
-| [`Cloud-Me.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk) | 59.9 MB | 224 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Termux.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux.apk.sha256) | 0 KB | 223 | Dec 25, 2026 |
 | [`Cloud-C3.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.wasm.zip) | 4.3 MB | 222 | Oct 30, 2026 |
-| [`Cloud-Office.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk.sha256) | 0 KB | 217 | Dec 26, 2026 |
-| [`Cloud-News.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk.sha256) | 0 KB | 213 | Dec 26, 2026 |
-| [`cloud-comms-chat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk) | 14.4 MB | 212 | Dec 26, 2026 |
-| [`cloud-comms-chat.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk.sha256) | 0 KB | 205 | Dec 26, 2026 |
 | [`Cloud-Sheets.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Sheets.apk) | 254.8 MB | 205 | Sep 9, 2026 |
-| [`cloud-comms-dialer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk) | 7.7 MB | 202 | Dec 26, 2026 |
-| [`Cloud-Me.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk.sha256) | 0 KB | 200 | Dec 26, 2026 |
-| [`Cloud-Contacts.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk) | 24.9 MB | 199 | Dec 26, 2026 |
-| [`cloud-media-center.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk) | 4.9 MB | 199 | Dec 26, 2026 |
-| [`Cloud-Shopping.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk) | 23.6 MB | 199 | Dec 26, 2026 |
-| [`cloud-comms-dialer.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk.sha256) | 0 KB | 196 | Dec 26, 2026 |
-| [`Cloud-Contacts.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk.sha256) | 0 KB | 189 | Dec 26, 2026 |
-| [`Cloud-Wallet.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk) | 25.0 MB | 188 | Dec 26, 2026 |
 | [`Cloud-Writer.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer.wasm.zip.source) | 0 KB | 188 | Nov 7, 2026 |
-| [`Hardtech-BioMed.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk) | 23.8 MB | 188 | Dec 26, 2026 |
-| [`Cloud-MyTerminal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk) | 27.6 MB | 187 | Dec 26, 2026 |
-| [`Cloud-Notes.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk) | 135.7 MB | 186 | Dec 26, 2026 |
 | [`Cloud-Account.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.wasm.zip.source) | 0 KB | 185 | Dec 16, 2026 |
-| [`cloud-media-center.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk.sha256) | 0 KB | 183 | Dec 26, 2026 |
-| [`Cloud-SuperApp.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk) | 53.1 MB | 182 | Dec 26, 2026 |
-| [`Cloud-Tools-Small-LLMs.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk) | 24.1 MB | 182 | Dec 26, 2026 |
-| [`Cloud-MyTerminal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk.sha256) | 0 KB | 181 | Dec 26, 2026 |
-| [`Cloud-C3-WebServer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk) | 9.2 MB | 180 | Dec 26, 2026 |
-| [`Cloud-Search.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk) | 24.3 MB | 179 | Dec 26, 2026 |
-| [`Cloud-C3-WebServer.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk.sha256) | 0 KB | 176 | Dec 26, 2026 |
-| [`cloud-nixdroid.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk) | 7.2 MB | 176 | Dec 26, 2026 |
-| [`Cloud-SuperApp.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk.sha256) | 0 KB | 176 | Dec 26, 2026 |
-| [`Cloud-Notes.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk.sha256) | 0 KB | 173 | Dec 26, 2026 |
-| [`Cloud-Shopping.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk.sha256) | 0 KB | 172 | Dec 26, 2026 |
-| [`Cloud-SuperIntel-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk.source) | 0 KB | 171 | Dec 25, 2026 |
-| [`cloud-nixdroid.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk.sha256) | 0 KB | 169 | Dec 26, 2026 |
-| [`Cloud-Wiki.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk) | 27.2 MB | 167 | Dec 26, 2026 |
-| [`Cloud-SuperIntel.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk.source) | 0 KB | 166 | Dec 25, 2026 |
-| [`Cloud-Nav.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk) | 47.6 MB | 165 | Dec 26, 2026 |
-| [`Cloud-SuperIntel.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk) | 54.6 MB | 165 | Dec 26, 2026 |
-| [`Cloud-Search.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk.sha256) | 0 KB | 163 | Dec 26, 2026 |
-| [`Cloud-Wallet.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk.sha256) | 0 KB | 163 | Dec 26, 2026 |
-| [`Hardtech-BioMed.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk.sha256) | 0 KB | 163 | Dec 26, 2026 |
-| [`Cloud-Tools-Small-LLMs.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk.sha256) | 0 KB | 161 | Dec 26, 2026 |
-| [`Cloud-Code.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk.sha256) | 0 KB | 160 | Dec 26, 2026 |
-| [`cloud-gallery.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk) | 101.6 MB | 160 | Dec 26, 2026 |
-| [`Cloud-Nav.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk.sha256) | 0 KB | 160 | Dec 26, 2026 |
-| [`Cloud-Code.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk) | 46.2 MB | 159 | Dec 26, 2026 |
-| [`cloud-gallery.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk.sha256) | 0 KB | 158 | Dec 26, 2026 |
-| [`Cloud-SuperIntel.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk.sha256) | 0 KB | 153 | Dec 26, 2026 |
-| [`C3-Morpheus.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk) | 22.1 MB | 152 | Dec 26, 2026 |
-| [`C3-Morpheus.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk.sha256) | 0 KB | 152 | Dec 26, 2026 |
-| [`C3-Watchdog.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk) | 24.3 MB | 152 | Dec 26, 2026 |
-| [`C3-WatchTower.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk) | 21.6 MB | 152 | Dec 26, 2026 |
-| [`C3-WatchTower.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk.sha256) | 0 KB | 152 | Dec 26, 2026 |
-| [`Cloud-Wiki.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk.sha256) | 0 KB | 152 | Dec 26, 2026 |
-| [`C3-Watchdog.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk.sha256) | 0 KB | 151 | Dec 26, 2026 |
-| [`Cloud-C3.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk) | 31.1 MB | 150 | Dec 26, 2026 |
-| [`Cloud-C3.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk.sha256) | 0 KB | 150 | Dec 26, 2026 |
-| [`cloud-comms-mail.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk.source) | 0 KB | 149 | Dec 26, 2026 |
-| [`Cloud-Drive.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk) | 45.2 MB | 147 | Dec 26, 2026 |
-| [`Cloud-Browser.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk) | 47.3 MB | 146 | Dec 26, 2026 |
-| [`Cloud-Drive.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk.sha256) | 0 KB | 146 | Dec 26, 2026 |
-| [`Cloud-Browser.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk.sha256) | 0 KB | 145 | Dec 26, 2026 |
-| [`Cloud-Tasks-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk) | 27.5 MB | 144 | Dec 24, 2026 |
-| [`Cloud-Lib-Rootfs-Termux.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux.apk) | 456.2 MB | 143 | Dec 25, 2026 |
-| [`Cloud-News-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk.source) | 0 KB | 143 | Dec 26, 2026 |
-| [`Cloud-Calc.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk.sha256) | 0 KB | 142 | Dec 26, 2026 |
-| [`Cloud-Calc.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk) | 30.3 MB | 141 | Dec 26, 2026 |
-| [`cloud-terminal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk) | 35.6 MB | 141 | Dec 26, 2026 |
-| [`Cloud-Lib-Rootfs-Nixdroid.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid.apk) | 635.4 MB | 140 | Dec 26, 2026 |
-| [`Cloud-KG-Store.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk) | 26.8 MB | 139 | Dec 26, 2026 |
-| [`Cloud-KG-Store.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk.sha256) | 0 KB | 138 | Dec 26, 2026 |
-| [`Cloud-Tasks-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk.sha256) | 0 KB | 137 | Dec 24, 2026 |
-| [`cloud-terminal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk.sha256) | 0 KB | 134 | Dec 26, 2026 |
-| [`Hardtech-CAD.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk) | 35.7 MB | 132 | Dec 26, 2026 |
-| [`Cloud-Store.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk.source) | 0 KB | 131 | Dec 26, 2026 |
-| [`cloud-comms-matrix.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk.source) | 0 KB | 130 | Dec 26, 2026 |
-| [`Cloud-News.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk.source) | 0 KB | 128 | Dec 26, 2026 |
-| [`Hardtech-CAD.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk.sha256) | 0 KB | 126 | Dec 26, 2026 |
-| [`Cloud-Store-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store-x86_64.apk.source) | 0 KB | 122 | Dec 26, 2026 |
-| [`Cloud-Lib-Analytics-Sink.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk.sha256) | 0 KB | 117 | Dec 26, 2026 |
-| [`Cloud-Lib-Calc.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk.sha256) | 0 KB | 117 | Dec 26, 2026 |
-| [`Cloud-Lib-Analytics-Sink.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Analytics-Sink.apk) | 11.2 MB | 116 | Dec 26, 2026 |
-| [`Cloud-Lib-Calc.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Calc.apk) | 27.1 MB | 116 | Dec 26, 2026 |
-| [`Cloud-Lib-Cal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk) | 11.2 MB | 115 | Dec 26, 2026 |
-| [`Cloud-Lib-Cal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Cal.apk.sha256) | 0 KB | 115 | Dec 26, 2026 |
-| [`Cloud-Lib-Feed.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk.sha256) | 0 KB | 115 | Dec 26, 2026 |
-| [`Cloud-Vault.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk.sha256) | 0 KB | 115 | Dec 26, 2026 |
-| [`Cloud-Lib-Decisions-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk) | 11.3 MB | 114 | Dec 26, 2026 |
-| [`Cloud-Lib-Decisions-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Decisions-Engine.apk.sha256) | 0 KB | 114 | Dec 26, 2026 |
-| [`Cloud-Lib-Feed.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Feed.apk) | 11.2 MB | 114 | Dec 26, 2026 |
-| [`Cloud-Shopping.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk.source) | 0 KB | 114 | Dec 26, 2026 |
-| [`Cloud-Vault.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk) | 110.0 MB | 114 | Dec 26, 2026 |
-| [`Cloud-Lib-Fleetconfig.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk.sha256) | 0 KB | 113 | Dec 26, 2026 |
-| [`Cloud-Lib-Gh.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk.sha256) | 0 KB | 113 | Dec 26, 2026 |
-| [`Cloud-Lib-Fleetconfig.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfig.apk) | 11.2 MB | 112 | Dec 26, 2026 |
-| [`Cloud-Lib-Gh.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Gh.apk) | 41.2 MB | 112 | Dec 26, 2026 |
-| [`Cloud-Lib-Ml-L-Image-Mlkit.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk) | 115.6 MB | 112 | Dec 26, 2026 |
-| [`Cloud-Lib-Net-Wg.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk.sha256) | 0 KB | 112 | Dec 26, 2026 |
-| [`CG-Omniverse.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk.sha256) | 0 KB | 111 | Dec 26, 2026 |
-| [`Cloud-Lib-Ops-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk.sha256) | 0 KB | 111 | Dec 26, 2026 |
-| [`Capital-Stack-FinTerminal.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk) | 26.5 MB | 110 | Dec 26, 2026 |
-| [`Capital-Stack-FinTerminal.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk.sha256) | 0 KB | 110 | Dec 26, 2026 |
-| [`CG-Omniverse.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk) | 26.5 MB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-Ml-L-Image-Mlkit.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Image-Mlkit.apk.sha256) | 0 KB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-Mounts-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk.sha256) | 0 KB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-Net-Wg.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Net-Wg.apk) | 46.4 MB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-News.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk) | 11.2 MB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-News.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-News.apk.sha256) | 0 KB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-Ops-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ops-Engine.apk) | 11.8 MB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-Rclone-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk.sha256) | 0 KB | 110 | Dec 26, 2026 |
-| [`Cloud-Lib-Ml-L-Sound-Yamnet.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk.sha256) | 0 KB | 109 | Dec 26, 2026 |
-| [`Cloud-Lib-Mounts-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Mounts-Engine.apk) | 22.3 MB | 109 | Dec 26, 2026 |
-| [`Cloud-Lib-Rclone-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rclone-Engine.apk) | 83.0 MB | 109 | Dec 26, 2026 |
-| [`Cloud-Shopping-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk.source) | 0 KB | 109 | Dec 26, 2026 |
-| [`Cloud-Lib-Ml-L-Sound-Yamnet.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ml-L-Sound-Yamnet.apk) | 25.1 MB | 108 | Dec 26, 2026 |
-| [`Cloud-Canvas.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk.source) | 0 KB | 105 | Dec 26, 2026 |
-| [`Cloud-Office.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk.source) | 0 KB | 105 | Dec 26, 2026 |
-| [`Hardtech-BioMed.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk.source) | 0 KB | 105 | Dec 26, 2026 |
-| [`Cloud-Canvas-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk.source) | 0 KB | 104 | Dec 26, 2026 |
-| [`Cloud-Me-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk.source) | 0 KB | 104 | Dec 26, 2026 |
-| [`Cloud-Camera.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk.source) | 0 KB | 103 | Dec 26, 2026 |
-| [`Cloud-Me.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk.source) | 0 KB | 103 | Dec 26, 2026 |
-| [`Cloud-Wallet-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk.source) | 0 KB | 103 | Dec 26, 2026 |
-| [`Cloud-Wallet.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk.source) | 0 KB | 103 | Dec 26, 2026 |
-| [`Cloud-Keyboard.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk.source) | 0 KB | 102 | Dec 26, 2026 |
-| [`Cloud-Lib-Rootfs-Nixdroid.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid.apk.sha256) | 0 KB | 102 | Dec 26, 2026 |
-| [`Hardtech-BioMed-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk.source) | 0 KB | 102 | Dec 26, 2026 |
-| [`Cloud-Lib-Rootfs-Termux.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux.apk.sha256) | 0 KB | 99 | Dec 25, 2026 |
-| [`Cloud-Tools-Small-LLMs-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk.source) | 0 KB | 97 | Dec 26, 2026 |
-| [`Cloud-Search-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk.source) | 0 KB | 93 | Dec 26, 2026 |
-| [`Cloud-Tools-Small-LLMs.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk.source) | 0 KB | 91 | Dec 26, 2026 |
-| [`cloud-media-center.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk.source) | 0 KB | 89 | Dec 26, 2026 |
-| [`cloud-media-center-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk.source) | 0 KB | 88 | Dec 26, 2026 |
-| [`Cloud-Search.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk.source) | 0 KB | 87 | Dec 26, 2026 |
-| [`Cloud-Wiki-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk.source) | 0 KB | 87 | Dec 26, 2026 |
-| [`Cloud-Wiki.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk.source) | 0 KB | 87 | Dec 26, 2026 |
-| [`Cloud-Contacts-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk.source) | 0 KB | 86 | Dec 26, 2026 |
-| [`Cloud-Lib-Rootfs-Termux-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux-x86_64.apk) | 468.7 MB | 77 | Dec 25, 2026 |
-| [`Cloud-Contacts.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk.source) | 0 KB | 74 | Dec 26, 2026 |
+| [`Cloud-SuperIntel-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk.source) | 0 KB | 176 | Dec 25, 2026 |
+| [`Cloud-SuperIntel.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.apk.source) | 0 KB | 170 | Dec 25, 2026 |
+| [`cloud-comms-mail.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-mail.apk.source) | 0 KB | 155 | Dec 26, 2026 |
+| [`Cloud-Tasks-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk) | 27.5 MB | 154 | Dec 24, 2026 |
+| [`Cloud-News-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk.source) | 0 KB | 149 | Dec 26, 2026 |
+| [`Cloud-Tasks-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks-x86_64.apk.sha256) | 0 KB | 145 | Dec 24, 2026 |
+| [`Cloud-Store.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk.source) | 0 KB | 135 | Dec 26, 2026 |
+| [`cloud-comms-matrix.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-matrix.apk.source) | 0 KB | 134 | Dec 26, 2026 |
+| [`Cloud-News.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.apk.source) | 0 KB | 132 | Dec 26, 2026 |
+| [`Cloud-Store-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store-x86_64.apk.source) | 0 KB | 128 | Dec 26, 2026 |
+| [`Cloud-Shopping.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping.apk.source) | 0 KB | 118 | Dec 26, 2026 |
+| [`Cloud-Shopping-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk.source) | 0 KB | 114 | Dec 26, 2026 |
+| [`Hardtech-BioMed.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed.apk.source) | 0 KB | 112 | Dec 26, 2026 |
+| [`Cloud-Canvas.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.apk.source) | 0 KB | 109 | Dec 26, 2026 |
+| [`Cloud-Me-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk.source) | 0 KB | 109 | Dec 26, 2026 |
+| [`Cloud-Office.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.apk.source) | 0 KB | 109 | Dec 26, 2026 |
+| [`Cloud-Canvas-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk.source) | 0 KB | 108 | Dec 26, 2026 |
+| [`Cloud-Camera.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.apk.source) | 0 KB | 107 | Dec 26, 2026 |
+| [`Cloud-Me.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me.apk.source) | 0 KB | 107 | Dec 26, 2026 |
+| [`Cloud-Wallet-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk.source) | 0 KB | 107 | Dec 26, 2026 |
+| [`Cloud-Wallet.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.apk.source) | 0 KB | 107 | Dec 26, 2026 |
+| [`Cloud-Keyboard.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.apk.source) | 0 KB | 106 | Dec 26, 2026 |
+| [`Hardtech-BioMed-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk.source) | 0 KB | 106 | Dec 26, 2026 |
+| [`Cloud-Tools-Small-LLMs-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk.source) | 0 KB | 102 | Dec 26, 2026 |
+| [`Cloud-Search-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk.source) | 0 KB | 98 | Dec 26, 2026 |
+| [`Cloud-Tools-Small-LLMs.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.apk.source) | 0 KB | 95 | Dec 26, 2026 |
+| [`cloud-media-center.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center.apk.source) | 0 KB | 93 | Dec 26, 2026 |
+| [`Cloud-Contacts-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk.source) | 0 KB | 92 | Dec 26, 2026 |
+| [`cloud-media-center-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk.source) | 0 KB | 92 | Dec 26, 2026 |
+| [`Cloud-Search.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search.apk.source) | 0 KB | 91 | Dec 26, 2026 |
+| [`Cloud-Wiki-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk.source) | 0 KB | 91 | Dec 26, 2026 |
+| [`Cloud-Wiki.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki.apk.source) | 0 KB | 91 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Termux-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux-x86_64.apk) | 468.7 MB | 85 | Dec 25, 2026 |
+| [`Cloud-Contacts.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.apk.source) | 0 KB | 78 | Dec 26, 2026 |
+| [`Cloud-Me-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk) | 59.9 MB | 76 | Dec 26, 2026 |
+| [`cloud-nixdroid.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk.source) | 0 KB | 74 | Dec 26, 2026 |
 | [`Cloud-Sheets.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Sheets.apk.sha256) | 0 KB | 73 | Sep 9, 2026 |
-| [`cloud-nixdroid.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid.apk.source) | 0 KB | 67 | Dec 26, 2026 |
+| [`Cloud-News-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk) | 25.0 MB | 69 | Dec 26, 2026 |
+| [`cloud-nixdroid-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk.source) | 0 KB | 69 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Nixdroid-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid-x86_64.apk) | 651.2 MB | 68 | Dec 26, 2026 |
+| [`cloud-terminal.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk.source) | 0 KB | 67 | Dec 26, 2026 |
 | [`Cloud-Lib-Account-Ui.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Account-Ui.apk) | 28.5 MB | 66 | Nov 4, 2026 |
-| [`cloud-nixdroid-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk.source) | 0 KB | 65 | Dec 26, 2026 |
-| [`Cloud-Me-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk) | 59.9 MB | 62 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Termux-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux-x86_64.apk.sha256) | 0 KB | 66 | Dec 25, 2026 |
+| [`Cloud-Nav-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk.source) | 0 KB | 66 | Dec 26, 2026 |
+| [`Cloud-MyTerminal.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk.source) | 0 KB | 64 | Dec 26, 2026 |
+| [`cloud-comms-dialer.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk.source) | 0 KB | 61 | Dec 26, 2026 |
 | [`Cloud-Lib-Git-Sync-Engine.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Git-Sync-Engine.apk) | 19.8 MB | 61 | Nov 3, 2026 |
-| [`Cloud-Lib-Rootfs-Nixdroid-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid-x86_64.apk) | 651.2 MB | 60 | Dec 26, 2026 |
-| [`cloud-terminal.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal.apk.source) | 0 KB | 60 | Dec 26, 2026 |
-| [`Cloud-Nav-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk.source) | 0 KB | 59 | Dec 26, 2026 |
-| [`Cloud-News-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk) | 25.0 MB | 59 | Dec 26, 2026 |
-| [`Cloud-Lib-Rootfs-Termux-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Termux-x86_64.apk.sha256) | 0 KB | 58 | Dec 25, 2026 |
-| [`Cloud-MyTerminal.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-MyTerminal.apk.source) | 0 KB | 57 | Dec 26, 2026 |
-| [`cloud-terminal-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk.source) | 0 KB | 57 | Dec 26, 2026 |
-| [`cloud-comms-dialer.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-dialer.apk.source) | 0 KB | 55 | Dec 26, 2026 |
-| [`cloud-comms-chat.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk.source) | 0 KB | 53 | Dec 26, 2026 |
-| [`Cloud-Nav.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk.source) | 0 KB | 52 | Dec 26, 2026 |
-| [`Cloud-Notes.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk.source) | 0 KB | 52 | Dec 26, 2026 |
-| [`Cloud-News-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk.sha256) | 0 KB | 49 | Dec 26, 2026 |
+| [`cloud-terminal-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk.source) | 0 KB | 61 | Dec 26, 2026 |
+| [`cloud-comms-chat.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-comms-chat.apk.source) | 0 KB | 57 | Dec 26, 2026 |
+| [`Cloud-News-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News-x86_64.apk.sha256) | 0 KB | 57 | Dec 26, 2026 |
+| [`Cloud-Nav.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.apk.source) | 0 KB | 56 | Dec 26, 2026 |
+| [`Cloud-Notes.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.apk.source) | 0 KB | 56 | Dec 26, 2026 |
+| [`Cloud-Shopping-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk) | 23.6 MB | 53 | Dec 26, 2026 |
+| [`Hardtech-CAD.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk.source) | 0 KB | 53 | Dec 26, 2026 |
+| [`Cloud-Canvas-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk) | 65.8 MB | 50 | Dec 26, 2026 |
+| [`Cloud-Lib-Rootfs-Nixdroid-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid-x86_64.apk.sha256) | 0 KB | 50 | Dec 26, 2026 |
+| [`Cloud-Canvas-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk.sha256) | 0 KB | 49 | Dec 26, 2026 |
+| [`Cloud-Wallet-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk) | 25.0 MB | 49 | Dec 26, 2026 |
 | [`Cloud-Agenda.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Agenda.apk) | 7.8 MB | 48 | Oct 13, 2026 |
-| [`Hardtech-CAD.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.apk.source) | 0 KB | 46 | Dec 26, 2026 |
-| [`Cloud-Shopping-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk) | 23.6 MB | 43 | Dec 26, 2026 |
-| [`Hardtech-CAD-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk.source) | 0 KB | 43 | Dec 26, 2026 |
-| [`Cloud-Lib-Rootfs-Nixdroid-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Rootfs-Nixdroid-x86_64.apk.sha256) | 0 KB | 42 | Dec 26, 2026 |
-| [`Cloud-Canvas-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk) | 65.8 MB | 41 | Dec 26, 2026 |
-| [`Cloud-Canvas-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas-x86_64.apk.sha256) | 0 KB | 41 | Dec 26, 2026 |
+| [`Hardtech-BioMed-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk) | 23.8 MB | 48 | Dec 26, 2026 |
+| [`Cloud-SuperIntel-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk) | 60.3 MB | 47 | Dec 26, 2026 |
+| [`Cloud-Tools-Small-LLMs-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk) | 24.1 MB | 47 | Dec 26, 2026 |
+| [`Cloud-Wallet-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk.sha256) | 0 KB | 47 | Dec 26, 2026 |
+| [`Hardtech-BioMed-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk.sha256) | 0 KB | 47 | Dec 26, 2026 |
+| [`Hardtech-CAD-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk.source) | 0 KB | 47 | Dec 26, 2026 |
+| [`Cloud-C3-WebServer.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk.source) | 0 KB | 46 | Dec 26, 2026 |
+| [`Cloud-Search-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk) | 24.3 MB | 46 | Dec 26, 2026 |
+| [`Cloud-Shopping-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk.sha256) | 0 KB | 46 | Dec 26, 2026 |
+| [`Cloud-Me-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk.sha256) | 0 KB | 45 | Dec 26, 2026 |
+| [`Cloud-C3-WebServer-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk.source) | 0 KB | 42 | Dec 26, 2026 |
+| [`Cloud-Contacts-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk) | 24.9 MB | 41 | Dec 26, 2026 |
+| [`cloud-gallery.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk.source) | 0 KB | 41 | Dec 26, 2026 |
 | [`Cloud-Lib-Account-Ui.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Account-Ui.apk.sha256) | 0 KB | 41 | Nov 4, 2026 |
-| [`Cloud-Wallet-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk) | 25.0 MB | 40 | Dec 26, 2026 |
-| [`Cloud-C3-WebServer.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer.apk.source) | 0 KB | 39 | Dec 26, 2026 |
+| [`cloud-media-center-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk) | 4.9 MB | 41 | Dec 26, 2026 |
+| [`cloud-media-center-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk.sha256) | 0 KB | 41 | Dec 26, 2026 |
+| [`Cloud-Wiki-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk) | 27.2 MB | 41 | Dec 26, 2026 |
+| [`cloud-gallery-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk.source) | 0 KB | 40 | Dec 26, 2026 |
+| [`Cloud-Tools-Small-LLMs-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk.sha256) | 0 KB | 40 | Dec 26, 2026 |
+| [`Cloud-Wiki-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk.sha256) | 0 KB | 40 | Dec 26, 2026 |
+| [`Cloud-Search-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk.sha256) | 0 KB | 39 | Dec 26, 2026 |
+| [`Cloud-SuperApp-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk) | 54.6 MB | 39 | Dec 26, 2026 |
+| [`Cloud-SuperApp-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk.source) | 0 KB | 39 | Dec 26, 2026 |
 | [`Cloud-Tasks.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tasks.wasm.zip) | 4.2 MB | 39 | Dec 24, 2026 |
-| [`Cloud-Wallet-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet-x86_64.apk.sha256) | 0 KB | 39 | Dec 26, 2026 |
-| [`Hardtech-BioMed-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk) | 23.8 MB | 39 | Dec 26, 2026 |
-| [`Hardtech-BioMed-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-BioMed-x86_64.apk.sha256) | 0 KB | 39 | Dec 26, 2026 |
-| [`Cloud-C3-WebServer-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk.source) | 0 KB | 38 | Dec 26, 2026 |
-| [`Cloud-Shopping-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Shopping-x86_64.apk.sha256) | 0 KB | 38 | Dec 26, 2026 |
-| [`cloud-gallery.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery.apk.source) | 0 KB | 37 | Dec 26, 2026 |
-| [`Cloud-Me-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Me-x86_64.apk.sha256) | 0 KB | 37 | Dec 26, 2026 |
-| [`Cloud-SuperIntel-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk) | 60.3 MB | 37 | Dec 26, 2026 |
-| [`Cloud-Tools-Small-LLMs-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk) | 24.1 MB | 37 | Dec 26, 2026 |
+| [`Cloud-SuperApp.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk.source) | 0 KB | 38 | Dec 26, 2026 |
+| [`Cloud-SuperIntel-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk.sha256) | 0 KB | 38 | Dec 26, 2026 |
 | [`Cloud-Tools-Small-LLMs.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.wasm.zip.source) | 0 KB | 37 | Dec 26, 2026 |
-| [`cloud-gallery-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk.source) | 0 KB | 36 | Dec 26, 2026 |
-| [`Cloud-Search-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk) | 24.3 MB | 36 | Dec 26, 2026 |
-| [`Cloud-SuperApp-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk.source) | 0 KB | 35 | Dec 26, 2026 |
-| [`Cloud-SuperApp.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.apk.source) | 0 KB | 34 | Dec 26, 2026 |
-| [`cloud-media-center-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk) | 4.9 MB | 32 | Dec 26, 2026 |
-| [`cloud-media-center-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-media-center-x86_64.apk.sha256) | 0 KB | 32 | Dec 26, 2026 |
-| [`Cloud-Tools-Small-LLMs-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs-x86_64.apk.sha256) | 0 KB | 32 | Dec 26, 2026 |
-| [`Cloud-Wiki-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk) | 27.2 MB | 32 | Dec 26, 2026 |
-| [`Cloud-Wiki-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wiki-x86_64.apk.sha256) | 0 KB | 32 | Dec 26, 2026 |
-| [`Cloud-Contacts-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk) | 24.9 MB | 31 | Dec 26, 2026 |
+| [`Cloud-Drive-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk.source) | 0 KB | 36 | Dec 26, 2026 |
+| [`Cloud-Contacts-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk.sha256) | 0 KB | 35 | Dec 26, 2026 |
+| [`Cloud-Nav-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk) | 47.9 MB | 35 | Dec 26, 2026 |
+| [`cloud-nixdroid-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk) | 7.2 MB | 33 | Dec 26, 2026 |
+| [`Cloud-Drive.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk.source) | 0 KB | 32 | Dec 26, 2026 |
+| [`cloud-terminal-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk) | 35.9 MB | 32 | Dec 26, 2026 |
 | [`Cloud-Contacts.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts.wasm.zip) | 4.2 MB | 31 | Dec 24, 2026 |
 | [`Cloud-Matrix.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Matrix.wasm.zip) | 4.2 MB | 31 | Dec 24, 2026 |
-| [`Cloud-Search-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Search-x86_64.apk.sha256) | 0 KB | 31 | Dec 26, 2026 |
 | [`Cloud-Terminal-Nix.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Terminal-Nix.wasm.zip) | 4.2 MB | 31 | Dec 24, 2026 |
 | [`Cloud-Terminal-Termux.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Terminal-Termux.wasm.zip) | 4.2 MB | 31 | Dec 24, 2026 |
-| [`Cloud-Drive-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk.source) | 0 KB | 30 | Dec 26, 2026 |
-| [`Cloud-SuperIntel-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel-x86_64.apk.sha256) | 0 KB | 30 | Dec 26, 2026 |
+| [`cloud-terminal-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk.sha256) | 0 KB | 31 | Dec 26, 2026 |
+| [`Cloud-Drive-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk) | 44.9 MB | 30 | Dec 26, 2026 |
+| [`cloud-nixdroid-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk.sha256) | 0 KB | 30 | Dec 26, 2026 |
 | [`Hardtech-Sim2Real.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-Sim2Real.apk) | 21.7 MB | 30 | Nov 17, 2026 |
 | [`Cloud-Lib-Json-Canvas.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Json-Canvas.apk) | 9.9 MB | 29 | Dec 2, 2026 |
-| [`Cloud-SuperApp-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk) | 54.6 MB | 27 | Dec 26, 2026 |
+| [`Cloud-Nav-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk.sha256) | 0 KB | 29 | Dec 26, 2026 |
+| [`Hardtech-CAD-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk) | 35.7 MB | 29 | Dec 26, 2026 |
+| [`Cloud-C3-WebServer-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk) | 9.4 MB | 28 | Dec 26, 2026 |
+| [`Hardtech-CAD-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk.sha256) | 0 KB | 28 | Dec 26, 2026 |
+| [`Cloud-C3-WebServer-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk.sha256) | 0 KB | 27 | Dec 26, 2026 |
+| [`cloud-gallery-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk) | 118.5 MB | 27 | Dec 26, 2026 |
+| [`Cloud-SuperApp-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk.sha256) | 0 KB | 27 | Dec 26, 2026 |
 | [`Cloud-Account.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.apk) | 34.1 MB | 26 | Dec 17, 2026 |
-| [`Cloud-Contacts-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Contacts-x86_64.apk.sha256) | 0 KB | 26 | Dec 26, 2026 |
-| [`Cloud-Drive.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.apk.source) | 0 KB | 25 | Dec 26, 2026 |
-| [`Cloud-Nav-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk) | 47.9 MB | 25 | Dec 26, 2026 |
+| [`cloud-gallery-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk.sha256) | 0 KB | 26 | Dec 26, 2026 |
+| [`Cloud-KG-Store-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk.source) | 0 KB | 26 | Dec 26, 2026 |
+| [`Cloud-Drive-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk.sha256) | 0 KB | 25 | Dec 26, 2026 |
+| [`Cloud-KG-Store-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk) | 26.8 MB | 25 | Dec 26, 2026 |
 | [`Capital-FinTerm.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-FinTerm.apk) | 21.0 MB | 24 | Oct 30, 2026 |
-| [`cloud-nixdroid-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk) | 7.2 MB | 24 | Dec 26, 2026 |
+| [`Cloud-KG-Store.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk.source) | 0 KB | 24 | Dec 26, 2026 |
 | [`Capital-FinTerm-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-FinTerm-x86_64.apk) | 21.0 MB | 23 | Oct 30, 2026 |
 | [`Cloud-Account.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.apk.sha256) | 0 KB | 23 | Dec 17, 2026 |
 | [`Cloud-KG-Store.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.wasm.zip.source) | 0 KB | 23 | Dec 26, 2026 |
-| [`cloud-terminal-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk) | 35.9 MB | 23 | Dec 26, 2026 |
-| [`cloud-terminal-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-terminal-x86_64.apk.sha256) | 0 KB | 23 | Dec 26, 2026 |
+| [`Capital-Stack-FinTerminal-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk) | 26.5 MB | 22 | Dec 26, 2026 |
 | [`CG-Omniverse.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
 | [`Cloud-Camera.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Camera.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
 | [`Cloud-Keyboard.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Keyboard.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
 | [`Cloud-Myterminal.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Myterminal.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
 | [`Cloud-Nav.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
-| [`cloud-nixdroid-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-nixdroid-x86_64.apk.sha256) | 0 KB | 22 | Dec 26, 2026 |
 | [`Cloud-Notes.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Notes.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
+| [`Cloud-Vault-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk) | 110.0 MB | 22 | Dec 26, 2026 |
 | [`Cloud-Wallet.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
 | [`Hardtech-CAD.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD.wasm.zip.source) | 0 KB | 22 | Dec 26, 2026 |
 | [`Cloud-Browser.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.wasm.zip.source) | 0 KB | 21 | Dec 26, 2026 |
 | [`Cloud-Canvas.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Canvas.wasm.zip.source) | 0 KB | 21 | Dec 26, 2026 |
 | [`Cloud-Dialer.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Dialer.wasm.zip.source) | 0 KB | 21 | Dec 26, 2026 |
-| [`Cloud-KG-Store-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk.source) | 0 KB | 21 | Dec 26, 2026 |
+| [`Cloud-KG-Store-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk.sha256) | 0 KB | 21 | Dec 26, 2026 |
 | [`Cloud-Lib-Web-Core.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Web-Core.apk) | 2.1 MB | 21 | Oct 31, 2026 |
-| [`Cloud-Nav-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Nav-x86_64.apk.sha256) | 0 KB | 21 | Dec 26, 2026 |
 | [`Cloud-Office.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Office.wasm.zip.source) | 0 KB | 21 | Dec 26, 2026 |
+| [`Cloud-Store.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk) | 42.5 MB | 21 | Dec 26, 2026 |
 | [`Cloud-Store.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.wasm.zip.source) | 0 KB | 21 | Dec 26, 2026 |
 | [`Cloud-SuperIntel.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperIntel.wasm.zip.source) | 0 KB | 21 | Dec 26, 2026 |
+| [`Cloud-Vault-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk.sha256) | 0 KB | 21 | Dec 26, 2026 |
+| [`C3-Morpheus-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk) | 22.1 MB | 20 | Dec 26, 2026 |
+| [`C3-Watchdog-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk) | 24.3 MB | 20 | Dec 26, 2026 |
+| [`C3-WatchTower-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk) | 21.6 MB | 20 | Dec 26, 2026 |
+| [`CG-Omniverse-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk) | 26.5 MB | 20 | Dec 26, 2026 |
+| [`Cloud-Code.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk.source) | 0 KB | 20 | Dec 26, 2026 |
 | [`Cloud-Code.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.wasm.zip.source) | 0 KB | 20 | Dec 26, 2026 |
-| [`Cloud-Drive-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk) | 44.9 MB | 20 | Dec 26, 2026 |
 | [`Cloud-Lib-Ocr.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ocr.apk) | 933 KB | 20 | Nov 5, 2026 |
 | [`Cloud-News.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-News.wasm.zip.source) | 0 KB | 20 | Dec 26, 2026 |
-| [`Cloud-Store.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk) | 42.5 MB | 20 | Dec 26, 2026 |
-| [`Hardtech-CAD-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk) | 35.7 MB | 20 | Dec 26, 2026 |
-| [`Hardtech-CAD-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-CAD-x86_64.apk.sha256) | 0 KB | 20 | Dec 26, 2026 |
+| [`Cloud-Vault-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk.source) | 0 KB | 20 | Dec 26, 2026 |
+| [`Cloud-Vault.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk.source) | 0 KB | 20 | Dec 26, 2026 |
+| [`C3-Morpheus-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
+| [`C3-Watchdog-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
+| [`C3-WatchTower-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
+| [`Capital-Stack-FinTerminal-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
+| [`CG-Omniverse-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
 | [`Cloud-Agenda-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Agenda-x86_64.apk) | 7.8 MB | 19 | Oct 13, 2026 |
-| [`Cloud-C3-WebServer-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk) | 9.4 MB | 19 | Dec 26, 2026 |
-| [`Cloud-C3-WebServer-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-WebServer-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
+| [`Cloud-Browser-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk) | 47.9 MB | 19 | Dec 26, 2026 |
 | [`Cloud-Gallery.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Gallery.wasm.zip) | 4.2 MB | 19 | Dec 25, 2026 |
 | [`Cloud-Lib-Fleetconfigs-Logcat.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfigs-Logcat.apk) | 18.6 MB | 19 | Nov 8, 2026 |
 | [`Cloud-Lib-Fleetconfigs-Xray.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfigs-Xray.apk) | 18.6 MB | 19 | Nov 8, 2026 |
-| [`Cloud-SuperApp-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp-x86_64.apk.sha256) | 0 KB | 19 | Dec 26, 2026 |
 | [`Capital-Stack-FinTerminal.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.wasm.zip.source) | 0 KB | 18 | Dec 26, 2026 |
-| [`cloud-gallery-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk) | 118.5 MB | 18 | Dec 26, 2026 |
-| [`cloud-gallery-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/cloud-gallery-x86_64.apk.sha256) | 0 KB | 18 | Dec 26, 2026 |
 | [`Cloud-Mail.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Mail.wasm.zip) | 4.2 MB | 18 | Dec 26, 2026 |
 | [`Cloud-Media-Center.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Media-Center.wasm.zip.source) | 0 KB | 18 | Dec 26, 2026 |
-| [`Cloud-Drive-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive-x86_64.apk.sha256) | 0 KB | 17 | Dec 26, 2026 |
-| [`Cloud-KG-Store.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store.apk.source) | 0 KB | 17 | Dec 26, 2026 |
+| [`Cloud-Browser-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk.sha256) | 0 KB | 17 | Dec 26, 2026 |
+| [`Cloud-Calc-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk) | 30.3 MB | 17 | Dec 26, 2026 |
 | [`Cloud-Lib-Git-Sync-Engine.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Git-Sync-Engine.apk.sha256) | 0 KB | 16 | Nov 3, 2026 |
-| [`Cloud-Vault-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk.source) | 0 KB | 16 | Dec 26, 2026 |
-| [`Cloud-Vault.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.apk.source) | 0 KB | 16 | Dec 26, 2026 |
 | [`Cloud-Writer-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer-x86_64.apk) | 36.4 MB | 16 | Nov 13, 2026 |
 | [`Hardtech-Sim2Real-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-Sim2Real-x86_64.apk) | 21.7 MB | 16 | Nov 17, 2026 |
 | [`Cloud-Agenda.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Agenda.apk.sha256) | 0 KB | 15 | Oct 13, 2026 |
-| [`Cloud-KG-Store-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk) | 26.8 MB | 15 | Dec 26, 2026 |
+| [`Cloud-Calc-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk.sha256) | 0 KB | 15 | Dec 26, 2026 |
 | [`Cloud-Store.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store.apk.sha256) | 0 KB | 15 | Dec 26, 2026 |
 | [`Cloud-Tools-Small-LLMs.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.wasm.zip) | 4.3 MB | 15 | Dec 26, 2026 |
+| [`Capital-Stack-FinTerminal-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk.source) | 0 KB | 14 | Dec 26, 2026 |
+| [`CG-Omniverse.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk.source) | 0 KB | 14 | Dec 26, 2026 |
+| [`Cloud-C3.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk.source) | 0 KB | 14 | Dec 26, 2026 |
+| [`Cloud-Calc-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk.source) | 0 KB | 14 | Dec 26, 2026 |
 | [`Cloud-Sheets.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Sheets.apk.source) | 0 KB | 14 | Sep 9, 2026 |
 | [`Cloud-SuperApp.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-SuperApp.wasm.zip.source) | 0 KB | 14 | Dec 26, 2026 |
 | [`Cloud-Agenda.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Agenda.apk.source) | 0 KB | 13 | Oct 13, 2026 |
-| [`Cloud-Code.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Code.apk.source) | 0 KB | 13 | Dec 26, 2026 |
+| [`Cloud-Browser-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk.source) | 0 KB | 13 | Dec 26, 2026 |
+| [`Cloud-Browser.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk.source) | 0 KB | 13 | Dec 26, 2026 |
 | [`Cloud-Drive.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Drive.wasm.zip.source) | 0 KB | 13 | Dec 26, 2026 |
-| [`Cloud-KG-Store-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-KG-Store-x86_64.apk.sha256) | 0 KB | 13 | Dec 26, 2026 |
-| [`Cloud-Vault-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk) | 110.0 MB | 13 | Dec 26, 2026 |
-| [`Cloud-Vault-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault-x86_64.apk.sha256) | 0 KB | 13 | Dec 26, 2026 |
 | [`Cloud-Writer.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer.apk) | 36.4 MB | 13 | Nov 13, 2026 |
-| [`C3-Morpheus-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk) | 22.1 MB | 11 | Dec 26, 2026 |
-| [`C3-Morpheus-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk.sha256) | 0 KB | 11 | Dec 26, 2026 |
-| [`C3-Watchdog-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk) | 24.3 MB | 11 | Dec 26, 2026 |
-| [`C3-Watchdog-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk.sha256) | 0 KB | 11 | Dec 26, 2026 |
-| [`C3-WatchTower-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk) | 21.6 MB | 11 | Dec 26, 2026 |
-| [`C3-WatchTower-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk.sha256) | 0 KB | 11 | Dec 26, 2026 |
-| [`Capital-Stack-FinTerminal-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk) | 26.5 MB | 11 | Dec 26, 2026 |
-| [`Capital-Stack-FinTerminal-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk.sha256) | 0 KB | 11 | Dec 26, 2026 |
-| [`CG-Omniverse-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk) | 26.5 MB | 11 | Dec 26, 2026 |
-| [`CG-Omniverse-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk.sha256) | 0 KB | 11 | Dec 26, 2026 |
 | [`Cloud-Lib-Json-Canvas.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Json-Canvas.apk.sha256) | 0 KB | 11 | Dec 2, 2026 |
 | [`Cloud-Lib-Json-Canvas.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Json-Canvas.apk.source) | 0 KB | 10 | Dec 2, 2026 |
+| [`C3-Morpheus-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`C3-Morpheus.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`C3-Watchdog-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`C3-Watchdog.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`C3-WatchTower-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`C3-WatchTower.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk.source) | 0 KB | 9 | Dec 26, 2026 |
 | [`Capital-FinTerm.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-FinTerm.apk.source) | 0 KB | 9 | Oct 30, 2026 |
-| [`Capital-Stack-FinTerminal-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal-x86_64.apk.source) | 0 KB | 9 | Dec 26, 2026 |
-| [`Cloud-Browser-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk) | 47.9 MB | 9 | Dec 26, 2026 |
-| [`Cloud-Browser-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk.sha256) | 0 KB | 9 | Dec 26, 2026 |
-| [`Cloud-C3.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`Capital-Stack-FinTerminal.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk.source) | 0 KB | 9 | Dec 26, 2026 |
+| [`CG-Omniverse-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk.source) | 0 KB | 9 | Dec 26, 2026 |
 | [`Cloud-Lib-Account-Ui.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Account-Ui.apk.source) | 0 KB | 9 | Nov 4, 2026 |
 | [`Cloud-Lib-Fleetconfigs-Logcat.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfigs-Logcat.apk.source) | 0 KB | 9 | Nov 8, 2026 |
 | [`Cloud-Lib-Fleetconfigs-Xray.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Fleetconfigs-Xray.apk.source) | 0 KB | 9 | Nov 8, 2026 |
@@ -20345,34 +20359,20 @@
 | [`Cloud-Lib-Web-Core.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Web-Core.apk.source) | 0 KB | 9 | Oct 31, 2026 |
 | [`Hardtech-Sim2Real.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-Sim2Real.apk.source) | 0 KB | 9 | Nov 17, 2026 |
 | [`Cloud-Account.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.wasm.zip) | 4.3 MB | 8 | Dec 16, 2026 |
-| [`Cloud-Calc-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk.source) | 0 KB | 8 | Dec 26, 2026 |
+| [`Cloud-Calc.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk.source) | 0 KB | 8 | Dec 26, 2026 |
 | [`Cloud-Lib-Ocr.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Lib-Ocr.apk.source) | 0 KB | 8 | Nov 5, 2026 |
 | [`Cloud-Writer.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer.apk.source) | 0 KB | 8 | Nov 13, 2026 |
 | [`Cloud-Writer.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer.wasm.zip) | 4.3 MB | 8 | Nov 7, 2026 |
 | [`Capital-Stack-FinTerminal.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.wasm.zip) | 4.6 MB | 7 | Dec 26, 2026 |
-| [`CG-Omniverse.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse.apk.source) | 0 KB | 7 | Dec 26, 2026 |
-| [`Cloud-Browser-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser-x86_64.apk.source) | 0 KB | 7 | Dec 26, 2026 |
-| [`Cloud-Calc-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk) | 30.3 MB | 7 | Dec 26, 2026 |
-| [`Cloud-Calc-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc-x86_64.apk.sha256) | 0 KB | 7 | Dec 26, 2026 |
+| [`Cloud-Store-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store-x86_64.apk) | 42.9 MB | 7 | Dec 26, 2026 |
 | [`Cloud-Account.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account.apk.source) | 0 KB | 6 | Dec 17, 2026 |
-| [`Cloud-Browser.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Browser.apk.source) | 0 KB | 6 | Dec 26, 2026 |
-| [`Cloud-Store-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Store-x86_64.apk) | 42.9 MB | 6 | Dec 26, 2026 |
 | [`Cloud-Writer.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer.apk.sha256) | 0 KB | 6 | Nov 13, 2026 |
-| [`C3-Morpheus-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus-x86_64.apk.source) | 0 KB | 5 | Dec 26, 2026 |
-| [`C3-Morpheus.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Morpheus.apk.source) | 0 KB | 5 | Dec 26, 2026 |
-| [`C3-Watchdog-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog-x86_64.apk.source) | 0 KB | 5 | Dec 26, 2026 |
-| [`C3-Watchdog.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-Watchdog.apk.source) | 0 KB | 5 | Dec 26, 2026 |
-| [`C3-WatchTower-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower-x86_64.apk.source) | 0 KB | 5 | Dec 26, 2026 |
-| [`C3-WatchTower.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/C3-WatchTower.apk.source) | 0 KB | 5 | Dec 26, 2026 |
 | [`Capital-FinTerm.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-FinTerm.apk.sha256) | 0 KB | 5 | Oct 30, 2026 |
-| [`Capital-Stack-FinTerminal.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-Stack-FinTerminal.apk.source) | 0 KB | 5 | Dec 26, 2026 |
-| [`CG-Omniverse-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/CG-Omniverse-x86_64.apk.source) | 0 KB | 5 | Dec 26, 2026 |
 | [`Cloud-Vault.wasm.zip.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.wasm.zip.source) | 0 KB | 5 | Dec 26, 2026 |
 | [`Hardtech-Sim2Real.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Hardtech-Sim2Real.apk.sha256) | 0 KB | 5 | Nov 17, 2026 |
 | [`Cloud-Account-x86_64.apk`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account-x86_64.apk) | 34.1 MB | 4 | Dec 17, 2026 |
 | [`Cloud-Account-x86_64.apk.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Account-x86_64.apk.sha256) | 0 KB | 4 | Dec 17, 2026 |
 | [`Cloud-C3-Webserver.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-C3-Webserver.wasm.zip) | 4.2 MB | 4 | Dec 26, 2026 |
-| [`Cloud-Calc.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Calc.apk.source) | 0 KB | 4 | Dec 26, 2026 |
 | [`Cloud-Chat.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Chat.wasm.zip) | 4.2 MB | 4 | Dec 26, 2026 |
 | [`Cloud-Writer-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Writer-x86_64.apk.source) | 0 KB | 4 | Nov 13, 2026 |
 | [`Capital-FinTerm-x86_64.apk.source`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Capital-FinTerm-x86_64.apk.source) | 0 KB | 3 | Oct 30, 2026 |
@@ -20480,8 +20480,8 @@
 | [`Cloud-Terminal-Nix.wasm.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Terminal-Nix.wasm.zip.sha256) | 0 KB | 0 | Dec 24, 2026 |
 | [`Cloud-Terminal-Termux.wasm.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Terminal-Termux.wasm.zip.sha256) | 0 KB | 0 | Dec 24, 2026 |
 | [`Cloud-Tools-Small-LLMs.wasm.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Tools-Small-LLMs.wasm.zip.sha256) | 0 KB | 0 | Dec 26, 2026 |
-| [`Cloud-UI-Baseline.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-UI-Baseline.zip) | 6.1 MB | 0 | Dec 26, 2026 |
-| [`Cloud-UI-Baseline.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-UI-Baseline.zip.sha256) | 0 KB | 0 | Dec 26, 2026 |
+| [`Cloud-UI-Baseline.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-UI-Baseline.zip) | 8.0 MB | 0 | Dec 28, 2026 |
+| [`Cloud-UI-Baseline.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-UI-Baseline.zip.sha256) | 0 KB | 0 | Dec 28, 2026 |
 | [`Cloud-Vault.wasm.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Vault.wasm.zip.sha256) | 0 KB | 0 | Dec 26, 2026 |
 | [`Cloud-Wallet.wasm.zip`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.wasm.zip) | 4.3 MB | 0 | Dec 26, 2026 |
 | [`Cloud-Wallet.wasm.zip.sha256`](https://github.com/diegonmarcos/cloudy-u-android/releases/download/latest/Cloud-Wallet.wasm.zip.sha256) | 0 KB | 0 | Dec 26, 2026 |
@@ -20641,7 +20641,7 @@
 ### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases">cloudy-u-desktop</a> &nbsp;<sup>19 releases · 1,445 downloads</sup>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-eddfed7091fb"><b>c3-stored eddfed7091fb</b></a> &nbsp;<code>c3-stored-eddfed7091fb</code> &nbsp;<sub>Published 11 days ago · 4 assets · 8 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-eddfed7091fb"><b>c3-stored eddfed7091fb</b></a> &nbsp;<code>c3-stored-eddfed7091fb</code> &nbsp;<sub>Published 12 days ago · 4 assets · 8 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20655,7 +20655,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-c5329055b3f7"><b>c3-stored c5329055b3f7</b></a> &nbsp;<code>c3-stored-c5329055b3f7</code> &nbsp;<sub>Published 11 days ago · 4 assets · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-c5329055b3f7"><b>c3-stored c5329055b3f7</b></a> &nbsp;<code>c3-stored-c5329055b3f7</code> &nbsp;<sub>Published 12 days ago · 4 assets · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20669,7 +20669,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-89d604670f75"><b>c3-stored 89d604670f75</b></a> &nbsp;<code>c3-stored-89d604670f75</code> &nbsp;<sub>Published 11 days ago · 4 assets · 10 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-89d604670f75"><b>c3-stored 89d604670f75</b></a> &nbsp;<code>c3-stored-89d604670f75</code> &nbsp;<sub>Published 12 days ago · 4 assets · 10 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20683,7 +20683,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-80050ebefac4"><b>c3-stored 80050ebefac4</b></a> &nbsp;<code>c3-stored-80050ebefac4</code> &nbsp;<sub>Published 11 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-80050ebefac4"><b>c3-stored 80050ebefac4</b></a> &nbsp;<code>c3-stored-80050ebefac4</code> &nbsp;<sub>Published 12 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20697,7 +20697,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-0391eb6864fb"><b>c3-stored 0391eb6864fb</b></a> &nbsp;<code>c3-stored-0391eb6864fb</code> &nbsp;<sub>Published 11 days ago · 4 assets · 4 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-stored-0391eb6864fb"><b>c3-stored 0391eb6864fb</b></a> &nbsp;<code>c3-stored-0391eb6864fb</code> &nbsp;<sub>Published 12 days ago · 4 assets · 4 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20711,7 +20711,7 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-store-app-f9ff1ece9bca"><b>c3-store app f9ff1ece9bca</b></a> &nbsp;<code>c3-store-app-f9ff1ece9bca</code> &nbsp;<sub>Published 11 days ago · 6 assets · 6 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-desktop/releases/tag/c3-store-app-f9ff1ece9bca"><b>c3-store app f9ff1ece9bca</b></a> &nbsp;<code>c3-store-app-f9ff1ece9bca</code> &nbsp;<sub>Published 12 days ago · 6 assets · 6 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20890,10 +20890,10 @@
 
 ---
 
-### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-linux/releases">cloudy-u-linux</a> &nbsp;<sup>16 releases · 3,184 downloads</sup>
+### 📁 <a href="https://github.com/diegonmarcos/cloudy-u-linux/releases">cloudy-u-linux</a> &nbsp;<sup>16 releases · 3,190 downloads</sup>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-linux/releases/tag/my-webserver-7e4ca570"><b>my-webserver 7e4ca570</b></a> &nbsp;<code>my-webserver-7e4ca570</code> &nbsp;<sub>Published 1 month ago · 2 assets · 2 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-linux/releases/tag/my-webserver-7e4ca570"><b>my-webserver 7e4ca570</b></a> &nbsp;<code>my-webserver-7e4ca570</code> &nbsp;<sub>Published 2 months ago · 2 assets · 2 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
@@ -20977,13 +20977,13 @@
 </details>
 
 <details>
-<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-linux/releases/tag/c3-watchdog-latest"><b>c3-watchdog (rolling)</b></a> &nbsp;<code>c3-watchdog-latest</code> &nbsp;<sub>Published 3 months ago · 10 assets · 1,097 downloads</sub></summary>
+<summary>🟢 <a href="https://github.com/diegonmarcos/cloudy-u-linux/releases/tag/c3-watchdog-latest"><b>c3-watchdog (rolling)</b></a> &nbsp;<code>c3-watchdog-latest</code> &nbsp;<sub>Published 3 months ago · 10 assets · 1,103 downloads</sub></summary>
 
 | Asset | Size | Downloads | Updated |
 |:---|:---|:---|:---|
-| [`c3-watchdog-app.html`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-app.html) | 44 KB | 397 | Nov 19, 2026 |
-| [`c3-watchdog-aarch64`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-aarch64) | 708 KB | 347 | Nov 19, 2026 |
-| [`c3-watchdog-tui-aarch64`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-tui-aarch64) | 1.4 MB | 346 | Nov 19, 2026 |
+| [`c3-watchdog-app.html`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-app.html) | 44 KB | 399 | Nov 19, 2026 |
+| [`c3-watchdog-aarch64`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-aarch64) | 708 KB | 349 | Nov 19, 2026 |
+| [`c3-watchdog-tui-aarch64`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-tui-aarch64) | 1.4 MB | 348 | Nov 19, 2026 |
 | [`c3-watchdog-x86_64`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-x86_64) | 829 KB | 5 | Nov 19, 2026 |
 | [`c3-watchdog-tui-x86_64`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-tui-x86_64) | 1.7 MB | 2 | Nov 19, 2026 |
 | [`c3-watchdog-d`](https://github.com/diegonmarcos/cloudy-u-linux/releases/download/c3-watchdog-latest/c3-watchdog-d) | 2.2 MB | 0 | Nov 19, 2026 |
@@ -21106,4 +21106,4 @@
 
 ---
 
-<sub>Auto-generated from GitHub Releases API · <code>releases/src/fetch.ts</code> + <code>releases/src/generate-md.ts</code> · Dec 27, 2026</sub>
+<sub>Auto-generated from GitHub Releases API · <code>releases/src/fetch.ts</code> + <code>releases/src/generate-md.ts</code> · Dec 28, 2026</sub>
